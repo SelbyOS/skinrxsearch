@@ -1,0 +1,215 @@
+{
+ "title": "Tinted sunscreens on Fitzpatrick III to VI: a split-face colour-match study found the 'universal' shade rejected on deeper skin, and the deepest shades fixing white cast but not undertone",
+ "lane": "Black and melanin-rich skin",
+ "verdict": "TRY",
+ "depth": "dossier",
+ "headline": "In 40 adults (10 each at Fitzpatrick III, IV, V and VI) the 'universal' mineral tint was not chosen by anyone at V or VI after a swatch test; the dark hybrid tint was picked by 8 of 10 at each of V and VI and scored best, but colour match for deep shades lagged white-cast scores. Brand-employee authors tested their own line, so treat product rankings as soft; the shade-testing habit is the usable part.",
+ "evidenceTier": "Randomised, double-blind split-face colour and acceptability study, single timepoint (15 minutes), descriptive statistics only. Full text (PMC) read.",
+ "evidenceScore": 2,
+ "evidenceScale": 5,
+ "fit": "Pigment-prone, deeper skin: the study is built around her question (visible-light tint that does not look ashy). Strong on population fit, soft on product ranking.",
+ "displaces": "Swap, not add: it changes how a tinted sun product is chosen (swatch in daylight on the jawline, avoid 'universal' shades, check undertone), not what else is in the routine.",
+ "readMinutes": 7,
+ "regions": [
+  "USA (study, product test set)",
+  "Canada: cosmetic/OTC sunscreen (status for tinted products varies, check the label)",
+  "Products not named in the paper beyond brand for one line"
+ ],
+ "tags": [
+  "tinted sunscreen",
+  "iron oxide",
+  "visible light",
+  "shade match",
+  "white cast",
+  "Fitzpatrick III-VI",
+  "undertone",
+  "split-face",
+  "brand-employee authors",
+  "cosmetic/OTC",
+  "follow-up to 3 Nov visible-light review"
+ ],
+ "cost": [
+  {
+   "label": "All markets",
+   "value": "not found (the paper does not name the products or prices)",
+   "kind": "unknown"
+  }
+ ],
+ "buzzCheck": "Not applicable: products are masked in the paper beyond four tailored shades from one brand's US line, whose page I did not open.",
+ "summaryPoints": [
+  "Observation (full text read): single-centre, double-blind, randomised split-face study, n = 40, exactly 10 each at Fitzpatrick III, IV, V and VI; 31 African American, 7 Hispanic/Latin, 2 Asian. Seven commercial tinted sunscreens: four 'tailored' mineral shades from one brand (original, medium, medium-deep, deep), one 'universal' mineral, and two hybrid (organic plus inorganic) tints, light and dark. Brands, SPF and iron-oxide content are not stated for most.",
+  "Observation: after a jawline swatch test each person tried one tailored shade and one comparator at 1 mg/cm2, rated at 15 minutes by a dermatologist and by themselves on 9-point scales (top box 8 to 9), plus imaging (L*, a*, b*, delta E, ITA). Statistics were descriptive; no p-values.",
+  "Observation: the 'universal' mineral tint was not selected by any participant at V or VI ('immediate aesthetic unsuitability'). In V and VI, the dark hybrid was chosen by 8 of 10 in each type and rated best; the deep and medium-deep tailored shades followed; the medium tailored shade and the light hybrid had the worst white-cast scores (40% and 50% 'no white cast' by participants at V to VI).",
+  "Observation: for participants at V and VI, deep tailored shades scored 88% or higher on no white cast but only about 75 to 82% on colour match; the authors write that modern formulations 'primarily achieve cosmetic success for FST III to IV'.",
+  "Inference: undertone mismatch (yellow or grey cast) rather than white cast alone is the remaining failure at deep tones; the authors say Fitzpatrick type misses undertone. Cells are tiny (2 to 10 per product per type), so rankings are suggestive.",
+  "Not measured: visible-light protection itself. The paper states iron oxides are needed for it but tested colour only."
+ ],
+ "humanTrial": true,
+ "toneData": "Fitzpatrick III 10, IV 10, V 10, VI 10; 31 of 40 African American. Results shown mainly as III to IV versus V to VI combined.",
+ "fitRating": "Strong",
+ "fitLine": "The study answers a practical shopping problem for deep skin; the weakness is product ranking, not the method. Swatch before committing to any tinted sun product, and count a tint that fixes white cast but looks yellow or grey as a miss.",
+ "priceStrip": [
+  {
+   "m": "All",
+   "v": "not found",
+   "k": "unknown"
+  }
+ ],
+ "timeline": "Immediate: colour and white cast are judged at 15 minutes; wear and transfer were not tested.",
+ "fitAxes": [
+  {
+   "axis": "Barrier",
+   "rating": "Unknown",
+   "why": "Barrier effects were not assessed; these are mineral and hybrid tints."
+  },
+  {
+   "axis": "Retinoid",
+   "rating": "Partial",
+   "why": "Daily sun protection is a standard companion to a retinoid; nothing retinoid-specific was tested."
+  },
+  {
+   "axis": "Breakout risk",
+   "rating": "Unknown",
+   "why": "Breakout risk was not assessed."
+  },
+  {
+   "axis": "Season",
+   "rating": "Strong",
+   "why": "Visible-light and UV season: the point of a tint is to keep daily use going. Adherence depends on looking acceptable, which is what the study measured."
+  }
+ ],
+ "dossier": {
+  "whatItIs": "A cosmetic-acceptability study, not a pigment trial. It asks whether tinted mineral and hybrid sunscreens look right on people from Fitzpatrick III to VI. It matters because earlier work names shade mismatch as a barrier to daily visible-light protection.",
+  "mechanism": {
+   "steps": [
+    "Applied: one tailored shade and one comparator tint on each side of the face, 1 mg/cm2, assessed at 15 minutes (applied).",
+    "Stated: iron oxides are the filter class that blocks visible light; the paper cites other work and did not measure it (stated).",
+    "Observed: white cast and colour match scores fell as skin got deeper for most products; deeper tailored shades and a dark hybrid held up better (human).",
+    "Inferred: if a tint looks wrong, people use less of it or stop, so the protective benefit depends on acceptance (inferred)."
+   ],
+   "inferenceFlag": "The adherence link is the authors' argument and my inference; the study did not follow anyone's behaviour.",
+   "diagramCaption": "Shade matched (jawline swatch) -> (observed) fewer white-cast and colour-match complaints -> (inferred) more likely to keep wearing it -> (stated elsewhere) visible-light and UV protection actually delivered.",
+   "flow": [
+    {
+     "label": "Swatch test, then tint on half the face",
+     "basis": "applied",
+     "note": "Self-selected shade per person."
+    },
+    {
+     "label": "Iron oxide blocks visible light",
+     "basis": "stated",
+     "note": "Cited, not measured here."
+    },
+    {
+     "label": "Universal shade rejected at V to VI; dark hybrid best",
+     "basis": "human",
+     "note": "Descriptive; tiny cells."
+    },
+    {
+     "label": "Better match, more daily use",
+     "basis": "inferred",
+     "note": "Not measured."
+    }
+   ]
+  },
+  "studies": [
+   {
+    "cite": "Dumbuya H, Yamamoto MM, Munoz L, Danoy A, Hernandez TK, Colomb L, Draelos ZD. Color Evaluation of Tinted Sunscreens on Diverse Skin Tones. J Cosmet Dermatol. 2026;25(10):e71240.",
+    "doi": "https://doi.org/10.1111/jocd.71240",
+    "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43047227/",
+    "pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13655295/",
+    "readDepth": "Full text (PMC) read 22 Nov 2026 through a PubMed full-text tool; figures not viewed (several values appear only in figures)",
+    "design": "Single-centre, double-blind, randomised split-face, n = 40, 80 product applications; each person self-selected a tailored shade and a comparator after a jawline swatch test; 15-minute assessment; dermatologist and participant 9-point questionnaires plus imaging.",
+    "who": "Adults 18 and over with self-perceived uneven tone or dullness; Fitzpatrick III, IV, V, VI at 10 each; 31 African American, 7 Hispanic/Latin, 2 Asian. Age and sex split not stated.",
+    "results": [
+     "Dermatologist, V to VI: 'no white cast' 75% or higher for nearly all products except the medium tailored shade (40%). Colour match: dark hybrid above 90%, deep tailored 75%, light hybrid 75%, medium-deep tailored 72%.",
+     "Participants, V to VI: 'no white cast' 40% (medium tailored), 50% (light hybrid), 88% or higher for deeper shades; colour match 82% (medium-deep) and 75% (deep) despite 91% and 100% on white cast.",
+     "Selections at V and VI: dark hybrid chosen by 8 of 10 at each type; the 'universal' mineral by none (it was chosen by 2 at III and 3 at IV).",
+     "Colorimetry: only hand-picked case examples are given (one type VI case: dark hybrid delta ITA -4.89 vs deep tailored -1.84, both rated highly); other type VI faces showed 'pronounced yellow deposit' (data not shown)."
+    ],
+    "effectSize": "No inferential statistics or p-values; percentages are of very small groups (2 to 10 per cell).",
+    "placebo": "Not applicable: no untinted control; comparisons are between tints.",
+    "material": "The practical signal (universal shade rejected, undertone still mismatched at V to VI) is material to buying decisions. Whether it translates to more daily use is untested.",
+    "adverse": "Not reported.",
+    "conflict": "Three authors are employees of La Roche-Posay (L'Oreal USA), three are employees of a contract imaging company, one is a researcher and consultant for L'Oreal USA; four of the seven test products were the sponsor brand's. The paper declares no conflicts of interest despite this.",
+    "limits": "Authors: uneven, small subgroups from self-selection; low power so no p-values; a single blinded dermatologist; Fitzpatrick type misses undertone. Mine: comparator brands, SPF and iron-oxide levels are undisclosed; one time point at 15 minutes, no wear, sweat or transfer test; colorimetry shown only for chosen cases; the authors' 'broad failure at V to VI' sits oddly against dermatologist scores of 75% or higher on most measures."
+   }
+  ],
+  "claimsCheck": [
+   {
+    "claim": "Universal-shade tinted sunscreens work on all skin tones",
+    "source": "Marketing pattern named in the paper",
+    "status": "Contradicted in this sample: unanimous rejection at V to VI after swatching, and poor feedback even at IV."
+   },
+   {
+    "claim": "Iron-oxide tints protect against visible light",
+    "source": "Stated in the paper, cited from other work",
+    "status": "Not tested here. See the 3 Nov visible-light entry for the review-level evidence."
+   }
+  ],
+  "products": {
+   "rankNote": "The paper masks most brands. Four of the seven products are La Roche-Posay US 'tailored' tinted mineral shades whose exact product name is not given in the text I read. I did not open a product page for any tint, so nothing here is verified as a buyable product.",
+   "items": [
+    {
+     "name": "La Roche-Posay US tailored tinted mineral sunscreens (original, medium, medium-deep, deep)",
+     "maker": "La Roche-Posay (L'Oreal USA)",
+     "kind": "Tinted mineral sunscreen",
+     "price": "not found",
+     "note": "unverified: product name, ingredients, SPF and iron-oxide content are not stated in the paper; US line, availability in Canada not checked.",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13655295/",
+     "verified": "Not opened; named only as a category in the paper (unverified)",
+     "tier": "list"
+    }
+   ]
+  },
+  "howToUse": [
+   "Swatch a tint along the jawline in daylight and judge it after 15 minutes, not at the moment of applying.",
+   "Count yellow, grey or ashy cast as a miss even if there is no white cast.",
+   "Treat shade names as marketing: the paper's deep tailored shades matched best but still lagged on colour match at the deepest tones, and a darker hybrid did best in this sample.",
+   "A tint that is a close but imperfect match can often be corrected by layering over a non-tinted base, but that was not tested here."
+  ],
+  "expect": [
+   {
+    "when": "At application",
+    "what": "Colour and white cast are visible within 15 minutes; this is the entire time frame the study covered."
+   },
+   {
+    "when": "Over a day",
+    "what": "Wear, transfer and colour shift were not tested."
+   }
+  ],
+  "contraindications": "None reported; sunscreen filters and fragrance sensitivities apply as usual. Nothing about interaction with retinoids or acids was tested.",
+  "sideBenefits": "Not reported.",
+  "wouldChangeVerdict": [
+   "Independent replication with named products and published iron-oxide content",
+   "Results by individual Fitzpatrick type with p-values and a longer wear test",
+   "A trial linking shade match to actual daily use or pigment outcome"
+  ],
+  "transfer": "Does it transfer to you? Population transfer is good: 20 of 40 participants were type V or VI and 31 of 40 were African American. The method (swatch before buying, avoid universal shades, check undertone) transfers regardless of brand. The product ranking does not transfer: undisclosed comparators, tiny cells, and the sponsor's own line in the test set.",
+  "confidence": [
+   "Read in full: the PMC text (methods, results, discussion, tables).",
+   "Not read: figures, supplementary data, any product page.",
+   "Not found: product names, SPF values, iron-oxide content for most products, any prices."
+  ],
+  "searchedOn": "2026-11-22"
+ },
+ "links": [
+  {
+   "label": "Dumbuya 2026 (DOI)",
+   "url": "https://doi.org/10.1111/jocd.71240"
+  },
+  {
+   "label": "Dumbuya 2026 (PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43047227/"
+  },
+  {
+   "label": "Dumbuya 2026 (full text, PMC)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13655295/"
+  }
+ ],
+ "suggests": "The easy one to try: do a daylight jawline swatch of a tinted SPF you already own next to a second tone, and look for yellow or grey cast, not only white. If one only works as a spot shield, that is a result. Brand ranking here is soft.",
+ "run": "2026-11-22",
+ "id": "2026-11-22-tinted-sunscreen-shade-match-fst-iii-vi",
+ "status": "Watch",
+ "estimateNote": "Prices are as printed on the pages named, read on 22 Nov 2026. Anything marked EST is a guess; none appear here."
+}

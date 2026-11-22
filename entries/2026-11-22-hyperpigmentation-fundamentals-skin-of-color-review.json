@@ -1,0 +1,92 @@
+{
+ "title": "Fundamentals of hyperpigmentation in skin of color: an October 2026 review by six skin-of-colour specialists puts visible light, inflammation and a damaged basement membrane at the centre",
+ "lane": "Black and melanin-rich skin",
+ "verdict": "WATCH",
+ "depth": "triage",
+ "headline": "A narrative review of hyperpigmentation literature from 2000 to 2026 (Taylor, Desai, Frey, Elbuluk, Grimes, Alexis; J Drugs Dermatol, Oct 2026) says pigment formation goes beyond melanocyte overactivity, with visible light acting through opsin-3, inflammatory and hormonal signalling, and in melasma basement-membrane disruption; it recommends multimodal treatment and names the evidence gap for Fitzpatrick III to VI. Abstract only.",
+ "evidenceTier": "Narrative review by recognised skin-of-colour experts, abstract read; full text not opened (journal page not retrieved).",
+ "evidenceScore": 2,
+ "evidenceScale": 5,
+ "fit": "Orientation reading for pigment-prone deep skin: it restates the pillars (UV and visible-light protection, inflammation control, multimodal therapy) and the gap in inclusive trials.",
+ "displaces": "Not applicable; a framing document, not a product or procedure.",
+ "readMinutes": 3,
+ "regions": [
+  "Review (global literature)"
+ ],
+ "tags": [
+  "hyperpigmentation",
+  "skin of color",
+  "opsin-3",
+  "visible light",
+  "basement membrane",
+  "melasma",
+  "PIH",
+  "review",
+  "expert authors",
+  "abstract only",
+  "evidence gap"
+ ],
+ "cost": [
+  {
+   "label": "All markets",
+   "value": "not applicable",
+   "kind": "unknown"
+  }
+ ],
+ "buzzCheck": "Not applicable.",
+ "summaryPoints": [
+  "Observation (abstract read): the authors reviewed PubMed and Medline literature from 2000 to 2026 with priority to randomised trials, meta-analyses, large epidemiologic series and consensus statements.",
+  "Observation: they state that pigment formation involves visible light acting through opsin-3, inflammatory and hormonal signalling, and, in melasma, basement-membrane disruption with a senescent dermal environment; that multimodal therapy is supported by clinical and meta-analytic evidence and recent international consensus; that quality-of-life impairment is consistent across populations; and that diagnostic tools and machine-learning algorithms underperform in skin of colour.",
+  "Observation: the conclusion is that closing the evidence gap for skin of colour needs inclusive trial design, validated diagnostic tools and standardised outcome measures.",
+  "Inference: it is a useful reference to check any single-study headline against, but it adds no new data and I have not read the body, so I cannot say how the evidence for individual agents is graded."
+ ],
+ "humanTrial": false,
+ "toneData": "Review; authors emphasise Fitzpatrick III to VI under-representation in trials.",
+ "fitRating": "Partial",
+ "fitLine": "Good framing, no action: consistent with daily UV and visible-light protection and multimodal care. Abstract only.",
+ "priceStrip": [
+  {
+   "m": "All",
+   "v": "not applicable",
+   "k": "unknown"
+  }
+ ],
+ "timeline": "Not applicable.",
+ "fitAxes": [
+  {
+   "axis": "Barrier",
+   "rating": "Unknown",
+   "why": "Not assessed or not stated in what I read."
+  },
+  {
+   "axis": "Retinoid",
+   "rating": "Unknown",
+   "why": "Not assessed or not stated in what I read."
+  },
+  {
+   "axis": "Breakout risk",
+   "rating": "Unknown",
+   "why": "Not assessed or not stated in what I read."
+  },
+  {
+   "axis": "Season",
+   "rating": "Partial",
+   "why": "Visible light and UV protection are central to the review's framing."
+  }
+ ],
+ "links": [
+  {
+   "label": "Taylor 2026 (DOI)",
+   "url": "https://doi.org/10.36849/JDD.10255"
+  },
+  {
+   "label": "Taylor 2026 (PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42826152/"
+  }
+ ],
+ "suggests": "What if you used it as a checklist? When the next brightening headline arrives, ask which pathway it hits (UV, visible light, inflammation, the dermal layer) and whether deep skin was in the trial. Abstract only.",
+ "run": "2026-11-22",
+ "id": "2026-11-22-hyperpigmentation-fundamentals-skin-of-color-review",
+ "status": "Watch",
+ "estimateNote": "Prices are as printed on the pages named, read on 22 Nov 2026. Anything marked EST is a guess; none appear here."
+}

@@ -2,6 +2,690 @@
 
 ---
 
+# [ENTRY] Tinted sunscreens on Fitzpatrick III to VI: a split-face colour-match study found the 'universal' shade rejected on deeper skin, and the deepest shades fixing white cast but not undertone
+- **Verdict:** TRY | **Lane:** Black and melanin-rich skin | **Run:** 2026-11-22
+- **Evidence:** 2 of 5. Randomised, double-blind split-face colour and acceptability study, single timepoint (15 minutes), descriptive statistics only. Full text (PMC) read.
+- **Human trial:** yes | **Skin-tone data:** Fitzpatrick III 10, IV 10, V 10, VI 10; 31 of 40 African American. Results shown mainly as III to IV versus V to VI combined.
+- **Tags:** tinted sunscreen, iron oxide, visible light, shade match, white cast, Fitzpatrick III-VI, undertone, split-face, brand-employee authors, cosmetic/OTC, follow-up to 3 Nov visible-light review
+
+## EXECUTIVE SUMMARY
+In 40 adults (10 each at Fitzpatrick III, IV, V and VI) the 'universal' mineral tint was not chosen by anyone at V or VI after a swatch test; the dark hybrid tint was picked by 8 of 10 at each of V and VI and scored best, but colour match for deep shades lagged white-cast scores. Brand-employee authors tested their own line, so treat product rankings as soft; the shade-testing habit is the usable part.
+- Observation (full text read): single-centre, double-blind, randomised split-face study, n = 40, exactly 10 each at Fitzpatrick III, IV, V and VI; 31 African American, 7 Hispanic/Latin, 2 Asian. Seven commercial tinted sunscreens: four 'tailored' mineral shades from one brand (original, medium, medium-deep, deep), one 'universal' mineral, and two hybrid (organic plus inorganic) tints, light and dark. Brands, SPF and iron-oxide content are not stated for most.
+- Observation: after a jawline swatch test each person tried one tailored shade and one comparator at 1 mg/cm2, rated at 15 minutes by a dermatologist and by themselves on 9-point scales (top box 8 to 9), plus imaging (L*, a*, b*, delta E, ITA). Statistics were descriptive; no p-values.
+- Observation: the 'universal' mineral tint was not selected by any participant at V or VI ('immediate aesthetic unsuitability'). In V and VI, the dark hybrid was chosen by 8 of 10 in each type and rated best; the deep and medium-deep tailored shades followed; the medium tailored shade and the light hybrid had the worst white-cast scores (40% and 50% 'no white cast' by participants at V to VI).
+- Observation: for participants at V and VI, deep tailored shades scored 88% or higher on no white cast but only about 75 to 82% on colour match; the authors write that modern formulations 'primarily achieve cosmetic success for FST III to IV'.
+- Inference: undertone mismatch (yellow or grey cast) rather than white cast alone is the remaining failure at deep tones; the authors say Fitzpatrick type misses undertone. Cells are tiny (2 to 10 per product per type), so rankings are suggestive.
+- Not measured: visible-light protection itself. The paper states iron oxides are needed for it but tested colour only.
+
+## FIT AND REPLACEMENT LOGIC (my judgment, not a measurement)
+- **Fit for you:** Strong Pigment-prone, deeper skin: the study is built around her question (visible-light tint that does not look ashy). Strong on population fit, soft on product ranking.
+- **Barrier:** Unknown. Barrier effects were not assessed; these are mineral and hybrid tints.
+- **Retinoid:** Partial. Daily sun protection is a standard companion to a retinoid; nothing retinoid-specific was tested.
+- **Breakout risk:** Unknown. Breakout risk was not assessed.
+- **Season:** Strong. Visible-light and UV season: the point of a tint is to keep daily use going. Adherence depends on looking acceptable, which is what the study measured.
+- **What it displaces:** Swap, not add: it changes how a tinted sun product is chosen (swatch in daylight on the jawline, avoid 'universal' shades, check undertone), not what else is in the routine.
+
+## WHAT IT IS
+A cosmetic-acceptability study, not a pigment trial. It asks whether tinted mineral and hybrid sunscreens look right on people from Fitzpatrick III to VI. It matters because earlier work names shade mismatch as a barrier to daily visible-light protection.
+
+## MECHANISM
+Swatch test, then tint on half the face [applied] -> Iron oxide blocks visible light [stated] -> Universal shade rejected at V to VI; dark hybrid best [human] -> Better match, more daily use [inferred]
+1. Applied: one tailored shade and one comparator tint on each side of the face, 1 mg/cm2, assessed at 15 minutes (applied).
+2. Stated: iron oxides are the filter class that blocks visible light; the paper cites other work and did not measure it (stated).
+3. Observed: white cast and colour match scores fell as skin got deeper for most products; deeper tailored shades and a dark hybrid held up better (human).
+4. Inferred: if a tint looks wrong, people use less of it or stop, so the protective benefit depends on acceptance (inferred).
+- **Inference, not observation:** The adherence link is the authors' argument and my inference; the study did not follow anyone's behaviour.
+
+## STUDIES
+### Dumbuya H, Yamamoto MM, Munoz L, Danoy A, Hernandez TK, Colomb L, Draelos ZD. Color Evaluation of Tinted Sunscreens on Diverse Skin Tones. J Cosmet Dermatol. 2026;25(10):e71240.
+- **Read depth:** Full text (PMC) read 22 Nov 2026 through a PubMed full-text tool; figures not viewed (several values appear only in figures)
+- **Design:** Single-centre, double-blind, randomised split-face, n = 40, 80 product applications; each person self-selected a tailored shade and a comparator after a jawline swatch test; 15-minute assessment; dermatologist and participant 9-point questionnaires plus imaging.
+- **Who was included:** Adults 18 and over with self-perceived uneven tone or dullness; Fitzpatrick III, IV, V, VI at 10 each; 31 African American, 7 Hispanic/Latin, 2 Asian. Age and sex split not stated.
+- **Effect size:** No inferential statistics or p-values; percentages are of very small groups (2 to 10 per cell).
+- **Placebo comparison:** Not applicable: no untinted control; comparisons are between tints.
+- **Material outcome:** The practical signal (universal shade rejected, undertone still mismatched at V to VI) is material to buying decisions. Whether it translates to more daily use is untested.
+- **Adverse events:** Not reported.
+- **Funding and conflicts:** Three authors are employees of La Roche-Posay (L'Oreal USA), three are employees of a contract imaging company, one is a researcher and consultant for L'Oreal USA; four of the seven test products were the sponsor brand's. The paper declares no conflicts of interest despite this.
+- **Limits:** Authors: uneven, small subgroups from self-selection; low power so no p-values; a single blinded dermatologist; Fitzpatrick type misses undertone. Mine: comparator brands, SPF and iron-oxide levels are undisclosed; one time point at 15 minutes, no wear, sweat or transfer test; colorimetry shown only for chosen cases; the authors' 'broad failure at V to VI' sits oddly against dermatologist scores of 75% or higher on most measures.
+  - Dermatologist, V to VI: 'no white cast' 75% or higher for nearly all products except the medium tailored shade (40%). Colour match: dark hybrid above 90%, deep tailored 75%, light hybrid 75%, medium-deep tailored 72%.
+  - Participants, V to VI: 'no white cast' 40% (medium tailored), 50% (light hybrid), 88% or higher for deeper shades; colour match 82% (medium-deep) and 75% (deep) despite 91% and 100% on white cast.
+  - Selections at V and VI: dark hybrid chosen by 8 of 10 at each type; the 'universal' mineral by none (it was chosen by 2 at III and 3 at IV).
+  - Colorimetry: only hand-picked case examples are given (one type VI case: dark hybrid delta ITA -4.89 vs deep tailored -1.84, both rated highly); other type VI faces showed 'pronounced yellow deposit' (data not shown).
+
+## CLAIMS CHECK
+- Universal-shade tinted sunscreens work on all skin tones | source: Marketing pattern named in the paper | Contradicted in this sample: unanimous rejection at V to VI after swatching, and poor feedback even at IV.
+- Iron-oxide tints protect against visible light | source: Stated in the paper, cited from other work | Not tested here. See the 3 Nov visible-light entry for the review-level evidence.
+
+## PRODUCTS AND FORMULATIONS
+The paper masks most brands. Four of the seven products are La Roche-Posay US 'tailored' tinted mineral shades whose exact product name is not given in the text I read. I did not open a product page for any tint, so nothing here is verified as a buyable product.
+- **La Roche-Posay US tailored tinted mineral sunscreens (original, medium, medium-deep, deep)** (La Roche-Posay (L'Oreal USA)): not found. unverified: product name, ingredients, SPF and iron-oxide content are not stated in the paper; US line, availability in Canada not checked. [Not opened; named only as a category in the paper (unverified)]
+
+## HOW TO ADAPT IT
+- Swatch a tint along the jawline in daylight and judge it after 15 minutes, not at the moment of applying.
+- Count yellow, grey or ashy cast as a miss even if there is no white cast.
+- Treat shade names as marketing: the paper's deep tailored shades matched best but still lagged on colour match at the deepest tones, and a darker hybrid did best in this sample.
+- A tint that is a close but imperfect match can often be corrected by layering over a non-tinted base, but that was not tested here.
+
+## WHAT TO EXPECT, AND WHEN
+- **At application:** Colour and white cast are visible within 15 minutes; this is the entire time frame the study covered.
+- **Over a day:** Wear, transfer and colour shift were not tested.
+
+## SAFETY
+- **Contraindications and unknowns:** None reported; sunscreen filters and fragrance sensitivities apply as usual. Nothing about interaction with retinoids or acids was tested.
+- **Side benefits:** Not reported.
+
+## DOES IT TRANSFER?
+Does it transfer to you? Population transfer is good: 20 of 40 participants were type V or VI and 31 of 40 were African American. The method (swatch before buying, avoid universal shades, check undertone) transfers regardless of brand. The product ranking does not transfer: undisclosed comparators, tiny cells, and the sponsor's own line in the test set.
+
+## WHAT WOULD CHANGE THE VERDICT
+- Independent replication with named products and published iron-oxide content
+- Results by individual Fitzpatrick type with p-values and a longer wear test
+- A trial linking shade match to actual daily use or pigment outcome
+
+## COST AND MARKETS
+- **All markets** (unknown): not found (the paper does not name the products or prices)
+- **Buzz check:** Not applicable: products are masked in the paper beyond four tailored shades from one brand's US line, whose page I did not open.
+
+## SOURCES
+- [Dumbuya H et al. 2026 (DOI)](https://doi.org/10.1111/jocd.71240)
+- [Dumbuya H et al. 2026 (PubMed)](https://pubmed.ncbi.nlm.nih.gov/43047227/)
+- [Dumbuya H et al. 2026 (full text)](https://pmc.ncbi.nlm.nih.gov/articles/PMC13655295/)
+
+## CONFIDENCE AND GAPS
+- Read in full: the PMC text (methods, results, discussion, tables).
+- Not read: figures, supplementary data, any product page.
+- Not found: product names, SPF values, iron-oxide content for most products, any prices.
+- Searched on 2026-11-22
+
+---
+
+# [ENTRY] Textured hair breaks by fatigue far more than straight hair: a 2026 bench series shows break risk rising from curl type 2 to 4, with huge person-to-person spread
+- **Verdict:** WATCH | **Lane:** Hair and scalp | **Run:** 2026-11-22
+- **Evidence:** 2 of 5. Ex vivo single-fibre mechanical testing (three linked papers from the same cohort); no wearer outcomes; industry-consortium funded. Full text (PMC) read.
+- **Human trial:** none found | **Skin-tone data:** Hair-level data from US and South African panellists, Walker types 2 to 4; no scalp or skin-tone data. First paper used a single commercial hair batch.
+- **Tags:** breakage, fatigue testing, curl type, Walker 3C-4C, hygral, grooming force, bench study, industry consortium, relaxer, Int J Cosmet Sci
+
+## EXECUTIVE SUMMARY
+In single-fibre fatigue tests, textured hair needed about 90% fewer cycles to fail at the same stress than blended brown hair, and in about 133 panellists the chance a fibre breaks within 500 cycles rose from under 1% (type 2A/2B) to about 19 to 29% (type 4); some tight-curl panellists had hair as resistant as the control. Bench data, one commercial hair source for the first paper, consortium-funded.
+- Observation (full text read, Evans Part I): one bag of commercial virgin textured hair (rated L'Oreal type VII) vs blended brown hair, 75 fibres per test, 115 MPa, 60% relative humidity, capped at one million cycles. Tensile break stress was only modestly lower in textured hair; cycles to failure were about 90% lower. A 10% rise in stress cut mean cycles from 9,680 to 3,850. About 10% of fibres failed very early.
+- Observation (Part II, about 133 panellists): median 500-cycle break probability by Walker subtype: 2A 0.6%, 2B 0.4%, 2C 1.3%, 3A 1.5%, 3B 4.9%, 3C 9.4%, 4A 19.4%, 4B 25.8%, 4C 28.5%. Characteristic lifetime by subtype: 2A 128,000; 3C 38,400; 4A 14,800; 4B 7,400; 4C 5,900 cycles (the 3C value breaks the smooth trend; one 3A value has a typo in the text).
+- Observation: spread within a subtype was very large (2B lifetimes from about 5,000 to 140,000; type 4A over two orders of magnitude); some tight-curl panellists exceeded the blended control by more than 3-fold. Shape parameters are fragile: removing 2 of 75 fibres moved one panellist's from 0.74 to 1.44.
+- Observation (Robinson, 32 panellists, over 1,440 break pairs): type 4 breaks were mostly tears (48%) and splits (10%), with clean 'male/female' breaks only 21% of the time versus 66% in type 2; the authors suggest twisting and untwisting forces open longitudinal cracks.
+- Observation (ex vivo soaks on isolated fibres, one hair source): 10% glycerol cut cycles to failure by about 50%; 5% maleic acid roughly doubled lifetime; 5% chloro-resorcinol about tripled lifetime but nearly doubled the 500-cycle break probability; lifetime fell steeply as humidity rose (30% RH 107,000 cycles vs 90% RH 800).
+- Inference: the data support 'textured hair is far more vulnerable to repeated low-level loading', not a recipe. Grooming forces, humidity and relaxer history interacted in the bench, but real heads, products and combing were not tested.
+
+## FIT AND REPLACEMENT LOGIC (my judgment, not a measurement)
+- **Fit for you:** Partial Tight, high-porosity curl types: close match for the question (why does it break at combing forces that look gentle). The practical advice is thin.
+- **Barrier:** Unknown. Skin barrier not addressed; this is about the hair fibre.
+- **Retinoid:** Unknown. Not addressed.
+- **Breakout risk:** Unknown. Not addressed.
+- **Season:** Partial. Humidity changed fibre life in the bench (30% vs 90% relative humidity), so weather and indoor heating may matter, but this is ex vivo.
+- **What it displaces:** Nothing to add or remove; it frames what to measure (breakage per grooming pass, not single pulls) and why high-grooming-force steps matter.
+
+## WHAT IT IS
+Three papers in a 2026 textured-hair themed supplement of the International Journal of Cosmetic Science using single-fibre fatigue (repeated stretching at a stress below the break point) to compare hair types. Standard one-pull tensile tests hide the difference; fatigue shows it.
+
+## MECHANISM
+Single fibres, 115 MPa, 60% RH, repeated cycles [applied] -> Textured fibres fail in about 90% fewer cycles [cell] -> Type 4 breaks are mostly tears and splits [stated] -> Lower grooming force probably helps [inferred]
+1. Applied: repeated stretch cycles on single fibres at fixed stress and humidity (applied).
+2. Observed: textured fibres fail after far fewer cycles at the same stress, and a fraction fail very early (cell: ex vivo).
+3. Stated by the authors: premature failures and high grooming forces compound each other; type 4 fractures are mostly longitudinal tears (stated).
+4. Inferred: reducing grooming force and the number of passes over knots likely matters more than the fibre's average strength (inferred; not tested on heads).
+- **Inference, not observation:** The step from bench fatigue to what happens when combing a head, and any advice about glycerol or humidity, is my inference. The ex vivo soaks are not products.
+
+## STUDIES
+### Evans TA. Single fibre fatiguing of textured hair, Part I. Int J Cosmet Sci. 2026;48(Suppl 1).
+- **Read depth:** Full text (PMC) read 22 Nov 2026 through a PubMed full-text tool
+- **Design:** Bench: Diastron single-fibre fatigue, 75 fibres per condition, 115 MPa, 60% RH, one commercial virgin textured hair batch vs blended brown hair; humidity, relaxer and ex vivo soak conditions.
+- **Who was included:** No human participants; one commercial hair source.
+- **Effect size:** Large ratios as above; one hair source, so between-source variability is unknown.
+- **Placebo comparison:** Control is blended brown hair, not a treated-versus-untreated comparison on the same hair for most results.
+- **Material outcome:** Large in the bench; wearer relevance untested.
+- **Adverse events:** Not applicable.
+- **Funding and conflicts:** Industry consortium: the text lists Aveda and Bumble and Bumble (Estee Lauder), BASF, Croda, L'Oreal, Lubrizol, Procter and Gamble, Symrise, Syensqo, Unilever and TRI Princeton as sponsors; authors are at TRI Princeton (and, for image analysis, a company that sells the imaging system); no conflicts declared.
+- **Limits:** One hair source; grooming-force multiples are cited from other papers; shape parameter sensitive to outliers; ex vivo soaks are not products.
+  - Cycles to failure about 90% fewer than blended hair at the same stress; over 50% of textured fibres failed within 10,000 cycles vs about 25% of the control.
+  - Relaxer: cycles to fail at the test stress fell from 9,680 to 65.
+  - Humidity: characteristic lifetime 107,000 cycles at 30% RH vs 800 at 90% RH.
+  - Soaks: 10% glycerol -50% lifetime; 5% maleic acid about doubled lifetime; 5% chloro-resorcinol about tripled it but nearly doubled early breakage probability.
+### Evans TA. Single fibre fatiguing of textured hair, Part II (panellist hair). Int J Cosmet Sci. 2026;48(Suppl 1).
+- **Read depth:** Full text (PMC) read 22 Nov 2026 through a PubMed full-text tool
+- **Design:** Fatigue testing on hair from about 133 panellists by Walker subtype; 75 fibres each at 115 MPa and 60% RH.
+- **Who was included:** Women from the US and South Africa panel described in the companion scalp study; subtype n from 7 to 30 (2A 15, 2B 9, 2C 9, 3A 7, 3B 9, 3C 10, 4A 29, 4B 30, 4C 15).
+- **Effect size:** Trend by subtype; no inferential statistics because of scatter.
+- **Placebo comparison:** Not applicable.
+- **Material outcome:** The within-type spread means a curl-type average is a poor predictor for one person.
+- **Adverse events:** Not applicable.
+- **Funding and conflicts:** Industry consortium: the text lists Aveda and Bumble and Bumble (Estee Lauder), BASF, Croda, L'Oreal, Lubrizol, Procter and Gamble, Symrise, Syensqo, Unilever and TRI Princeton as sponsors; authors are at TRI Princeton (and, for image analysis, a company that sells the imaging system); no conflicts declared.
+- **Limits:** Natural versus habit-caused damage cannot be separated; small cells in 2B to 3C; no inferential stats; no wearer outcome.
+  - 500-cycle break probability by subtype: 0.6%, 0.4%, 1.3%, 1.5%, 4.9%, 9.4%, 19.4%, 25.8%, 28.5% (2A to 4C).
+  - Spread: 2B lifetimes about 5,000 to 140,000; 4A over two orders of magnitude; some tight-curl panellists beat the control by more than 3-fold.
+### Robinson et al. Effects of curl type on fracture patterns of hair fibres. Int J Cosmet Sci. 2026;48(Suppl 1).
+- **Read depth:** Full text (PMC) read 22 Nov 2026 through a PubMed full-text tool
+- **Design:** 32 panellists (16 US, 16 SA; type 2 n=5, type 3 n=8, type 4 n=19); over 1,440 broken fibre ends classified at x200 by a single scientist.
+- **Who was included:** Same panel as above.
+- **Effect size:** Percent distributions as above.
+- **Placebo comparison:** Not applicable.
+- **Material outcome:** Suggests different failure modes, which may need different fixes; mechanism not proven.
+- **Adverse events:** Not applicable.
+- **Funding and conflicts:** Industry consortium: the text lists Aveda and Bumble and Bumble (Estee Lauder), BASF, Croda, L'Oreal, Lubrizol, Procter and Gamble, Symrise, Syensqo, Unilever and TRI Princeton as sponsors; authors are at TRI Princeton (and, for image analysis, a company that sells the imaging system); no conflicts declared.
+- **Limits:** Type 2 n=5; single-rater classification; dry hair only; combing damage may fibrillate fibres differently than fatigue.
+  - Share of breaks, type 2 / 3 / 4: clean 'male/female' 66 / 62 / 21%; tear 17 / 21 / 48%; split 0 / 3 / 10%; type 4 differed from types 2 and 3 on all three (p < 0.05).
+
+## CLAIMS CHECK
+- Tight curl types have weak hair | source: Common framing | Not what the data say: tensile strength differs modestly; resistance to repeated loading differs a lot, and individual spread is huge, with some tight-curl panellists as resistant as the control.
+- Humectant soaks protect hair | source: Product-marketing pattern | Ex vivo, 10% glycerol soak cut fibre life by about 50% in this test; not a product test, but it is a reason not to assume humectants protect.
+
+## PRODUCTS AND FORMULATIONS
+No product was tested. Treatments in the paper were soaks on isolated fibres, so nothing is named as buyable.
+
+## HOW TO ADAPT IT
+- Nothing to adopt directly. The usable frame: breakage tracks repeated low-level loading, so count passes and force (combing a section many times, tight styles) rather than relying on whether the hair 'feels strong' when pulled once.
+- If testing anything, compare matched sections on the same head with the same tool and count short fragments per pass; one hair source and bench data mean the paper cannot say which product or step to change.
+
+## WHAT TO EXPECT, AND WHEN
+- **Not applicable:** Bench data; no timeline for a wearer.
+
+## SAFETY
+- **Contraindications and unknowns:** Not applicable. The relaxer result (65 cycles) is a bench figure on one hair source and should not be generalised to individual relaxed hair.
+- **Side benefits:** Not applicable.
+
+## DOES IT TRANSFER?
+Does it transfer to you? By mechanism, repeated-load fatigue is a better model of daily combing than a single pull, so the framing transfers to tight curl types. The numbers (cycles at 115 MPa and 60% RH on dry fibres) do not translate to a head, and the huge spread within a type means averages cannot predict one person. The consortium funders sell hair-care products.
+
+## WHAT WOULD CHANGE THE VERDICT
+- A wearer study linking fatigue-test results to breakage counted on heads
+- Tests of finished products, not soaks, on more than one hair source
+- Independent funding and replication
+
+## COST AND MARKETS
+- **All markets** (unknown): not applicable (no product tested; ex vivo treatments were soaks on isolated fibres)
+- **Buzz check:** Not applicable. Funders sell hair treatments; the soak results (maleic acid, chloro-resorcinol, glycerol) are not products tested in use.
+
+## SOURCES
+- [Evans TA et al. 2026 (DOI)](https://doi.org/10.1111/ics.70142)
+- [Evans TA et al. 2026 (PubMed)](https://pubmed.ncbi.nlm.nih.gov/42971788/)
+- [Evans TA et al. 2026 (full text)](https://pmc.ncbi.nlm.nih.gov/articles/PMC13727698/)
+- [Evans TA et al. 2026 (DOI)](https://doi.org/10.1111/ics.70143)
+- [Evans TA et al. 2026 (PubMed)](https://pubmed.ncbi.nlm.nih.gov/42971793/)
+- [Evans TA et al. 2026 (full text)](https://pmc.ncbi.nlm.nih.gov/articles/PMC13727709/)
+- [Robinson et al et al. 2026 (DOI)](https://doi.org/10.1111/ics.70095)
+- [Robinson et al et al. 2026 (PubMed)](https://pubmed.ncbi.nlm.nih.gov/42971784/)
+- [Robinson et al et al. 2026 (full text)](https://pmc.ncbi.nlm.nih.gov/articles/PMC13727700/)
+
+## CONFIDENCE AND GAPS
+- Read in full: all three papers via PMC.
+- Not read: the other supplement papers beyond abstract (porosity methods, combing methods).
+- Gap: no wearer outcome and no product test in any of the three.
+- Searched on 2026-11-22
+
+---
+
+# [ENTRY] Two new registrations for a polynucleotide gel (Rejuran S) under the eyes and on neck lines, from its Korean maker: single-arm, observational, and capped at Fitzpatrick type V
+- **Verdict:** WATCH | **Lane:** Clinic and medspa incl. Korean clinics | **Run:** 2026-11-22
+- **Evidence:** 1 of 5. Trial registry records, observational, single-arm; one read in full, the other only as a search listing. No results.
+- **Human trial:** yes | **Skin-tone data:** Fitzpatrick I to V only (periorbital record); the neck-line record was not opened.
+- **Tags:** polynucleotide, PN, Rejuran, periorbital hollowing, neck lines, cannula, Fitzpatrick I-V, observational, no comparator, manufacturer-sponsored, registry
+
+## EXECUTIVE SUMMARY
+PharmaResearch (Korea) registered observational, no-comparator studies of its DOT PN polynucleotide gel (Rejuran S): deep-plane cannula injections for periorbital hollowing (30 people, Malaysia, Singapore, Thailand; starts 7 Dec 2026) and dual-plane injection for horizontal neck lines (30 people, start 15 Nov 2026). The hollowing record caps eligibility at Fitzpatrick I to V, so the deepest skin tones are excluded by design.
+- Observation (registry record NCT07912814 read in full): sponsor PharmaResearch Co., Ltd.; observational; 30 adults aged 25 to 65 with visible periorbital hollowing; deep-plane injections with a blunt cannula, 4.0 mL in total per visit at weeks 0, 4, 8 and 12; no comparison group; outcomes by 3D imaging at weeks 16, 20 and 24 (tear-trough depth and brow height primary; wrinkles, pores and brown spots secondary); start 7 Dec 2026; sites in Kuala Lumpur, Singapore and Bangkok.
+- Observation: eligibility is Fitzpatrick I to V. Exclusions include prior periorbital filler or fat grafting at any time, keloid or hypertrophic scarring history, anticoagulant use, and autoimmune disease.
+- Observation (search listing only, record not opened): NCT07912879, same sponsor, dual-plane PN injection for horizontal neck lines, 30 people, observational, start 15 Nov 2026, three sites.
+- Observation: brown spots appear as a secondary imaging outcome on the periorbital study, which is relevant to pigment-prone skin but cannot be interpreted without a comparator.
+- What changed since last run: the 8 Nov entry on injectable polynucleotides around the eyes (a systematic review of six small trials in Fitzpatrick III to V cohorts) is now joined by the maker's own post-market plan, again without type VI participants.
+
+## FIT AND REPLACEMENT LOGIC (my judgment, not a measurement)
+- **Fit for you:** Weak Korean-clinic lane: polynucleotide injectables are a common Korean-clinic offering, and this is the maker's own post-market data. Population fit is limited by the Fitzpatrick I to V cap.
+- **Barrier:** Unknown. Not assessed or not stated in what I read.
+- **Retinoid:** Unknown. Not assessed or not stated in what I read.
+- **Breakout risk:** Unknown. Not assessed; injection-site pigment change and keloid history are exclusion topics for a clinician to discuss.
+- **Season:** Unknown. Not assessed or not stated in what I read.
+- **What it displaces:** Not applicable; a clinic procedure. If ever considered, it would be compared with other injectables or stand alone, a question for the injector.
+
+## COST AND MARKETS
+- **All markets** (unknown): not found (procedure pricing varies by clinic)
+- **Buzz check:** Cannot judge: no price data read; the evidence is a manufacturer's no-control design.
+
+## SOURCES
+- [ClinicalTrials.gov NCT07912814 (periorbital hollowing)](https://clinicaltrials.gov/study/NCT07912814)
+- [ClinicalTrials.gov NCT07912879 (neck lines, listing only)](https://clinicaltrials.gov/study/NCT07912879)
+
+---
+
+# [ENTRY] PP405 0.05% topical gel for female pattern hair loss: a 200-woman, vehicle-controlled phase 2 trial that began on 10 Nov 2026 (registry record only)
+- **Verdict:** NOVEL | **Lane:** Rx / OTC / clinical | **Run:** 2026-11-22
+- **Evidence:** 1 of 5. Trial registry record only (ClinicalTrials.gov, read in full); earlier phase 2a seen only as a trade-press write-up of a company press release. No peer-reviewed results.
+- **Human trial:** yes | **Skin-tone data:** Not stated in the registry record.
+- **Tags:** androgenetic alopecia, women, topical gel, phase 2, vehicle-controlled, registry, no results, Rx candidate, hair count, company-sponsored
+
+## EXECUTIVE SUMMARY
+A company-sponsored, randomised, double-blind, vehicle-controlled phase 2 (AWAKENING) in 200 adult women with androgenetic alopecia is recruiting at six US sites; primary outcome is change in non-vellus hair count at week 24, and the record says nothing about skin tone, hair type or what the drug is. An earlier phase 2a, known only from a company press-release write-up, reported mostly subgroup numbers.
+- Observation (registry record read in full): NCT07907783, 'AWAKENING', Pelage Pharmaceuticals. Randomised 1:1, double-blind, vehicle-controlled, 200 women aged 18 to 65 with at least 6 months of androgenetic alopecia (Savin I-3, I-4, II-1, II-2), 24 weeks of treatment with PP405 0.05% gel or vehicle. Start 10 Nov 2026, primary completion Sep 2027.
+- Observation: primary outcome is change from baseline in non-vellus target-area hair count at week 24; secondary outcomes include participant-rated scalp coverage and the share with at least a 20% hair-count increase at weeks 12 and 24. Exclusions: other forms of alopecia, other hair-loss treatments within protocol windows, certain medications and conditions (specifics not in the record).
+- Observation: the record does not state skin tone, hair type, ethnicity or the drug's mechanism; sites are in six US states, including Atlanta.
+- Observation (trade-press write-up of a company press release, 23 Jun 2025, read in full): an earlier randomised, double-blind, vehicle-controlled phase 2a (NCT06393452, 78 adults aged 18 to 55) used the same 0.05% gel once daily for 4 weeks with follow-up to 12 weeks; the efficacy figure quoted was that 31% of men with a higher degree of hair loss had a greater than 20% increase in hair density at 8 weeks versus 0% on vehicle. Sex split, placebo n, confidence intervals, p values and hair counts were not stated; safety was described as well tolerated with no systemic absorption detected.
+- Inference: this is early. A phase 2 in women with a 24-week primary endpoint will give the first sizeable data, but company announcements are not a substitute for a paper, and the earlier headline number came from a subgroup of men.
+
+## FIT AND REPLACEMENT LOGIC (my judgment, not a measurement)
+- **Fit for you:** Unknown Rx hair-loss lane: of interest for the question 'what is coming for women's pattern hair loss'. Eligibility excludes other hair-loss treatments within protocol windows (specifics not in the record).
+- **Barrier:** Unknown. Not assessed or not stated in what I read.
+- **Retinoid:** Unknown. Not assessed or not stated in what I read.
+- **Breakout risk:** Unknown. Not assessed or not stated in what I read.
+- **Season:** Unknown. Not assessed or not stated in what I read.
+- **What it displaces:** Not applicable; it is a trial, not a product. If it ever became available it would sit alongside or replace an existing hair-loss treatment, a question for a clinician.
+
+## COST AND MARKETS
+- **All markets** (unknown): not applicable (investigational)
+- **Buzz check:** Not applicable (not sold).
+
+## SOURCES
+- [ClinicalTrials.gov NCT07907783](https://clinicaltrials.gov/study/NCT07907783)
+- [Dermatology Times write-up of the phase 2a press release (trade press)](https://www.dermatologytimes.com/view/pelage-s-pp405-demonstrates-efficacy-in-phase-2a-trial-for-androgenetic-alopecia)
+- [ClinicalTrials.gov NCT06393452 (phase 2a)](https://clinicaltrials.gov/study/NCT06393452)
+
+---
+
+# [ENTRY] Does skin pigment change what gets through the skin? An in vitro test of real and lab-grown pigmented skin found darker pigment but no difference in water loss or in six test compounds
+- **Verdict:** NOVEL | **Lane:** Entropy wildcard | **Run:** 2026-11-22
+- **Evidence:** 1 of 5. In vitro permeation study (excised human skin and reconstructed pigmented epidermis), abstract read; full text not opened.
+- **Human trial:** none found | **Skin-tone data:** Donor skin Fitzpatrick I/II vs V/VI; reconstructed models with African American vs Caucasian melanocytes.
+- **Tags:** permeation, pigmented skin model, reconstructed epidermis, Fitzpatrick V-VI, hydroquinone, salicylic acid, TEWL, in vitro, abstract only, no industry link seen
+
+## EXECUTIVE SUMMARY
+FDA authors compared excised human skin from Fitzpatrick I/II and V/VI donors and reconstructed pigmented epidermis (African American vs Caucasian melanocytes): pigment was higher in the darker models, but barrier function (TEWL) and permeation of caffeine, salicylic acid, testosterone, mannitol, hydroquinone and ciprofloxacin did not differ significantly. In vitro, abstract only, sample sizes not stated.
+- Observation (abstract read): the study assessed excised human skin from donors of Fitzpatrick I/II and V/VI and reconstructed pigmented epidermis models with African American or Caucasian melanocytes for in vitro permeation testing.
+- Observation: pigmentation was higher in the V/VI and African American models; there were no significant differences in barrier function (TEWL) or in the permeation of the six test compounds (caffeine, salicylic acid, testosterone, mannitol, hydroquinone, ciprofloxacin).
+- Observation: no industry link visible in the author affiliations (US FDA authors). Sample size, donor numbers and the statistical tests were not stated in the abstract.
+- Inference: an absence of a significant difference in a small in vitro set is not proof of equivalence, and single compounds in a vehicle are not a finished product on a real face. The useful reading is narrow: how deep a topical goes may not scale with melanin; how skin responds can still differ.
+
+## FIT AND REPLACEMENT LOGIC (my judgment, not a measurement)
+- **Fit for you:** Partial Relevant to 'what transfers from lighter-skin trials by mechanism': it suggests absorption of some compounds is not obviously different across pigment levels, while response may still differ.
+- **Barrier:** Partial. No difference in barrier function (TEWL) was found between the models, in vitro.
+- **Retinoid:** Unknown. Not assessed or not stated in what I read.
+- **Breakout risk:** Unknown. Not assessed or not stated in what I read.
+- **Season:** Unknown. Not assessed or not stated in what I read.
+- **What it displaces:** Not applicable.
+
+## COST AND MARKETS
+- **All markets** (unknown): not applicable
+- **Buzz check:** Not applicable.
+
+## SOURCES
+- [Eur J Pharm Sci 2026 (DOI)](https://doi.org/10.1016/j.ejps.2026.107681)
+- [PubMed record](https://pubmed.ncbi.nlm.nih.gov/42830176/)
+
+---
+
+# [ENTRY] Fundamentals of hyperpigmentation in skin of color: an October 2026 review by six skin-of-colour specialists puts visible light, inflammation and a damaged basement membrane at the centre
+- **Verdict:** WATCH | **Lane:** Black and melanin-rich skin | **Run:** 2026-11-22
+- **Evidence:** 2 of 5. Narrative review by recognised skin-of-colour experts, abstract read; full text not opened (journal page not retrieved).
+- **Human trial:** none found | **Skin-tone data:** Review; authors emphasise Fitzpatrick III to VI under-representation in trials.
+- **Tags:** hyperpigmentation, skin of color, opsin-3, visible light, basement membrane, melasma, PIH, review, expert authors, abstract only, evidence gap
+
+## EXECUTIVE SUMMARY
+A narrative review of hyperpigmentation literature from 2000 to 2026 (Taylor, Desai, Frey, Elbuluk, Grimes, Alexis; J Drugs Dermatol, Oct 2026) says pigment formation goes beyond melanocyte overactivity, with visible light acting through opsin-3, inflammatory and hormonal signalling, and in melasma basement-membrane disruption; it recommends multimodal treatment and names the evidence gap for Fitzpatrick III to VI. Abstract only.
+- Observation (abstract read): the authors reviewed PubMed and Medline literature from 2000 to 2026 with priority to randomised trials, meta-analyses, large epidemiologic series and consensus statements.
+- Observation: they state that pigment formation involves visible light acting through opsin-3, inflammatory and hormonal signalling, and, in melasma, basement-membrane disruption with a senescent dermal environment; that multimodal therapy is supported by clinical and meta-analytic evidence and recent international consensus; that quality-of-life impairment is consistent across populations; and that diagnostic tools and machine-learning algorithms underperform in skin of colour.
+- Observation: the conclusion is that closing the evidence gap for skin of colour needs inclusive trial design, validated diagnostic tools and standardised outcome measures.
+- Inference: it is a useful reference to check any single-study headline against, but it adds no new data and I have not read the body, so I cannot say how the evidence for individual agents is graded.
+
+## FIT AND REPLACEMENT LOGIC (my judgment, not a measurement)
+- **Fit for you:** Partial Orientation reading for pigment-prone deep skin: it restates the pillars (UV and visible-light protection, inflammation control, multimodal therapy) and the gap in inclusive trials.
+- **Barrier:** Unknown. Not assessed or not stated in what I read.
+- **Retinoid:** Unknown. Not assessed or not stated in what I read.
+- **Breakout risk:** Unknown. Not assessed or not stated in what I read.
+- **Season:** Partial. Visible light and UV protection are central to the review's framing.
+- **What it displaces:** Not applicable; a framing document, not a product or procedure.
+
+## COST AND MARKETS
+- **All markets** (unknown): not applicable
+- **Buzz check:** Not applicable.
+
+## SOURCES
+- [Taylor 2026 (DOI)](https://doi.org/10.36849/JDD.10255)
+- [Taylor 2026 (PubMed)](https://pubmed.ncbi.nlm.nih.gov/42826152/)
+
+---
+
+# [ENTRY] Fractional pigment toning for sun spots in darker skin types: a 2026 review says it does not remove the risk of dark rebound marks but may limit epidermal injury at conservative settings
+- **Verdict:** WATCH | **Lane:** Tools, devices and clinic | **Run:** 2026-11-22
+- **Evidence:** 1 of 5. Narrative review, abstract read; full text not opened.
+- **Human trial:** none found | **Skin-tone data:** 'Darker skin types'; Fitzpatrick range not stated in the abstract.
+- **Tags:** fractional laser, pigment toning, solar lentigines, darker skin, PIH risk, conservative settings, review, abstract only, no industry link seen
+
+## EXECUTIVE SUMMARY
+A narrative review in Facial Plastic Surgery Clinics (epub 24 Oct 2026, Philippine and Thai university authors) on fractional pigment toning for solar lentigines in darker phototypes concludes that fractionation does not eliminate post-inflammatory hyperpigmentation but, with conservative settings, careful patient selection and photoprotection, may limit epidermal injury. Abstract only; Fitzpatrick range not stated in the abstract.
+- Observation (abstract read): the review covers fractional pigment toning for solar lentigines in darker skin types and states that fractionation does not eliminate post-inflammatory hyperpigmentation but may limit epidermal injury when combined with conservative settings, patient selection and photoprotection.
+- Observation: authors are from Philippine and Thai university dermatology departments; no industry link is visible in the affiliations.
+- Observation: the abstract does not give the Fitzpatrick range, the number of studies reviewed, device models or settings.
+- Inference: the take-away is procedural, not a result: for deep skin the planning (test spot, low energy, interval, sun avoidance) matters more than the device name. I have not read the body, so I cannot say what settings or evidence the authors cite.
+
+## FIT AND REPLACEMENT LOGIC (my judgment, not a measurement)
+- **Fit for you:** Partial Device lane: relevant to anyone weighing laser toning for sun spots on deep skin, where rebound pigment is the main risk. Prescriber and settings decide the outcome.
+- **Barrier:** Unknown. Not assessed or not stated in what I read.
+- **Retinoid:** Unknown. Not assessed or not stated in what I read.
+- **Breakout risk:** Weak. Rebound pigment is the stated risk; conservative settings reduce but do not remove it.
+- **Season:** Partial. Photoprotection is named as part of the approach.
+- **What it displaces:** Not applicable; a clinic procedure. Questions for the treating clinician rather than a thing to start.
+
+## COST AND MARKETS
+- **All markets** (unknown): not found
+- **Buzz check:** Not applicable.
+
+## SOURCES
+- [Facial Plast Surg Clin North Am 2026 (DOI)](https://doi.org/10.1016/j.fsc.2026.09.013)
+- [PubMed record](https://pubmed.ncbi.nlm.nih.gov/43045401/)
+
+---
+
+# [ENTRY] Curl type, wash frequency and scalp health: in 243 women, long gaps between washes and tension styling clustered with the tightest curl type, and one week of every-other-day washing erased most scalp differences
+- **Verdict:** WATCH | **Lane:** Hair and scalp | **Run:** 2026-11-22
+- **Evidence:** 2 of 5. Cross-sectional baseline plus a one-week single-arm washing intervention (two linked papers, one cohort); industry consortium funded. Full text (PMC) read for both.
+- **Human trial:** yes | **Skin-tone data:** Walker types 2, 3 and 4; type 4 largely African American (US) and Black (South Africa); scalp colour (ITA) averaged -3.9, -18.6 and -49.3 for types 2, 3 and 4.
+- **Tags:** scalp, wash frequency, curl type, Walker type, 4A/4B, seborrheic dermatitis, traction alopecia, sebum, IL-1 alpha, industry consortium, one-week intervention, Int J Cosmet Sci
+
+## EXECUTIVE SUMMARY
+A two-part US and South Africa study (118 and 125 women, Walker types 2 to 4) found that 36 to 59% of the tightest-curl group went 14 or more days between washes and that frontal traction alopecia was seen in 82% (US) and 48% (SA) of type 4; after one supervised week of washing every other day, scalp lipid, pH and a cytokine marker no longer differed by curl type. It is a one-week, single-arm, industry-consortium study, so it shows habits move scalp measures, not that more washing is better long term.
+- Observation (full text read): 243 premenopausal or perimenopausal women aged 18 to 55 with untreated hair, in Piscataway, NJ (Jul to Aug 2019) and Cape Town (Nov to Dec 2019). US: Walker type 2 n=40, type 3 n=39, type 4 n=39. South Africa: type 2 n=40, type 3 n=39, type 4 n=46. Type 4 was mainly African American (US) and Black (SA).
+- Observation, baseline habits: 36% of US type 4 and 59% of SA type 4 went 14 or more days between washes versus 0% and 18% of type 2; in the past year, US type 4 vs type 2 used braids 62% vs 35%, weaves 36% vs 0%, scarves 64% vs 5%. Self-reported dry scalp 21 of 39 (US type 4) vs 5 of 40 (type 2). Dermatologist-scored seborrheic dermatitis 46% (US type 4) vs 20% (type 2); in SA only about 2% for either, which the authors attribute to different graders.
+- Observation: frontal traction alopecia in US type 4 82%, SA type 4 48%, US type 3 36%, SA type 3 0%, type 2 0%.
+- Observation, intervention: one supervised wash, then washing every other day for a week with a standard shampoo and conditioner (4 washes), braids taken out and not redone, no scarves, wigs, heat or other products. Everyone rated their scalp as cleaner, less itchy and less dandruff-prone; scalp lipid fell 15%, sebum lipid 21%, pH fell 0.11 (4.98 to 4.87), and curl-type differences in lipid and pH were no longer significant.
+- Observation, markers: baseline IL-1 alpha was 2.8-fold (US) and 3.3-fold (SA) higher in type 4 than type 2 in a hand-picked subsample of 80 (lowest-sebum type 2 against highest-sebum type 4); both fell after washing. Visible scalp scaling did not fall in type 4 after the week, which is the group the authors most wanted to help.
+- Inference: the baseline scalp differences by curl type look largely driven by wash frequency and styling, not curl type alone, but a week with no control group cannot show lasting benefit or the best interval. The two papers share one cohort and are not independent confirmation.
+
+## FIT AND REPLACEMENT LOGIC (my judgment, not a measurement)
+- **Fit for you:** Strong Tight-curl, high-porosity hair with protective styles and long gaps between washes: strong match on population and question; the intervention (4 washes in a week) is not a protective-style-friendly routine.
+- **Barrier:** Partial. Washing more often lowered scalp lipid and hydration (hydration -12%); whether that helps or dries is ambiguous, and the study did not measure barrier function directly.
+- **Retinoid:** Unknown. Not addressed.
+- **Breakout risk:** Partial. Seborrheic-type scalp complaints improved by self-report; scaling in type 4 did not, and acne or folliculitis were not studied.
+- **Season:** Unknown. Season was not analysed; sites were studied in summer (US) and early summer (SA).
+- **What it displaces:** Changes cadence, not products. It would shorten gaps between scalp cleanses for a trial period, which conflicts with styles that are meant to stay in for weeks (the study had participants take braids out for the week).
+
+## WHAT IT IS
+Two companion papers from one 243-woman cohort asking whether scalp problems in tight curl types come from curl pattern or from how the hair is cared for. Part 1 covers habits, dermatologist and self-rated scalp conditions and image analysis; Part 2 covers scalp lipids (FTIR), pH, hydration and two cytokines.
+
+## MECHANISM
+Standard shampoo every other day for a week [applied] -> Scalp lipid -15%, sebum -21%, pH -0.11 [human] -> Habits, not curl alone, drive scalp measures [stated] -> Long gaps plus tension build scalp load [inferred]
+1. Applied: a standard shampoo and conditioner every other day for one week, after braids were taken out (applied).
+2. Observed: scalp and sebum lipid fell about 15 to 21%, pH fell, and differences between curl types in lipid, pH and a cytokine level disappeared (human).
+3. Stated by the authors: scalp measures track wash habit more than curl type (stated).
+4. Inferred: infrequent cleansing plus tension styles plausibly let sebum, product residue and irritation build up (inferred); the study did not test a mechanism, a control group or a longer interval.
+- **Inference, not observation:** The causal chain from long wash gaps to scalp irritation is the authors' interpretation and my inference. The design is a before-and-after in the same people over one week.
+
+## STUDIES
+### Hair curl type, hair habits and scalp health: Part 1 (habits, dermatologist and self-assessment, image analysis). Int J Cosmet Sci. 2026;48(Suppl 1). TRI Princeton and Newtone authors.
+- **Read depth:** Full text (PMC) read 22 Nov 2026 through a PubMed full-text tool; figures not viewed
+- **Design:** Cross-sectional baseline plus a one-week single-arm intervention (supervised first wash, then every other day, 4 washes), US n=118 and South Africa n=125, no control group.
+- **Who was included:** Healthy women 18 to 55, hair not coloured or chemically treated for at least 6 months, not selected for scalp problems; Walker types 2, 3 and 4; about 70% reported at least one scalp issue.
+- **Effect size:** Mostly proportions and p-values; no effect sizes with intervals are given for the intervention.
+- **Placebo comparison:** No control group; improvement cannot be separated from removing braids, removing other products and the act of a supervised wash.
+- **Material outcome:** Self-reported cleanliness and itch changes are material to the wearer; scaling in type 4 did not improve, which weakens the headline.
+- **Adverse events:** Not reported as a separate outcome.
+- **Funding and conflicts:** Industry consortium: the text lists Aveda and Bumble and Bumble (Estee Lauder), BASF, Croda, L'Oreal, Lubrizol, Procter and Gamble, Symrise, Syensqo, Unilever and TRI Princeton as sponsors; authors are at TRI Princeton (and, for image analysis, a company that sells the imaging system); no conflicts declared.
+- **Limits:** Two dermatologists whose scores differed by country; dandruff not defined in the protocol; one week of follow-up; leave-on product use not controlled; self-reported outcomes; the sample was not selected for scalp problems, so prevalence figures are not clinic prevalence.
+  - Baseline: 14 or more days between washes in 36% of US type 4 vs 0% of type 2, and 59% of SA type 4 vs 18% of type 2. Traction alopecia in type 4: 82% (US), 48% (SA).
+  - Self-reported dry scalp: US type 4 21 of 39 vs type 2 5 of 40 (p = 0.0005); oily scalp the reverse (type 4 3 vs type 2 14, p = 0.012).
+  - After one week: cleanliness (p = 0.022), itch (p = 0.036) and dandruff (p = 0.019) improved most in the least frequent washers; dryness did not change significantly (p = 0.15). Scaling did not fall in type 4.
+  - Mean scalp ITA by type 2, 3, 4: -3.9, -18.6, -49.3; scaling linked to darker skin between scales; no colour change at one week.
+### Hair curl type, hair habits and scalp health: Part 2 (scalp lipids by FTIR, pH, hydration, cytokines). Int J Cosmet Sci. 2026;48(Suppl 1).
+- **Read depth:** Full text (PMC) read 22 Nov 2026 through a PubMed full-text tool; figures not viewed
+- **Design:** Same cohort; 10 scalp sites and 20 FTIR spectra per visit, pH by meter, IL-1 alpha and IL-1RA by ELISA in a selected subsample of 80 (the 20 lowest-lipid type 2 and 20 highest-lipid type 4 per country).
+- **Who was included:** Same 243 women; cytokine subsample is extremes only.
+- **Effect size:** Percent changes as above; no confidence intervals.
+- **Placebo comparison:** No control group.
+- **Material outcome:** Lipid and pH shifts are small and measured by instrument; the clinical meaning of a 0.11 pH fall is unclear.
+- **Adverse events:** Not reported.
+- **Funding and conflicts:** Industry consortium: the text lists Aveda and Bumble and Bumble (Estee Lauder), BASF, Croda, L'Oreal, Lubrizol, Procter and Gamble, Symrise, Syensqo, Unilever and TRI Princeton as sponsors; authors are at TRI Princeton (and, for image analysis, a company that sells the imaging system); no conflicts declared.
+- **Limits:** Cytokine subsample is extremes only, so it cannot show a curl-type effect; hair oil use was higher in type 4 (14% daily or a few times a week vs 4% in type 2), which may add to the lipid signal; the hydration drop is ambiguous; one week of data, so the best interval is unknown.
+  - Baseline: type 4 had higher sebum lipid in both countries and higher scalp lipid in SA; pH higher in type 4, mainly in SA. IL-1 alpha 2.8-fold (US) and 3.3-fold (SA) higher in type 4 than type 2; IL-1RA also higher (US p = 0.0465, SA p = 0.0093).
+  - After the week: scalp lipid 32.06 to 27.30 (-15%), sebum lipid 27.13 to 21.52 (-21%), fatty acids -19% (scalp) and -20% (sebum); scalp hydration 6.08 to 5.37 (-12%, p = 0.0041); pH 4.98 to 4.87 (n=241, p < 0.0001); differences by curl type no longer significant; both cytokines fell.
+  - The IL-1RA to IL-1 alpha ratio did not differ by hair type; the authors say the assay is not ready for routine scalp assessment.
+
+## CLAIMS CHECK
+- Tight curl types naturally have worse scalp health | source: Common assumption the study tests | Partly supported at baseline (more dryness, higher lipid and IL-1 alpha in type 4) but the differences mostly disappeared after one week of normalised washing, which points to habits as a main driver.
+- More frequent washing is better for tight curl types | source: Implied by the intervention | Not established: one week, no control, braids removed, scaling in type 4 unchanged, hydration fell.
+
+## PRODUCTS AND FORMULATIONS
+No product is being tested. A standard drugstore shampoo and conditioner were used (named in the paper per country). Nothing to buy from this entry.
+
+## HOW TO ADAPT IT
+- Nothing to adopt wholesale. The usable idea is a short, tracked experiment: if gaps between scalp cleanses are long, move to a shorter gap for a few weeks without changing other products, and note itch, flaking and tenderness at the hairline.
+- Treat tension styling at the hairline as its own variable: the traction alopecia figures are high in type 4 in both countries.
+
+## WHAT TO EXPECT, AND WHEN
+- **Within a week:** In the study, self-rated cleanliness and itch improved within one week of every-other-day washing.
+- **Longer:** No data; scaling in type 4 did not change at one week.
+
+## SAFETY
+- **Contraindications and unknowns:** The protocol removed braids, wigs and products; applying it over protective styles is untested. Washing frequency can dry the scalp and lengths in some people (hydration fell 12%). No data on chemically treated or coloured hair, which was excluded.
+- **Side benefits:** Not reported.
+
+## DOES IT TRANSFER?
+Does it transfer to you? The population is a good match for tight curl types, and the finding that baseline scalp differences mostly reflect habits is plausible on mechanism. It does not show that any particular interval is right for one person, that it fits protective styling, or that scaling improves. The single-week design, no control group, and sponsor interest in washing messages are real limits.
+
+## WHAT WOULD CHANGE THE VERDICT
+- A randomised comparison of different wash intervals over 8 to 12 weeks in tight curl types, with a control group
+- Results by clinical outcome (scaling, itch, hairline density) rather than markers
+- Independent funding and replication outside the consortium
+
+## COST AND MARKETS
+- **All markets** (unknown): not applicable (no product tested; standard drugstore shampoo and conditioner used)
+- **Buzz check:** Not applicable: no product is being sold on this result. The funders are hair-care companies that benefit from any message about washing and treatments.
+
+## SOURCES
+- [Hair curl type et al. 2026 (DOI)](https://doi.org/10.1111/ics.70114)
+- [Hair curl type et al. 2026 (PubMed)](https://pubmed.ncbi.nlm.nih.gov/42971785/)
+- [Hair curl type et al. 2026 (full text)](https://pmc.ncbi.nlm.nih.gov/articles/PMC13727697/)
+- [Hair curl type et al. 2026 (DOI)](https://doi.org/10.1111/ics.70113)
+- [Hair curl type et al. 2026 (PubMed)](https://pubmed.ncbi.nlm.nih.gov/42971787/)
+- [Hair curl type et al. 2026 (full text)](https://pmc.ncbi.nlm.nih.gov/articles/PMC13727699/)
+
+## CONFIDENCE AND GAPS
+- Read in full: both papers via PMC.
+- Not read: figures, supplements, the other three papers in the same supplement beyond their abstracts.
+- Gap: funding statement for Part 1 was not found in the text I retrieved; sponsor list is from the companion papers.
+- Searched on 2026-11-22
+
+---
+
+# [ENTRY] Chronic psychological stress and the skin barrier in 195 young Chinese women: no overall barrier difference, a water-loss signal only in the over-30s, and immune-gene changes that were mostly nominal
+- **Verdict:** WATCH | **Lane:** HPA axis and nervous system | **Run:** 2026-11-22
+- **Evidence:** 2 of 5. Cross-sectional extreme-groups study with skin tape-strip RNA sequencing and a small cell experiment; industry-funded. Full text (PMC) read.
+- **Human trial:** yes | **Skin-tone data:** Chinese women in the Shanghai region; Fitzpatrick type and skin tone not stated; no data on Black or deeper skin.
+- **Tags:** chronic stress, PSS-10, TEWL, skin barrier, tape-strip transcriptome, CCL22, cytokines, cross-sectional, age stratified, industry-funded, mechanism lead
+
+## EXECUTIVE SUMMARY
+Comparing the highest and lowest perceived-stress groups (98 vs 97 women, aged 18 to 35), the paper found no overall difference in water loss, hydration or pH; in the over-30 stratum high stress went with about 14 to 16% higher water loss at nominal p < 0.05, and one immune-signalling gene set and eight genes tracked both stress and water loss. Only one gene passed the strict threshold, no cortisol was measured, and the age split looks post hoc.
+- Observation (full text read): single-centre cross-sectional study, Shanghai, Oct 2022 to Mar 2023. Women 18 to 35 screened from over 1,000 survey respondents; PSS-10 cutoffs below 10 (low) and above 21 (high), taken from the top and bottom of the survey distribution, so the middle was excluded. 98 high-stress, 97 low-stress; group mean scores 23.8 vs 8.5.
+- Observation: no association between stress and TEWL, hydration or pH overall (adjusted for age, BMI, education and month of sampling). In the over-30 stratum (n = 64), high stress had 1.144-fold higher basal TEWL and 1.155-fold higher TEWL after 4 tape strips (nominal p < 0.05, no multiple-testing correction on the phenotype analysis); exact p values were not given in the text I read.
+- Observation: tape-strip RNA (forehead) found one gene at FDR < 0.05 and 195 nominal hits; a 242-gene module (immune pathways) was associated with stress at nominal p < 0.05 but not after age stratification; two pathways (cytokine signalling and natural-killer cell cytotoxicity) were higher in the high-stress group and replicated in an outside dataset; eight genes (CCL17, TNFRSF4, CSF2RA, EBI3, CCL22, IL3RA, ITGB2, IL2RG) tracked both stress and TEWL.
+- Observation (cell work): in primary human keratinocytes, neither 1 micromolar cortisol nor a Th2/TNF cytokine mix alone raised CCL22 in the medium; the combination did. Cortisol or cytokines alone lowered mRNA for filaggrin, loricrin and involucrin.
+- Not measured: cortisol or any stress hormone in participants; menstrual cycle; sleep; Fitzpatrick type. Sampling ran October to March, 80% in January to February.
+- Inference: the data show associations between self-reported stress and a barrier measure in over-30s plus immune-pathway signals; they cannot show that stress or cortisol causes barrier loss. The authors say causal mediation cannot be inferred from cross-sectional data.
+
+## FIT AND REPLACEMENT LOGIC (my judgment, not a measurement)
+- **Fit for you:** Partial Relevant to the question 'does sustained stress show up in the skin barrier' for adults over 30; the population is East Asian women in Shanghai aged 18 to 35, so transfer is by mechanism only.
+- **Barrier:** Partial. Barrier is the outcome (TEWL), with a signal only in over-30s and only at nominal significance.
+- **Retinoid:** Unknown. Retinoid use was not analysed.
+- **Breakout risk:** Unknown. Not assessed.
+- **Season:** Partial. Sampling was mostly mid-winter; month of sampling was a covariate, so season could still colour the TEWL numbers.
+- **What it displaces:** Nothing. It is a mechanism lead, not a product or routine change.
+
+## WHAT IT IS
+A cross-sectional study asking whether chronic psychological stress is visible in the skin barrier and in the genes active in the outer skin layers of healthy young women. It uses perceived-stress questionnaire extremes, instrument measures of water loss, tape-strip RNA, a small proteomic check and a cell experiment.
+
+## MECHANISM
+High vs low perceived stress groups [stated] -> TEWL +14 to 16% in over-30s [human] -> Immune pathways and 8 genes track stress and TEWL [human] -> Cortisol plus cytokines raise CCL22 in cells [cell]
+1. Measured: perceived stress (PSS-10) in a high and a low group; TEWL, hydration and pH on the cheek (human).
+2. Observed: higher TEWL in high-stress women over 30 only, at nominal significance (human).
+3. Observed: immune-signalling gene sets in tape-strip RNA associated with stress and with TEWL (human, nominal and filtered by TEWL).
+4. Cell: cortisol plus inflammatory cytokines together, not alone, raised CCL22 in keratinocyte medium; either alone lowered barrier-protein mRNA (cell).
+5. Inferred: stress hormones plus an inflammatory background could tilt skin towards an immune-active, leakier state (inferred); no participant cortisol was measured.
+- **Inference, not observation:** Cortisol as the link between stress and barrier is a hypothesis built from a one-dose cell experiment and the stress questionnaire; the participants' cortisol was not measured.
+
+## STUDIES
+### Liu L, Jiang W, Li B, Zhang H, Liu T, Cui W, Xiao X, Zhang R, Tan Y, Gu X, Wang S. Using Non-Invasive Human Skin Transcriptome to Discover Chronic Psychological Stress Impact in Chinese Young Adult Females: A Cross-Sectional Study. Exp Dermatol. 2026;35(11).
+- **Read depth:** Full text (PMC) read 22 Nov 2026 through a PubMed full-text tool; supplementary tables not available
+- **Design:** Cross-sectional, single centre (Shanghai Skin Disease Hospital), 195 enrolled; extreme PSS-10 groups; cheek TEWL, hydration, pH; forehead tape-strip RNA-seq (layers 9 to 15); cheek proteomics in 90 samples; keratinocyte cell experiment.
+- **Who was included:** Healthy women 18 to 35, Chinese, Shanghai region; excluded pregnancy or postpartum, smoking, outdoor work, botulinum toxin or fillers, and mental illness. Per-stratum n beyond the over-30 group (64) is only in supplementary tables.
+- **Effect size:** TEWL ratios of about 1.14 to 1.16 in a stratum of 64; no confidence intervals in the text I read.
+- **Placebo comparison:** Not applicable (observational).
+- **Material outcome:** A 14 to 16% difference in TEWL in a stratum is of uncertain clinical meaning; nothing about symptoms or skin condition was reported.
+- **Adverse events:** Not applicable.
+- **Funding and conflicts:** Funded by Unilever and a Chinese national science foundation per the text; the authors declare no conflicts of interest; PubMed affiliations list Unilever R&D co-authors (I could not confirm this from the full text I retrieved).
+- **Limits:** Authors: young Shanghai women only; no stress mediators measured; cell work exploratory; subclinical atopy not excluded; cross-sectional; modest sample and exploratory age strata; low power per gene. Mine: nominal p-values drive the headline; middle 80% of the stress range excluded; the age cutoff of 30 looks post hoc; sampling sites differ (forehead RNA, cheek phenotypes and proteins); pathways were chosen partly by association with TEWL, so the 'both stress and TEWL' list is partly circular.
+  - No overall stress effect on TEWL, hydration or pH; over-30s: basal TEWL 1.144-fold and post-4-strip TEWL 1.155-fold higher in high stress (nominal p < 0.05; a permutation analysis was supportive).
+  - One gene at FDR < 0.05; 195 nominal; module of 242 genes tied to stress at nominal p < 0.05 and not after age stratification; 18 enriched pathways; two pathways replicated in an external dataset.
+  - CCL22 protein higher in the high-stress group at nominal p < 0.05 (90 cheek samples); in cells CCL22 rose only with cortisol plus cytokines together.
+
+## CLAIMS CHECK
+- Stress damages the skin barrier | source: Common framing and the paper's motivation | Not shown here overall: no association in the full sample; a nominal TEWL signal in over-30s only; association, not cause.
+- Cortisol drives the inflammatory change | source: Implied by the cell experiment | Partly: in cells cortisol alone did not raise CCL22; with cytokines it did; participant cortisol was not measured.
+
+## PRODUCTS AND FORMULATIONS
+No product is involved.
+
+## HOW TO ADAPT IT
+- Nothing to adopt. If barrier is ever measured at a clinic or with a home device, note workload and sleep in the weeks before so the numbers can be read against them.
+
+## WHAT TO EXPECT, AND WHEN
+- **Not applicable:** Cross-sectional; no timeline.
+
+## SAFETY
+- **Contraindications and unknowns:** Not applicable.
+- **Side benefits:** Not applicable.
+
+## DOES IT TRANSFER?
+Does it transfer to you? Only by mechanism, and loosely. The sample is young East Asian women in a single city, the headline effect is nominal and limited to over-30s, and no cortisol was measured. It does fit the idea that sustained stress and inflammation could together affect the barrier, but this study cannot confirm it, or say whether it holds in deeper skin tones.
+
+## WHAT WOULD CHANGE THE VERDICT
+- A longitudinal study with cortisol (hair or saliva) alongside TEWL in the same people
+- A pre-specified age interaction test and a replication in more diverse skin tones
+- Results that survive multiple-testing correction
+
+## COST AND MARKETS
+- **All markets** (unknown): not applicable
+- **Buzz check:** Not applicable: nothing is being sold on this result; funding includes a consumer-goods company (declared as support, with no conflicts declared).
+
+## SOURCES
+- [Liu L et al. 2026 (DOI)](https://doi.org/10.1111/exd.70403)
+- [Liu L et al. 2026 (PubMed)](https://pubmed.ncbi.nlm.nih.gov/43064401/)
+- [Liu L et al. 2026 (full text)](https://pmc.ncbi.nlm.nih.gov/articles/PMC13787956/)
+
+## CONFIDENCE AND GAPS
+- Read in full: the PMC text.
+- Not read: supplementary tables and figures (age-stratum sizes are there).
+- Gap: affiliations and funding detail beyond the short statements.
+- Searched on 2026-11-22
+
+---
+
+# [ENTRY] A 2-MNG (Melasyl) routine versus a thiamidol routine for post-acne dark marks: not worse, not clearly better, in a brand-funded trial that was mostly Fitzpatrick V
+- **Verdict:** WATCH | **Lane:** Black and melanin-rich skin | **Run:** 2026-11-22
+- **Evidence:** 2 of 5. Randomised, double-blind comparative trial of two whole routines; no vehicle or sunscreen-only arm; brand-funded. Full text (PMC) read.
+- **Human trial:** yes | **Skin-tone data:** Fitzpatrick IV 21, V 52, VI 4 of 77 analysed (African 23, Indian 27, mixed 27 by self-reported origin). No subgroup analysis by phototype.
+- **Tags:** 2-MNG, Melasyl, thiamidol, post-acne PIH, Fitzpatrick IV-VI, non-inferiority, head-to-head, brand-funded, cosmetic, Canada: cosmetic, follow-up to 12 Oct thiamidol entry
+
+## EXECUTIVE SUMMARY
+In 77 adults (Fitzpatrick IV to VI, 52 of them type V) a 2-MNG serum plus SPF 50+ was non-inferior to a thiamidol serum plus SPF 50+ over 84 days (difference -0.39 PAHPI points, 95% CI -1.27 to 0.50); both arms improved, there was no sunscreen-only arm, and the superiority claims rest on uncorrected exploratory outcomes.
+- Observation (full text read): monocentric, randomised 1:1, double-blind trial in Mauritius, Feb to Oct 2023. 84 included, 77 analysed (40 on the 2-MNG routine, 37 on the thiamidol routine). Fitzpatrick IV 21, V 52, VI 4 (no type III appears in the baseline table despite III to VI eligibility). Mean age about 30; about 8% men.
+- Observation: routine A was a La Roche-Posay serum with 0.5% 2-MNG, 10% niacinamide, a seaweed extract, a lipo-hydroxy acid, carnosine, retinyl palmitate and glycyrrhizate, plus Anthelios SPF 50+. Routine B was a Eucerin serum with 0.2% thiamidol, hyaluronic acid and licochalcone A, plus Eucerin SPF 50+. Serum twice daily, sunscreen morning and early afternoon, 84 days.
+- Observation: primary outcome, change in PAHPI global score at day 84, A minus B: -0.39 (95% CI -1.27 to 0.50) against a non-inferiority margin of 1 point. Within-group falls of 18% (A) and 15% (B) were significant from day 28. Non-inferiority was met; superiority was not.
+- Observation: exploratory outcomes favoured A on lesion-number subscore (-33% vs -18%, p = 0.035) and on lightness and ITA at day 84 (p < 0.05); lesion darkness and intensity fell about equally in both arms. The authors state there was no multiplicity control for these and they were not pre-specified. Tolerance was good in both arms.
+- Inference: with sunscreen in both arms and no untreated or sunscreen-only group, the trial cannot say how much of the roughly 15 to 18% fall is the serum, how much is daily SPF 50+ and how much is time. It supports 'about as good as a thiamidol routine', not 'works'.
+- What changed since last run: the 12 Oct thiamidol entry had one vehicle-controlled trial in Fitzpatrick III to V. This is the first head-to-head I found; it adds Fitzpatrick V data for thiamidol-in-a-routine but no vehicle comparison.
+
+## FIT AND REPLACEMENT LOGIC (my judgment, not a measurement)
+- **Fit for you:** Partial Pigment-prone deep skin: the population is a real match (types IV to VI). What the active adds beyond sunscreen and niacinamide is not isolated, so the evidence for it is weak.
+- **Barrier:** Unknown. Barrier function was not measured. The 2-MNG serum lists fragrance, 10% niacinamide and a salicylic-acid derivative; no irritation was reported in either arm.
+- **Retinoid:** Weak. The tested serum itself contains retinyl palmitate and an exfoliating lipo-hydroxy acid; stacking with a prescription retinoid or an acid was not tested, so the risk of doubling up is plausible but unquantified.
+- **Breakout risk:** Partial. Participants had mild facial acne and the brand labels the product non-comedogenic; no comedone count was reported, so this is a brand label, not a result.
+- **Season:** Partial. Both arms used SPF 50+ twice a day, which is itself a major pigment lever; the trial cannot separate it from the serum.
+- **What it displaces:** At most one brightening-serum slot. The tested serum also carries 10% niacinamide, retinyl palmitate and a salicylic-acid derivative, so it overlaps with niacinamide, retinoid and exfoliant steps, not only a pigment step. If a pigment step is already in use it fits nowhere.
+
+## WHAT IT IS
+A head-to-head of two branded dermocosmetic routines for post-acne hyperpigmentation. 2-MNG (2-mercaptonicotinoyl glycine, sold as Melasyl) is a newer depigmenting ingredient; thiamidol is an older tyrosinase-inhibitor ingredient already on the Watch list. The trial tests whole routines, not ingredients.
+
+## MECHANISM
+Serum plus SPF 50+, 84 days [applied] -> 2-MNG traps melanin precursors; thiamidol blocks tyrosinase [stated] -> PAHPI fell 18% vs 15%; A non-inferior to B [human] -> Part of the change may be sunscreen and time [inferred]
+1. Applied: a serum twice a day plus SPF 50+ in the morning and early afternoon for 84 days (applied).
+2. Stated by the paper (citing earlier studies from the same sponsor group, which I did not open): 2-MNG does not act on tyrosinase and instead traps melanin precursors; thiamidol inhibits human tyrosinase (stated).
+3. Observed: both PAHPI global scores fell from day 28 onward; non-inferiority at day 84 (human).
+4. Inferred: the common thread across both arms is daily SPF 50+ and a niacinamide-or-equivalent background, so a large part of the change may not come from either named active (inferred).
+- **Inference, not observation:** The 2-MNG mechanism is the authors' statement, supported by citations to sponsor-group work that I did not read. The statement that sunscreen explains much of the change is my inference from the design.
+
+## STUDIES
+### Passeron T, Le Dantec G, Salah S, Marie B, Randamy K, Dhin-Kien KTFC, Demessant-Flavigny AL, Alexis A. Treatment of Acne-Induced Facial Post-Inflammatory Hyperpigmentation With a New 2-MNG-Containing Routine Versus a Thiamidol-Containing Routine: A Monocentric Prospective Double-Blind Randomized Comparative Trial. J Cosmet Dermatol. 2026;25(6):e70913.
+- **Read depth:** Full text (PMC) read 22 Nov 2026 through a PubMed full-text tool; tables and text extracted, figures not viewed
+- **Design:** Randomised 1:1 in permuted blocks, double-blind, parallel-group, 84 days, Mauritius. 84 included, 77 analysed (complete case; reasons for the 7 exclusions are not stated in the text). Dermatologist blinded to routine but not to visit number.
+- **Who was included:** Adults 18 to 50 (mean about 30), phototypes eligible III to VI, mild facial acne with moderate-to-severe post-acne PIH. Fitzpatrick IV 21, V 52, VI 4 (none III); about 8% men; origins African, Indian and mixed.
+- **Effect size:** Between-arm difference on the primary outcome is small relative to its own spread (SD about 1.95) and the interval includes zero. Within-arm falls were about 15 to 18% of baseline.
+- **Placebo comparison:** No vehicle, no sunscreen-only and no untreated arm, so absolute efficacy of either serum cannot be derived.
+- **Material outcome:** The pre-set 1-point margin equals the stated minimal clinically important difference; an 18% fall (about 2 PAHPI points from a baseline near 12) is probably noticeable, but the trial cannot say how much of that comes from the serum.
+- **Adverse events:** None reported in either arm.
+- **Funding and conflicts:** Funded by La Roche-Posay Laboratoire Dermatologique; three authors are L'Oreal employees; the lead author reports consulting and honoraria from several cosmetics and pharmaceutical companies including the sponsor and the comparator's maker. The sponsor's product is arm A.
+- **Limits:** Authors: small, single centre, no multiplicity control, men under-represented, whole-routine comparison, vehicles and sunscreens differ between arms. Mine: no sunscreen-only arm; 10% niacinamide, retinyl palmitate and a lipo-hydroxy acid in arm A mean 2-MNG is not isolated; complete-case analysis with unexplained exclusions; the abstract calls A 'superior' on secondary measures, which is stronger than the primary result; only 4 people at type VI; the comparator serum in the paper (with licochalcone A) may not be the same formula as the retail serum I could read.
+  - Primary: PAHPI global change at day 84, A minus B -0.39 (95% CI -1.27 to 0.50); day 56 -0.46 (-1.22 to 0.31); day 28 -0.13 (-0.67 to 0.41). Margin 1 point; non-inferiority met, superiority not significant.
+  - Within-group fall at day 84: 18% (A) and 15% (B), significant versus baseline in both arms from day 28.
+  - Responders at day 84 (improvement of at least 1 point): 77.5% (A) vs 59.5% (B); no test stated.
+  - Exploratory: lesion-number subscore -33% vs -18% (p = 0.035); lightness (L*) and ITA better with A at day 84 (p < 0.05); lesion darkness (-41% in both), intensity (-20% in both) and stigmatisation score did not differ between arms.
+  - Tolerance: no adverse reactions or paradoxical darkening reported in either arm.
+
+## CLAIMS CHECK
+- The 2-MNG routine is superior to the thiamidol routine | source: Abstract wording and brand-style framing | Not supported by the primary outcome. Non-inferiority was shown; superiority was not significant. Lesion-number and colour advantages are exploratory and uncorrected.
+- A serum developed for all skin tones | source: Brand page (Canada), read 22 Nov 2026 | Partly supported: the trial enrolled phototypes IV to VI, with most at V and 4 at VI; no subgroup results by phototype; the brand page cites no study.
+- 2-MNG works without acting on tyrosinase | source: The paper's introduction, citing prior sponsor-group studies | Not checked: I did not open the cited studies. Treat as the authors' framing.
+
+## PRODUCTS AND FORMULATIONS
+Both product pages were opened on 22 Nov 2026. The trial used the sponsor's Mauritian serum (0.5% 2-MNG per the paper); the Canadian page is a product named 'Anti-Aging Serum for Dark Spots Powered by Melasyl', so I cannot confirm it is the identical formula. The comparator in the paper (with licochalcone A) is not clearly the same as the Canadian retail serum.
+- **La Roche-Posay Mela B3 Anti-Aging Serum for Dark Spots Powered by Melasyl (Canada)** (La Roche-Posay (L'Oreal)): $73.00 as printed, no currency code, no size (about 30 ml implied by $2.43/ml; Canadian brand page, 22 Nov 2026). Ingredient list shown with 32 items: Aqua, Dimethicone and Niacinamide lead; 2-mercaptonicotinoyl glycine appears about tenth; also capryloyl salicylic acid, retinyl palmitate, fragrance and CI 17200 (a colourant). Page states 10% niacinamide; no 2-MNG percentage and no study cited. The 'is it Melasyl' link is my inference from the INCI name; the paper equates them. [Brand page opened and read 22 Nov 2026 (ingredient list and price); formula in the trial not confirmed identical]
+- **Eucerin Anti-Pigment Dual Serum with Thiamidol 30 ml** (Eucerin (Beiersdorf)): 78.47 CAD (price metadata on one Canadian retailer page, 22 Nov 2026; visible price line not seen). Title confirms thiamidol; no percentage stated; the page text I could read reported about 26 ingredients ending with fragrance, but the full list was only partly verbatim. Licochalcone A was not found on this page, unlike the trial comparator. [Retailer page opened 22 Nov 2026; ingredient list only partly verified]
+
+## HOW TO ADAPT IT
+- Nothing to adopt from this trial alone. If a thiamidol-type or 2-MNG serum is ever tried, treat it as a swap into an existing brightening slot, patch test first, introduce it alone for 1 to 2 weeks before pairing it with an acid or retinoid, and judge it over 12 weeks with daily SPF unchanged.
+- Because the tested 2-MNG serum already contains a retinoid ester, an exfoliating acid derivative and 10% niacinamide, count it as three steps in one when checking layering limits.
+
+## WHAT TO EXPECT, AND WHEN
+- **Weeks 1 to 4:** Both routines showed significant improvement at day 28; expect small change.
+- **Weeks 8 to 12:** The between-arm gap was largest here (about 0.4 to 0.5 PAHPI points) but its interval spans zero.
+- **After stopping:** No follow-up data.
+
+## SAFETY
+- **Contraindications and unknowns:** Not tested alongside prescription retinoids, hydroquinone or peels. The 2-MNG serum contains fragrance, 10% niacinamide, a salicylic-acid derivative and retinyl palmitate; anyone who has reacted to those should patch test. Pregnancy and breastfeeding status of participants is not stated in the text I read.
+- **Side benefits:** None reported. Participants on both routines reported lower stigmatisation scores (PUSH-D); no between-arm difference.
+
+## DOES IT TRANSFER?
+Does it transfer to you? The skin-tone match is better than most trials I find: 56 of 77 participants were type V or VI. What does not transfer is the question: with no sunscreen-only arm, a deep-skinned reader still does not learn whether 2-MNG beats what she already does. Mechanism-wise, a melanin-precursor trap versus tyrosinase inhibition is plausible on any skin tone (inference), but the trial reports no results by phototype and only 4 people were type VI.
+
+## WHAT WOULD CHANGE THE VERDICT
+- An arm with the same sunscreen and a vehicle serum, to show what the active adds
+- Independent replication outside the sponsor's group, with results by phototype for V and VI
+- A product page or paper that states the 2-MNG percentage in the retail serum
+- A prespecified superiority analysis showing a gap larger than the 1-point margin
+
+## COST AND MARKETS
+- **Canada** (found): La Roche-Posay Mela B3 serum page (Canada): $73.00 printed with no currency code and no size ($2.43/ml printed, which implies about 30 ml; my arithmetic). Eucerin Anti-Pigment Dual Serum 30 ml, one Canadian retailer: 78.47 CAD (read from the page's price metadata; the visible price line was not in the text I could see). Read 22 Nov 2026.
+- **UK / EU** (unknown): not found this run (the 12 Oct entry lists a UK offer for the Eucerin serum)
+- **Korea / Japan** (unknown): not found
+- **Buzz check:** Price does not tell you which is better here: the two serums cost within a few dollars of each other in Canada, and the trial found them statistically non-inferior with a wide interval. The 2-MNG brand's own page says no percentage and cites no study; the 0.5% figure is only in the paper.
+
+## SOURCES
+- [Passeron T et al. 2026 (DOI)](https://doi.org/10.1111/jocd.70913)
+- [Passeron T et al. 2026 (PubMed)](https://pubmed.ncbi.nlm.nih.gov/43047047/)
+- [Passeron T et al. 2026 (full text)](https://pmc.ncbi.nlm.nih.gov/articles/PMC13254019/)
+- [La Roche-Posay Mela B3 Anti-Aging Serum for Dark Spots Powered by Melasyl (Canada) (listing)](https://www.laroche-posay.ca/en_CA/mela-b3-anti-aging-serum-for-dark-spots/MelaB3Serum.html)
+- [Eucerin Anti-Pigment Dual Serum with Thiamidol 30 ml (listing)](https://www.skinlovers.com/en-ca/products/eucerin-anti-pigment-dual-serum-30ml)
+
+## CONFIDENCE AND GAPS
+- Read in full: the trial text (tables and body), the Canadian brand page for the 2-MNG serum.
+- Partly read: the Eucerin retailer page (ingredient list only partly verbatim).
+- Not read: the sponsor-group studies cited for the 2-MNG mechanism and the earlier open-label PIH study.
+- Gap: figures and arm-level means per visit are only in the paper's figures, which I did not view.
+- Searched on 2026-11-22
+
+---
+
 # [ENTRY] A nutrient supplement in central centrifugal cicatricial alopecia: a two-case report
 - **Verdict:** SKIP | **Lane:** Hair and scalp | **Run:** 2026-11-08
 - **Evidence:** 0 of 5. Case series (n=2), abstract read

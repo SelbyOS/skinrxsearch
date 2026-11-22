@@ -1,0 +1,236 @@
+{
+ "title": "Textured hair breaks by fatigue far more than straight hair: a 2026 bench series shows break risk rising from curl type 2 to 4, with huge person-to-person spread",
+ "lane": "Hair and scalp",
+ "verdict": "WATCH",
+ "depth": "dossier",
+ "headline": "In single-fibre fatigue tests, textured hair needed about 90% fewer cycles to fail at the same stress than blended brown hair, and in about 133 panellists the chance a fibre breaks within 500 cycles rose from under 1% (type 2A/2B) to about 19 to 29% (type 4); some tight-curl panellists had hair as resistant as the control. Bench data, one commercial hair source for the first paper, consortium-funded.",
+ "evidenceTier": "Ex vivo single-fibre mechanical testing (three linked papers from the same cohort); no wearer outcomes; industry-consortium funded. Full text (PMC) read.",
+ "evidenceScore": 2,
+ "evidenceScale": 5,
+ "fit": "Tight, high-porosity curl types: close match for the question (why does it break at combing forces that look gentle). The practical advice is thin.",
+ "displaces": "Nothing to add or remove; it frames what to measure (breakage per grooming pass, not single pulls) and why high-grooming-force steps matter.",
+ "readMinutes": 9,
+ "regions": [
+  "Study: USA and South Africa panels; commercial virgin textured hair for the first paper"
+ ],
+ "tags": [
+  "breakage",
+  "fatigue testing",
+  "curl type",
+  "Walker 3C-4C",
+  "hygral",
+  "grooming force",
+  "bench study",
+  "industry consortium",
+  "relaxer",
+  "Int J Cosmet Sci"
+ ],
+ "cost": [
+  {
+   "label": "All markets",
+   "value": "not applicable (no product tested; ex vivo treatments were soaks on isolated fibres)",
+   "kind": "unknown"
+  }
+ ],
+ "buzzCheck": "Not applicable. Funders sell hair treatments; the soak results (maleic acid, chloro-resorcinol, glycerol) are not products tested in use.",
+ "summaryPoints": [
+  "Observation (full text read, Evans Part I): one bag of commercial virgin textured hair (rated L'Oreal type VII) vs blended brown hair, 75 fibres per test, 115 MPa, 60% relative humidity, capped at one million cycles. Tensile break stress was only modestly lower in textured hair; cycles to failure were about 90% lower. A 10% rise in stress cut mean cycles from 9,680 to 3,850. About 10% of fibres failed very early.",
+  "Observation (Part II, about 133 panellists): median 500-cycle break probability by Walker subtype: 2A 0.6%, 2B 0.4%, 2C 1.3%, 3A 1.5%, 3B 4.9%, 3C 9.4%, 4A 19.4%, 4B 25.8%, 4C 28.5%. Characteristic lifetime by subtype: 2A 128,000; 3C 38,400; 4A 14,800; 4B 7,400; 4C 5,900 cycles (the 3C value breaks the smooth trend; one 3A value has a typo in the text).",
+  "Observation: spread within a subtype was very large (2B lifetimes from about 5,000 to 140,000; type 4A over two orders of magnitude); some tight-curl panellists exceeded the blended control by more than 3-fold. Shape parameters are fragile: removing 2 of 75 fibres moved one panellist's from 0.74 to 1.44.",
+  "Observation (Robinson, 32 panellists, over 1,440 break pairs): type 4 breaks were mostly tears (48%) and splits (10%), with clean 'male/female' breaks only 21% of the time versus 66% in type 2; the authors suggest twisting and untwisting forces open longitudinal cracks.",
+  "Observation (ex vivo soaks on isolated fibres, one hair source): 10% glycerol cut cycles to failure by about 50%; 5% maleic acid roughly doubled lifetime; 5% chloro-resorcinol about tripled lifetime but nearly doubled the 500-cycle break probability; lifetime fell steeply as humidity rose (30% RH 107,000 cycles vs 90% RH 800).",
+  "Inference: the data support 'textured hair is far more vulnerable to repeated low-level loading', not a recipe. Grooming forces, humidity and relaxer history interacted in the bench, but real heads, products and combing were not tested."
+ ],
+ "humanTrial": false,
+ "toneData": "Hair-level data from US and South African panellists, Walker types 2 to 4; no scalp or skin-tone data. First paper used a single commercial hair batch.",
+ "fitRating": "Partial",
+ "fitLine": "Right fibre type, and the within-type variability is the useful caution that average numbers will not predict one head. It is bench-only: no wearer outcomes, no product tests in use.",
+ "priceStrip": [
+  {
+   "m": "All",
+   "v": "not applicable",
+   "k": "unknown"
+  }
+ ],
+ "timeline": "Not applicable (bench).",
+ "fitAxes": [
+  {
+   "axis": "Barrier",
+   "rating": "Unknown",
+   "why": "Skin barrier not addressed; this is about the hair fibre."
+  },
+  {
+   "axis": "Retinoid",
+   "rating": "Unknown",
+   "why": "Not addressed."
+  },
+  {
+   "axis": "Breakout risk",
+   "rating": "Unknown",
+   "why": "Not addressed."
+  },
+  {
+   "axis": "Season",
+   "rating": "Partial",
+   "why": "Humidity changed fibre life in the bench (30% vs 90% relative humidity), so weather and indoor heating may matter, but this is ex vivo."
+  }
+ ],
+ "dossier": {
+  "whatItIs": "Three papers in a 2026 textured-hair themed supplement of the International Journal of Cosmetic Science using single-fibre fatigue (repeated stretching at a stress below the break point) to compare hair types. Standard one-pull tensile tests hide the difference; fatigue shows it.",
+  "mechanism": {
+   "steps": [
+    "Applied: repeated stretch cycles on single fibres at fixed stress and humidity (applied).",
+    "Observed: textured fibres fail after far fewer cycles at the same stress, and a fraction fail very early (cell: ex vivo).",
+    "Stated by the authors: premature failures and high grooming forces compound each other; type 4 fractures are mostly longitudinal tears (stated).",
+    "Inferred: reducing grooming force and the number of passes over knots likely matters more than the fibre's average strength (inferred; not tested on heads)."
+   ],
+   "inferenceFlag": "The step from bench fatigue to what happens when combing a head, and any advice about glycerol or humidity, is my inference. The ex vivo soaks are not products.",
+   "diagramCaption": "Fibre repeatedly loaded (bench) -> (observed) textured fibres fail in fewer cycles; more early failures in tighter curl types -> (stated) longitudinal tear fractures in type 4 -> (inferred) fewer, gentler passes and lower grooming force reduce breakage.",
+   "flow": [
+    {
+     "label": "Single fibres, 115 MPa, 60% RH, repeated cycles",
+     "basis": "applied",
+     "note": "Ex vivo."
+    },
+    {
+     "label": "Textured fibres fail in about 90% fewer cycles",
+     "basis": "cell",
+     "note": "One commercial hair source (Part I)."
+    },
+    {
+     "label": "Type 4 breaks are mostly tears and splits",
+     "basis": "stated",
+     "note": "32 panellists, single rater."
+    },
+    {
+     "label": "Lower grooming force probably helps",
+     "basis": "inferred",
+     "note": "Not tested on heads."
+    }
+   ]
+  },
+  "studies": [
+   {
+    "cite": "Evans TA. Single fibre fatiguing of textured hair, Part I. Int J Cosmet Sci. 2026;48(Suppl 1).",
+    "doi": "https://doi.org/10.1111/ics.70142",
+    "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42971788/",
+    "pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13727698/",
+    "readDepth": "Full text (PMC) read 22 Nov 2026 through a PubMed full-text tool",
+    "design": "Bench: Diastron single-fibre fatigue, 75 fibres per condition, 115 MPa, 60% RH, one commercial virgin textured hair batch vs blended brown hair; humidity, relaxer and ex vivo soak conditions.",
+    "who": "No human participants; one commercial hair source.",
+    "results": [
+     "Cycles to failure about 90% fewer than blended hair at the same stress; over 50% of textured fibres failed within 10,000 cycles vs about 25% of the control.",
+     "Relaxer: cycles to fail at the test stress fell from 9,680 to 65.",
+     "Humidity: characteristic lifetime 107,000 cycles at 30% RH vs 800 at 90% RH.",
+     "Soaks: 10% glycerol -50% lifetime; 5% maleic acid about doubled lifetime; 5% chloro-resorcinol about tripled it but nearly doubled early breakage probability."
+    ],
+    "effectSize": "Large ratios as above; one hair source, so between-source variability is unknown.",
+    "placebo": "Control is blended brown hair, not a treated-versus-untreated comparison on the same hair for most results.",
+    "material": "Large in the bench; wearer relevance untested.",
+    "adverse": "Not applicable.",
+    "conflict": "Industry consortium: the text lists Aveda and Bumble and Bumble (Estee Lauder), BASF, Croda, L'Oreal, Lubrizol, Procter and Gamble, Symrise, Syensqo, Unilever and TRI Princeton as sponsors; authors are at TRI Princeton (and, for image analysis, a company that sells the imaging system); no conflicts declared.",
+    "limits": "One hair source; grooming-force multiples are cited from other papers; shape parameter sensitive to outliers; ex vivo soaks are not products."
+   },
+   {
+    "cite": "Evans TA. Single fibre fatiguing of textured hair, Part II (panellist hair). Int J Cosmet Sci. 2026;48(Suppl 1).",
+    "doi": "https://doi.org/10.1111/ics.70143",
+    "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42971793/",
+    "pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13727709/",
+    "readDepth": "Full text (PMC) read 22 Nov 2026 through a PubMed full-text tool",
+    "design": "Fatigue testing on hair from about 133 panellists by Walker subtype; 75 fibres each at 115 MPa and 60% RH.",
+    "who": "Women from the US and South Africa panel described in the companion scalp study; subtype n from 7 to 30 (2A 15, 2B 9, 2C 9, 3A 7, 3B 9, 3C 10, 4A 29, 4B 30, 4C 15).",
+    "results": [
+     "500-cycle break probability by subtype: 0.6%, 0.4%, 1.3%, 1.5%, 4.9%, 9.4%, 19.4%, 25.8%, 28.5% (2A to 4C).",
+     "Spread: 2B lifetimes about 5,000 to 140,000; 4A over two orders of magnitude; some tight-curl panellists beat the control by more than 3-fold."
+    ],
+    "effectSize": "Trend by subtype; no inferential statistics because of scatter.",
+    "placebo": "Not applicable.",
+    "material": "The within-type spread means a curl-type average is a poor predictor for one person.",
+    "adverse": "Not applicable.",
+    "conflict": "Industry consortium: the text lists Aveda and Bumble and Bumble (Estee Lauder), BASF, Croda, L'Oreal, Lubrizol, Procter and Gamble, Symrise, Syensqo, Unilever and TRI Princeton as sponsors; authors are at TRI Princeton (and, for image analysis, a company that sells the imaging system); no conflicts declared.",
+    "limits": "Natural versus habit-caused damage cannot be separated; small cells in 2B to 3C; no inferential stats; no wearer outcome."
+   },
+   {
+    "cite": "Robinson et al. Effects of curl type on fracture patterns of hair fibres. Int J Cosmet Sci. 2026;48(Suppl 1).",
+    "doi": "https://doi.org/10.1111/ics.70095",
+    "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42971784/",
+    "pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13727700/",
+    "readDepth": "Full text (PMC) read 22 Nov 2026 through a PubMed full-text tool",
+    "design": "32 panellists (16 US, 16 SA; type 2 n=5, type 3 n=8, type 4 n=19); over 1,440 broken fibre ends classified at x200 by a single scientist.",
+    "who": "Same panel as above.",
+    "results": [
+     "Share of breaks, type 2 / 3 / 4: clean 'male/female' 66 / 62 / 21%; tear 17 / 21 / 48%; split 0 / 3 / 10%; type 4 differed from types 2 and 3 on all three (p < 0.05)."
+    ],
+    "effectSize": "Percent distributions as above.",
+    "placebo": "Not applicable.",
+    "material": "Suggests different failure modes, which may need different fixes; mechanism not proven.",
+    "adverse": "Not applicable.",
+    "conflict": "Industry consortium: the text lists Aveda and Bumble and Bumble (Estee Lauder), BASF, Croda, L'Oreal, Lubrizol, Procter and Gamble, Symrise, Syensqo, Unilever and TRI Princeton as sponsors; authors are at TRI Princeton (and, for image analysis, a company that sells the imaging system); no conflicts declared.",
+    "limits": "Type 2 n=5; single-rater classification; dry hair only; combing damage may fibrillate fibres differently than fatigue."
+   }
+  ],
+  "claimsCheck": [
+   {
+    "claim": "Tight curl types have weak hair",
+    "source": "Common framing",
+    "status": "Not what the data say: tensile strength differs modestly; resistance to repeated loading differs a lot, and individual spread is huge, with some tight-curl panellists as resistant as the control."
+   },
+   {
+    "claim": "Humectant soaks protect hair",
+    "source": "Product-marketing pattern",
+    "status": "Ex vivo, 10% glycerol soak cut fibre life by about 50% in this test; not a product test, but it is a reason not to assume humectants protect."
+   }
+  ],
+  "products": {
+   "rankNote": "No product was tested. Treatments in the paper were soaks on isolated fibres, so nothing is named as buyable.",
+   "items": []
+  },
+  "howToUse": [
+   "Nothing to adopt directly. The usable frame: breakage tracks repeated low-level loading, so count passes and force (combing a section many times, tight styles) rather than relying on whether the hair 'feels strong' when pulled once.",
+   "If testing anything, compare matched sections on the same head with the same tool and count short fragments per pass; one hair source and bench data mean the paper cannot say which product or step to change."
+  ],
+  "expect": [
+   {
+    "when": "Not applicable",
+    "what": "Bench data; no timeline for a wearer."
+   }
+  ],
+  "contraindications": "Not applicable. The relaxer result (65 cycles) is a bench figure on one hair source and should not be generalised to individual relaxed hair.",
+  "sideBenefits": "Not applicable.",
+  "wouldChangeVerdict": [
+   "A wearer study linking fatigue-test results to breakage counted on heads",
+   "Tests of finished products, not soaks, on more than one hair source",
+   "Independent funding and replication"
+  ],
+  "transfer": "Does it transfer to you? By mechanism, repeated-load fatigue is a better model of daily combing than a single pull, so the framing transfers to tight curl types. The numbers (cycles at 115 MPa and 60% RH on dry fibres) do not translate to a head, and the huge spread within a type means averages cannot predict one person. The consortium funders sell hair-care products.",
+  "confidence": [
+   "Read in full: all three papers via PMC.",
+   "Not read: the other supplement papers beyond abstract (porosity methods, combing methods).",
+   "Gap: no wearer outcome and no product test in any of the three."
+  ],
+  "searchedOn": "2026-11-22"
+ },
+ "links": [
+  {
+   "label": "Evans Part I (DOI)",
+   "url": "https://doi.org/10.1111/ics.70142"
+  },
+  {
+   "label": "Evans Part II (DOI)",
+   "url": "https://doi.org/10.1111/ics.70143"
+  },
+  {
+   "label": "Robinson fracture patterns (DOI)",
+   "url": "https://doi.org/10.1111/ics.70095"
+  },
+  {
+   "label": "Evans Part I (PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42971788/"
+  }
+ ],
+ "suggests": "What if breakage is a count of passes, not a strength score? A cheap experiment: on a split head, compare short fragments per detangling pass for one change at a time. Bench only, and glycerol soaks hurt in the lab, so check before assuming humectants help.",
+ "run": "2026-11-22",
+ "id": "2026-11-22-textured-hair-fatigue-breakage-curl-type",
+ "status": "Watch",
+ "estimateNote": "Prices are as printed on the pages named, read on 22 Nov 2026. Anything marked EST is a guess; none appear here."
+}

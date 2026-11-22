@@ -1,0 +1,95 @@
+{
+ "title": "Two new registrations for a polynucleotide gel (Rejuran S) under the eyes and on neck lines, from its Korean maker: single-arm, observational, and capped at Fitzpatrick type V",
+ "lane": "Clinic and medspa incl. Korean clinics",
+ "verdict": "WATCH",
+ "depth": "triage",
+ "headline": "PharmaResearch (Korea) registered observational, no-comparator studies of its DOT PN polynucleotide gel (Rejuran S): deep-plane cannula injections for periorbital hollowing (30 people, Malaysia, Singapore, Thailand; starts 7 Dec 2026) and dual-plane injection for horizontal neck lines (30 people, start 15 Nov 2026). The hollowing record caps eligibility at Fitzpatrick I to V, so the deepest skin tones are excluded by design.",
+ "evidenceTier": "Trial registry records, observational, single-arm; one read in full, the other only as a search listing. No results.",
+ "evidenceScore": 1,
+ "evidenceScale": 5,
+ "fit": "Korean-clinic lane: polynucleotide injectables are a common Korean-clinic offering, and this is the maker's own post-market data. Population fit is limited by the Fitzpatrick I to V cap.",
+ "displaces": "Not applicable; a clinic procedure. If ever considered, it would be compared with other injectables or stand alone, a question for the injector.",
+ "readMinutes": 4,
+ "regions": [
+  "Malaysia, Singapore, Thailand (study sites)",
+  "Korea (maker; polynucleotide injectables widely offered in Korean clinics)",
+  "Access: ask the clinician; device and injectable status differs by country"
+ ],
+ "tags": [
+  "polynucleotide",
+  "PN",
+  "Rejuran",
+  "periorbital hollowing",
+  "neck lines",
+  "cannula",
+  "Fitzpatrick I-V",
+  "observational",
+  "no comparator",
+  "manufacturer-sponsored",
+  "registry"
+ ],
+ "cost": [
+  {
+   "label": "All markets",
+   "value": "not found (procedure pricing varies by clinic)",
+   "kind": "unknown"
+  }
+ ],
+ "buzzCheck": "Cannot judge: no price data read; the evidence is a manufacturer's no-control design.",
+ "summaryPoints": [
+  "Observation (registry record NCT07912814 read in full): sponsor PharmaResearch Co., Ltd.; observational; 30 adults aged 25 to 65 with visible periorbital hollowing; deep-plane injections with a blunt cannula, 4.0 mL in total per visit at weeks 0, 4, 8 and 12; no comparison group; outcomes by 3D imaging at weeks 16, 20 and 24 (tear-trough depth and brow height primary; wrinkles, pores and brown spots secondary); start 7 Dec 2026; sites in Kuala Lumpur, Singapore and Bangkok.",
+  "Observation: eligibility is Fitzpatrick I to V. Exclusions include prior periorbital filler or fat grafting at any time, keloid or hypertrophic scarring history, anticoagulant use, and autoimmune disease.",
+  "Observation (search listing only, record not opened): NCT07912879, same sponsor, dual-plane PN injection for horizontal neck lines, 30 people, observational, start 15 Nov 2026, three sites.",
+  "Observation: brown spots appear as a secondary imaging outcome on the periorbital study, which is relevant to pigment-prone skin but cannot be interpreted without a comparator.",
+  "What changed since last run: the 8 Nov entry on injectable polynucleotides around the eyes (a systematic review of six small trials in Fitzpatrick III to V cohorts) is now joined by the maker's own post-market plan, again without type VI participants."
+ ],
+ "humanTrial": true,
+ "toneData": "Fitzpatrick I to V only (periorbital record); the neck-line record was not opened.",
+ "fitRating": "Weak",
+ "fitLine": "Interesting as a Korean-clinic data point, but excluded at type VI, single-arm and manufacturer-run: it will not say whether polynucleotides work or are safe on the deepest skin tones.",
+ "priceStrip": [
+  {
+   "m": "All",
+   "v": "not found",
+   "k": "unknown"
+  }
+ ],
+ "timeline": "Periorbital study: four sessions over 12 weeks, last assessment at week 24; start 7 Dec 2026, primary completion Jun 2027.",
+ "fitAxes": [
+  {
+   "axis": "Barrier",
+   "rating": "Unknown",
+   "why": "Not assessed or not stated in what I read."
+  },
+  {
+   "axis": "Retinoid",
+   "rating": "Unknown",
+   "why": "Not assessed or not stated in what I read."
+  },
+  {
+   "axis": "Breakout risk",
+   "rating": "Unknown",
+   "why": "Not assessed; injection-site pigment change and keloid history are exclusion topics for a clinician to discuss."
+  },
+  {
+   "axis": "Season",
+   "rating": "Unknown",
+   "why": "Not assessed or not stated in what I read."
+  }
+ ],
+ "links": [
+  {
+   "label": "ClinicalTrials.gov NCT07912814 (periorbital hollowing)",
+   "url": "https://clinicaltrials.gov/study/NCT07912814"
+  },
+  {
+   "label": "ClinicalTrials.gov NCT07912879 (neck lines, listing only)",
+   "url": "https://clinicaltrials.gov/study/NCT07912879"
+  }
+ ],
+ "suggests": "A question for a clinician: ask whether a polynucleotide product has been used and tracked on deep skin tones, and what a test-spot plan would be. This trial excludes type VI, so there is no published answer to point to.",
+ "run": "2026-11-22",
+ "id": "2026-11-22-rejuran-s-polynucleotide-periorbital-neck-registrations",
+ "status": "Watch",
+ "estimateNote": "Prices are as printed on the pages named, read on 22 Nov 2026. Anything marked EST is a guess; none appear here."
+}

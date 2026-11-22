@@ -1,0 +1,91 @@
+{
+ "title": "Fractional pigment toning for sun spots in darker skin types: a 2026 review says it does not remove the risk of dark rebound marks but may limit epidermal injury at conservative settings",
+ "lane": "Tools, devices and clinic",
+ "verdict": "WATCH",
+ "depth": "triage",
+ "headline": "A narrative review in Facial Plastic Surgery Clinics (epub 24 Oct 2026, Philippine and Thai university authors) on fractional pigment toning for solar lentigines in darker phototypes concludes that fractionation does not eliminate post-inflammatory hyperpigmentation but, with conservative settings, careful patient selection and photoprotection, may limit epidermal injury. Abstract only; Fitzpatrick range not stated in the abstract.",
+ "evidenceTier": "Narrative review, abstract read; full text not opened.",
+ "evidenceScore": 1,
+ "evidenceScale": 5,
+ "fit": "Device lane: relevant to anyone weighing laser toning for sun spots on deep skin, where rebound pigment is the main risk. Prescriber and settings decide the outcome.",
+ "displaces": "Not applicable; a clinic procedure. Questions for the treating clinician rather than a thing to start.",
+ "readMinutes": 3,
+ "regions": [
+  "Philippines and Thailand (author institutions)",
+  "Access: ask the clinician; devices and settings vary by clinic and country"
+ ],
+ "tags": [
+  "fractional laser",
+  "pigment toning",
+  "solar lentigines",
+  "darker skin",
+  "PIH risk",
+  "conservative settings",
+  "review",
+  "abstract only",
+  "no industry link seen"
+ ],
+ "cost": [
+  {
+   "label": "All markets",
+   "value": "not found",
+   "kind": "unknown"
+  }
+ ],
+ "buzzCheck": "Not applicable.",
+ "summaryPoints": [
+  "Observation (abstract read): the review covers fractional pigment toning for solar lentigines in darker skin types and states that fractionation does not eliminate post-inflammatory hyperpigmentation but may limit epidermal injury when combined with conservative settings, patient selection and photoprotection.",
+  "Observation: authors are from Philippine and Thai university dermatology departments; no industry link is visible in the affiliations.",
+  "Observation: the abstract does not give the Fitzpatrick range, the number of studies reviewed, device models or settings.",
+  "Inference: the take-away is procedural, not a result: for deep skin the planning (test spot, low energy, interval, sun avoidance) matters more than the device name. I have not read the body, so I cannot say what settings or evidence the authors cite."
+ ],
+ "humanTrial": false,
+ "toneData": "'Darker skin types'; Fitzpatrick range not stated in the abstract.",
+ "fitRating": "Partial",
+ "fitLine": "A reminder to ask about test spots and conservative settings; not evidence that any device is safe on a given deep skin tone.",
+ "priceStrip": [
+  {
+   "m": "All",
+   "v": "not found",
+   "k": "unknown"
+  }
+ ],
+ "timeline": "Not applicable.",
+ "fitAxes": [
+  {
+   "axis": "Barrier",
+   "rating": "Unknown",
+   "why": "Not assessed or not stated in what I read."
+  },
+  {
+   "axis": "Retinoid",
+   "rating": "Unknown",
+   "why": "Not assessed or not stated in what I read."
+  },
+  {
+   "axis": "Breakout risk",
+   "rating": "Weak",
+   "why": "Rebound pigment is the stated risk; conservative settings reduce but do not remove it."
+  },
+  {
+   "axis": "Season",
+   "rating": "Partial",
+   "why": "Photoprotection is named as part of the approach."
+  }
+ ],
+ "links": [
+  {
+   "label": "Facial Plast Surg Clin North Am 2026 (DOI)",
+   "url": "https://doi.org/10.1016/j.fsc.2026.09.013"
+  },
+  {
+   "label": "PubMed record",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43045401/"
+  }
+ ],
+ "suggests": "A question for a clinician: ask what test-spot and low-energy protocol they use on deeper skin and how long they wait before judging a result. The review says planning matters most, but I could only read its abstract.",
+ "run": "2026-11-22",
+ "id": "2026-11-22-fractional-pigment-toning-lentigines-darker-skin-review",
+ "status": "Watch",
+ "estimateNote": "Prices are as printed on the pages named, read on 22 Nov 2026. Anything marked EST is a guess; none appear here."
+}

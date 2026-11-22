@@ -1,0 +1,195 @@
+{
+ "title": "Chronic psychological stress and the skin barrier in 195 young Chinese women: no overall barrier difference, a water-loss signal only in the over-30s, and immune-gene changes that were mostly nominal",
+ "lane": "HPA axis and nervous system",
+ "verdict": "WATCH",
+ "depth": "dossier",
+ "headline": "Comparing the highest and lowest perceived-stress groups (98 vs 97 women, aged 18 to 35), the paper found no overall difference in water loss, hydration or pH; in the over-30 stratum high stress went with about 14 to 16% higher water loss at nominal p < 0.05, and one immune-signalling gene set and eight genes tracked both stress and water loss. Only one gene passed the strict threshold, no cortisol was measured, and the age split looks post hoc.",
+ "evidenceTier": "Cross-sectional extreme-groups study with skin tape-strip RNA sequencing and a small cell experiment; industry-funded. Full text (PMC) read.",
+ "evidenceScore": 2,
+ "evidenceScale": 5,
+ "fit": "Relevant to the question 'does sustained stress show up in the skin barrier' for adults over 30; the population is East Asian women in Shanghai aged 18 to 35, so transfer is by mechanism only.",
+ "displaces": "Nothing. It is a mechanism lead, not a product or routine change.",
+ "readMinutes": 8,
+ "regions": [
+  "China (Shanghai)"
+ ],
+ "tags": [
+  "chronic stress",
+  "PSS-10",
+  "TEWL",
+  "skin barrier",
+  "tape-strip transcriptome",
+  "CCL22",
+  "cytokines",
+  "cross-sectional",
+  "age stratified",
+  "industry-funded",
+  "mechanism lead"
+ ],
+ "cost": [
+  {
+   "label": "All markets",
+   "value": "not applicable",
+   "kind": "unknown"
+  }
+ ],
+ "buzzCheck": "Not applicable: nothing is being sold on this result; funding includes a consumer-goods company (declared as support, with no conflicts declared).",
+ "summaryPoints": [
+  "Observation (full text read): single-centre cross-sectional study, Shanghai, Oct 2022 to Mar 2023. Women 18 to 35 screened from over 1,000 survey respondents; PSS-10 cutoffs below 10 (low) and above 21 (high), taken from the top and bottom of the survey distribution, so the middle was excluded. 98 high-stress, 97 low-stress; group mean scores 23.8 vs 8.5.",
+  "Observation: no association between stress and TEWL, hydration or pH overall (adjusted for age, BMI, education and month of sampling). In the over-30 stratum (n = 64), high stress had 1.144-fold higher basal TEWL and 1.155-fold higher TEWL after 4 tape strips (nominal p < 0.05, no multiple-testing correction on the phenotype analysis); exact p values were not given in the text I read.",
+  "Observation: tape-strip RNA (forehead) found one gene at FDR < 0.05 and 195 nominal hits; a 242-gene module (immune pathways) was associated with stress at nominal p < 0.05 but not after age stratification; two pathways (cytokine signalling and natural-killer cell cytotoxicity) were higher in the high-stress group and replicated in an outside dataset; eight genes (CCL17, TNFRSF4, CSF2RA, EBI3, CCL22, IL3RA, ITGB2, IL2RG) tracked both stress and TEWL.",
+  "Observation (cell work): in primary human keratinocytes, neither 1 micromolar cortisol nor a Th2/TNF cytokine mix alone raised CCL22 in the medium; the combination did. Cortisol or cytokines alone lowered mRNA for filaggrin, loricrin and involucrin.",
+  "Not measured: cortisol or any stress hormone in participants; menstrual cycle; sleep; Fitzpatrick type. Sampling ran October to March, 80% in January to February.",
+  "Inference: the data show associations between self-reported stress and a barrier measure in over-30s plus immune-pathway signals; they cannot show that stress or cortisol causes barrier loss. The authors say causal mediation cannot be inferred from cross-sectional data."
+ ],
+ "humanTrial": true,
+ "toneData": "Chinese women in the Shanghai region; Fitzpatrick type and skin tone not stated; no data on Black or deeper skin.",
+ "fitRating": "Partial",
+ "fitLine": "A useful mechanism lead on stress and barrier in adults over 30, but East Asian, extreme-groups, nominal p-values, no hormone data. Nothing to change in a routine from this.",
+ "priceStrip": [
+  {
+   "m": "All",
+   "v": "not applicable",
+   "k": "unknown"
+  }
+ ],
+ "timeline": "Cross-sectional: one visit per participant.",
+ "fitAxes": [
+  {
+   "axis": "Barrier",
+   "rating": "Partial",
+   "why": "Barrier is the outcome (TEWL), with a signal only in over-30s and only at nominal significance."
+  },
+  {
+   "axis": "Retinoid",
+   "rating": "Unknown",
+   "why": "Retinoid use was not analysed."
+  },
+  {
+   "axis": "Breakout risk",
+   "rating": "Unknown",
+   "why": "Not assessed."
+  },
+  {
+   "axis": "Season",
+   "rating": "Partial",
+   "why": "Sampling was mostly mid-winter; month of sampling was a covariate, so season could still colour the TEWL numbers."
+  }
+ ],
+ "dossier": {
+  "whatItIs": "A cross-sectional study asking whether chronic psychological stress is visible in the skin barrier and in the genes active in the outer skin layers of healthy young women. It uses perceived-stress questionnaire extremes, instrument measures of water loss, tape-strip RNA, a small proteomic check and a cell experiment.",
+  "mechanism": {
+   "steps": [
+    "Measured: perceived stress (PSS-10) in a high and a low group; TEWL, hydration and pH on the cheek (human).",
+    "Observed: higher TEWL in high-stress women over 30 only, at nominal significance (human).",
+    "Observed: immune-signalling gene sets in tape-strip RNA associated with stress and with TEWL (human, nominal and filtered by TEWL).",
+    "Cell: cortisol plus inflammatory cytokines together, not alone, raised CCL22 in keratinocyte medium; either alone lowered barrier-protein mRNA (cell).",
+    "Inferred: stress hormones plus an inflammatory background could tilt skin towards an immune-active, leakier state (inferred); no participant cortisol was measured."
+   ],
+   "inferenceFlag": "Cortisol as the link between stress and barrier is a hypothesis built from a one-dose cell experiment and the stress questionnaire; the participants' cortisol was not measured.",
+   "diagramCaption": "Perceived stress -> (observed, nominal) higher TEWL in over-30s and immune-pathway signals -> (cell) cortisol plus cytokines together raise CCL22 -> (inferred) a stress-and-inflammation route to barrier change.",
+   "flow": [
+    {
+     "label": "High vs low perceived stress groups",
+     "basis": "stated",
+     "note": "Extremes of a survey distribution."
+    },
+    {
+     "label": "TEWL +14 to 16% in over-30s",
+     "basis": "human",
+     "note": "Nominal p, post hoc age split."
+    },
+    {
+     "label": "Immune pathways and 8 genes track stress and TEWL",
+     "basis": "human",
+     "note": "Only one gene passed FDR < 0.05; selection partly circular."
+    },
+    {
+     "label": "Cortisol plus cytokines raise CCL22 in cells",
+     "basis": "cell",
+     "note": "One cell lot, one cortisol dose, triplicate."
+    }
+   ]
+  },
+  "studies": [
+   {
+    "cite": "Liu L, Jiang W, Li B, Zhang H, Liu T, Cui W, Xiao X, Zhang R, Tan Y, Gu X, Wang S. Using Non-Invasive Human Skin Transcriptome to Discover Chronic Psychological Stress Impact in Chinese Young Adult Females: A Cross-Sectional Study. Exp Dermatol. 2026;35(11).",
+    "doi": "https://doi.org/10.1111/exd.70403",
+    "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43064401/",
+    "pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13787956/",
+    "readDepth": "Full text (PMC) read 22 Nov 2026 through a PubMed full-text tool; supplementary tables not available",
+    "design": "Cross-sectional, single centre (Shanghai Skin Disease Hospital), 195 enrolled; extreme PSS-10 groups; cheek TEWL, hydration, pH; forehead tape-strip RNA-seq (layers 9 to 15); cheek proteomics in 90 samples; keratinocyte cell experiment.",
+    "who": "Healthy women 18 to 35, Chinese, Shanghai region; excluded pregnancy or postpartum, smoking, outdoor work, botulinum toxin or fillers, and mental illness. Per-stratum n beyond the over-30 group (64) is only in supplementary tables.",
+    "results": [
+     "No overall stress effect on TEWL, hydration or pH; over-30s: basal TEWL 1.144-fold and post-4-strip TEWL 1.155-fold higher in high stress (nominal p < 0.05; a permutation analysis was supportive).",
+     "One gene at FDR < 0.05; 195 nominal; module of 242 genes tied to stress at nominal p < 0.05 and not after age stratification; 18 enriched pathways; two pathways replicated in an external dataset.",
+     "CCL22 protein higher in the high-stress group at nominal p < 0.05 (90 cheek samples); in cells CCL22 rose only with cortisol plus cytokines together."
+    ],
+    "effectSize": "TEWL ratios of about 1.14 to 1.16 in a stratum of 64; no confidence intervals in the text I read.",
+    "placebo": "Not applicable (observational).",
+    "material": "A 14 to 16% difference in TEWL in a stratum is of uncertain clinical meaning; nothing about symptoms or skin condition was reported.",
+    "adverse": "Not applicable.",
+    "conflict": "Funded by Unilever and a Chinese national science foundation per the text; the authors declare no conflicts of interest; PubMed affiliations list Unilever R&D co-authors (I could not confirm this from the full text I retrieved).",
+    "limits": "Authors: young Shanghai women only; no stress mediators measured; cell work exploratory; subclinical atopy not excluded; cross-sectional; modest sample and exploratory age strata; low power per gene. Mine: nominal p-values drive the headline; middle 80% of the stress range excluded; the age cutoff of 30 looks post hoc; sampling sites differ (forehead RNA, cheek phenotypes and proteins); pathways were chosen partly by association with TEWL, so the 'both stress and TEWL' list is partly circular."
+   }
+  ],
+  "claimsCheck": [
+   {
+    "claim": "Stress damages the skin barrier",
+    "source": "Common framing and the paper's motivation",
+    "status": "Not shown here overall: no association in the full sample; a nominal TEWL signal in over-30s only; association, not cause."
+   },
+   {
+    "claim": "Cortisol drives the inflammatory change",
+    "source": "Implied by the cell experiment",
+    "status": "Partly: in cells cortisol alone did not raise CCL22; with cytokines it did; participant cortisol was not measured."
+   }
+  ],
+  "products": {
+   "rankNote": "No product is involved.",
+   "items": []
+  },
+  "howToUse": [
+   "Nothing to adopt. If barrier is ever measured at a clinic or with a home device, note workload and sleep in the weeks before so the numbers can be read against them."
+  ],
+  "expect": [
+   {
+    "when": "Not applicable",
+    "what": "Cross-sectional; no timeline."
+   }
+  ],
+  "contraindications": "Not applicable.",
+  "sideBenefits": "Not applicable.",
+  "wouldChangeVerdict": [
+   "A longitudinal study with cortisol (hair or saliva) alongside TEWL in the same people",
+   "A pre-specified age interaction test and a replication in more diverse skin tones",
+   "Results that survive multiple-testing correction"
+  ],
+  "transfer": "Does it transfer to you? Only by mechanism, and loosely. The sample is young East Asian women in a single city, the headline effect is nominal and limited to over-30s, and no cortisol was measured. It does fit the idea that sustained stress and inflammation could together affect the barrier, but this study cannot confirm it, or say whether it holds in deeper skin tones.",
+  "confidence": [
+   "Read in full: the PMC text.",
+   "Not read: supplementary tables and figures (age-stratum sizes are there).",
+   "Gap: affiliations and funding detail beyond the short statements."
+  ],
+  "searchedOn": "2026-11-22"
+ },
+ "links": [
+  {
+   "label": "Liu 2026 (DOI)",
+   "url": "https://doi.org/10.1111/exd.70403"
+  },
+  {
+   "label": "Liu 2026 (PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43064401/"
+  },
+  {
+   "label": "Liu 2026 (full text, PMC)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13787956/"
+  }
+ ],
+ "suggests": "What if barrier numbers move with workload? A cheap experiment: if you get a TEWL reading at a clinic, ask for repeats on a heavy week and a light week. Association only, East Asian sample, nominal p values, no cortisol measured.",
+ "run": "2026-11-22",
+ "id": "2026-11-22-chronic-stress-skin-transcriptome-young-women",
+ "status": "Watch",
+ "estimateNote": "Prices are as printed on the pages named, read on 22 Nov 2026. Anything marked EST is a guess; none appear here."
+}

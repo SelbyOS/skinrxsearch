@@ -1,0 +1,255 @@
+{
+ "title": "A 2-MNG (Melasyl) routine versus a thiamidol routine for post-acne dark marks: not worse, not clearly better, in a brand-funded trial that was mostly Fitzpatrick V",
+ "lane": "Black and melanin-rich skin",
+ "verdict": "WATCH",
+ "depth": "dossier",
+ "headline": "In 77 adults (Fitzpatrick IV to VI, 52 of them type V) a 2-MNG serum plus SPF 50+ was non-inferior to a thiamidol serum plus SPF 50+ over 84 days (difference -0.39 PAHPI points, 95% CI -1.27 to 0.50); both arms improved, there was no sunscreen-only arm, and the superiority claims rest on uncorrected exploratory outcomes.",
+ "evidenceTier": "Randomised, double-blind comparative trial of two whole routines; no vehicle or sunscreen-only arm; brand-funded. Full text (PMC) read.",
+ "evidenceScore": 2,
+ "evidenceScale": 5,
+ "fit": "Pigment-prone deep skin: the population is a real match (types IV to VI). What the active adds beyond sunscreen and niacinamide is not isolated, so the evidence for it is weak.",
+ "displaces": "At most one brightening-serum slot. The tested serum also carries 10% niacinamide, retinyl palmitate and a salicylic-acid derivative, so it overlaps with niacinamide, retinoid and exfoliant steps, not only a pigment step. If a pigment step is already in use it fits nowhere.",
+ "readMinutes": 9,
+ "regions": [
+  "Mauritius (trial site)",
+  "Canada (brand page read 22 Nov 2026)",
+  "France / EU (brand origin; price not found)"
+ ],
+ "tags": [
+  "2-MNG",
+  "Melasyl",
+  "thiamidol",
+  "post-acne PIH",
+  "Fitzpatrick IV-VI",
+  "non-inferiority",
+  "head-to-head",
+  "brand-funded",
+  "cosmetic",
+  "Canada: cosmetic",
+  "follow-up to 12 Oct thiamidol entry"
+ ],
+ "estimateNote": "Prices are as printed on the pages named, read on 22 Nov 2026. Currency symbols are noted as printed. Nothing is estimated.",
+ "cost": [
+  {
+   "label": "Canada",
+   "value": "La Roche-Posay Mela B3 serum page (Canada): $73.00 printed with no currency code and no size ($2.43/ml printed, which implies about 30 ml; my arithmetic). Eucerin Anti-Pigment Dual Serum 30 ml, one Canadian retailer: 78.47 CAD (read from the page's price metadata; the visible price line was not in the text I could see). Read 22 Nov 2026.",
+   "kind": "found"
+  },
+  {
+   "label": "UK / EU",
+   "value": "not found this run (the 12 Oct entry lists a UK offer for the Eucerin serum)",
+   "kind": "unknown"
+  },
+  {
+   "label": "Korea / Japan",
+   "value": "not found",
+   "kind": "unknown"
+  }
+ ],
+ "buzzCheck": "Price does not tell you which is better here: the two serums cost within a few dollars of each other in Canada, and the trial found them statistically non-inferior with a wide interval. The 2-MNG brand's own page says no percentage and cites no study; the 0.5% figure is only in the paper.",
+ "summaryPoints": [
+  "Observation (full text read): monocentric, randomised 1:1, double-blind trial in Mauritius, Feb to Oct 2023. 84 included, 77 analysed (40 on the 2-MNG routine, 37 on the thiamidol routine). Fitzpatrick IV 21, V 52, VI 4 (no type III appears in the baseline table despite III to VI eligibility). Mean age about 30; about 8% men.",
+  "Observation: routine A was a La Roche-Posay serum with 0.5% 2-MNG, 10% niacinamide, a seaweed extract, a lipo-hydroxy acid, carnosine, retinyl palmitate and glycyrrhizate, plus Anthelios SPF 50+. Routine B was a Eucerin serum with 0.2% thiamidol, hyaluronic acid and licochalcone A, plus Eucerin SPF 50+. Serum twice daily, sunscreen morning and early afternoon, 84 days.",
+  "Observation: primary outcome, change in PAHPI global score at day 84, A minus B: -0.39 (95% CI -1.27 to 0.50) against a non-inferiority margin of 1 point. Within-group falls of 18% (A) and 15% (B) were significant from day 28. Non-inferiority was met; superiority was not.",
+  "Observation: exploratory outcomes favoured A on lesion-number subscore (-33% vs -18%, p = 0.035) and on lightness and ITA at day 84 (p < 0.05); lesion darkness and intensity fell about equally in both arms. The authors state there was no multiplicity control for these and they were not pre-specified. Tolerance was good in both arms.",
+  "Inference: with sunscreen in both arms and no untreated or sunscreen-only group, the trial cannot say how much of the roughly 15 to 18% fall is the serum, how much is daily SPF 50+ and how much is time. It supports 'about as good as a thiamidol routine', not 'works'.",
+  "What changed since last run: the 12 Oct thiamidol entry had one vehicle-controlled trial in Fitzpatrick III to V. This is the first head-to-head I found; it adds Fitzpatrick V data for thiamidol-in-a-routine but no vehicle comparison."
+ ],
+ "humanTrial": true,
+ "toneData": "Fitzpatrick IV 21, V 52, VI 4 of 77 analysed (African 23, Indian 27, mixed 27 by self-reported origin). No subgroup analysis by phototype.",
+ "fitRating": "Partial",
+ "fitLine": "Right skin tones and a realistic whole-routine design, but both arms used strong sunscreen and the active's own contribution is not isolated; the serum overlaps niacinamide, retinoid and exfoliant steps.",
+ "priceStrip": [
+  {
+   "m": "CA",
+   "v": "$73 (LRP, no currency printed) / 78.47 CAD (Eucerin)",
+   "k": "found"
+  },
+  {
+   "m": "UK/EU",
+   "v": "not found",
+   "k": "unknown"
+  },
+  {
+   "m": "KR/JP",
+   "v": "not found",
+   "k": "unknown"
+  }
+ ],
+ "timeline": "84 days in the trial; both arms were already improved at day 28 and kept improving to day 84.",
+ "fitAxes": [
+  {
+   "axis": "Barrier",
+   "rating": "Unknown",
+   "why": "Barrier function was not measured. The 2-MNG serum lists fragrance, 10% niacinamide and a salicylic-acid derivative; no irritation was reported in either arm."
+  },
+  {
+   "axis": "Retinoid",
+   "rating": "Weak",
+   "why": "The tested serum itself contains retinyl palmitate and an exfoliating lipo-hydroxy acid; stacking with a prescription retinoid or an acid was not tested, so the risk of doubling up is plausible but unquantified."
+  },
+  {
+   "axis": "Breakout risk",
+   "rating": "Partial",
+   "why": "Participants had mild facial acne and the brand labels the product non-comedogenic; no comedone count was reported, so this is a brand label, not a result."
+  },
+  {
+   "axis": "Season",
+   "rating": "Partial",
+   "why": "Both arms used SPF 50+ twice a day, which is itself a major pigment lever; the trial cannot separate it from the serum."
+  }
+ ],
+ "dossier": {
+  "whatItIs": "A head-to-head of two branded dermocosmetic routines for post-acne hyperpigmentation. 2-MNG (2-mercaptonicotinoyl glycine, sold as Melasyl) is a newer depigmenting ingredient; thiamidol is an older tyrosinase-inhibitor ingredient already on the Watch list. The trial tests whole routines, not ingredients.",
+  "mechanism": {
+   "steps": [
+    "Applied: a serum twice a day plus SPF 50+ in the morning and early afternoon for 84 days (applied).",
+    "Stated by the paper (citing earlier studies from the same sponsor group, which I did not open): 2-MNG does not act on tyrosinase and instead traps melanin precursors; thiamidol inhibits human tyrosinase (stated).",
+    "Observed: both PAHPI global scores fell from day 28 onward; non-inferiority at day 84 (human).",
+    "Inferred: the common thread across both arms is daily SPF 50+ and a niacinamide-or-equivalent background, so a large part of the change may not come from either named active (inferred)."
+   ],
+   "inferenceFlag": "The 2-MNG mechanism is the authors' statement, supported by citations to sponsor-group work that I did not read. The statement that sunscreen explains much of the change is my inference from the design.",
+   "diagramCaption": "Serum + SPF 50+ twice daily -> (stated) different pigment pathways -> (observed) both arms improve, A not worse than B -> (inferred) sunscreen and background actives contribute an unknown share.",
+   "flow": [
+    {
+     "label": "Serum plus SPF 50+, 84 days",
+     "basis": "applied",
+     "note": "Two whole routines; no sunscreen-only arm."
+    },
+    {
+     "label": "2-MNG traps melanin precursors; thiamidol blocks tyrosinase",
+     "basis": "stated",
+     "note": "Authors' framing, sponsor-group citations."
+    },
+    {
+     "label": "PAHPI fell 18% vs 15%; A non-inferior to B",
+     "basis": "human",
+     "note": "Primary outcome; superiority not significant."
+    },
+    {
+     "label": "Part of the change may be sunscreen and time",
+     "basis": "inferred",
+     "note": "Cannot be separated in this design."
+    }
+   ]
+  },
+  "studies": [
+   {
+    "cite": "Passeron T, Le Dantec G, Salah S, Marie B, Randamy K, Dhin-Kien KTFC, Demessant-Flavigny AL, Alexis A. Treatment of Acne-Induced Facial Post-Inflammatory Hyperpigmentation With a New 2-MNG-Containing Routine Versus a Thiamidol-Containing Routine: A Monocentric Prospective Double-Blind Randomized Comparative Trial. J Cosmet Dermatol. 2026;25(6):e70913.",
+    "doi": "https://doi.org/10.1111/jocd.70913",
+    "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43047047/",
+    "pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13254019/",
+    "readDepth": "Full text (PMC) read 22 Nov 2026 through a PubMed full-text tool; tables and text extracted, figures not viewed",
+    "design": "Randomised 1:1 in permuted blocks, double-blind, parallel-group, 84 days, Mauritius. 84 included, 77 analysed (complete case; reasons for the 7 exclusions are not stated in the text). Dermatologist blinded to routine but not to visit number.",
+    "who": "Adults 18 to 50 (mean about 30), phototypes eligible III to VI, mild facial acne with moderate-to-severe post-acne PIH. Fitzpatrick IV 21, V 52, VI 4 (none III); about 8% men; origins African, Indian and mixed.",
+    "results": [
+     "Primary: PAHPI global change at day 84, A minus B -0.39 (95% CI -1.27 to 0.50); day 56 -0.46 (-1.22 to 0.31); day 28 -0.13 (-0.67 to 0.41). Margin 1 point; non-inferiority met, superiority not significant.",
+     "Within-group fall at day 84: 18% (A) and 15% (B), significant versus baseline in both arms from day 28.",
+     "Responders at day 84 (improvement of at least 1 point): 77.5% (A) vs 59.5% (B); no test stated.",
+     "Exploratory: lesion-number subscore -33% vs -18% (p = 0.035); lightness (L*) and ITA better with A at day 84 (p < 0.05); lesion darkness (-41% in both), intensity (-20% in both) and stigmatisation score did not differ between arms.",
+     "Tolerance: no adverse reactions or paradoxical darkening reported in either arm."
+    ],
+    "effectSize": "Between-arm difference on the primary outcome is small relative to its own spread (SD about 1.95) and the interval includes zero. Within-arm falls were about 15 to 18% of baseline.",
+    "placebo": "No vehicle, no sunscreen-only and no untreated arm, so absolute efficacy of either serum cannot be derived.",
+    "material": "The pre-set 1-point margin equals the stated minimal clinically important difference; an 18% fall (about 2 PAHPI points from a baseline near 12) is probably noticeable, but the trial cannot say how much of that comes from the serum.",
+    "adverse": "None reported in either arm.",
+    "conflict": "Funded by La Roche-Posay Laboratoire Dermatologique; three authors are L'Oreal employees; the lead author reports consulting and honoraria from several cosmetics and pharmaceutical companies including the sponsor and the comparator's maker. The sponsor's product is arm A.",
+    "limits": "Authors: small, single centre, no multiplicity control, men under-represented, whole-routine comparison, vehicles and sunscreens differ between arms. Mine: no sunscreen-only arm; 10% niacinamide, retinyl palmitate and a lipo-hydroxy acid in arm A mean 2-MNG is not isolated; complete-case analysis with unexplained exclusions; the abstract calls A 'superior' on secondary measures, which is stronger than the primary result; only 4 people at type VI; the comparator serum in the paper (with licochalcone A) may not be the same formula as the retail serum I could read."
+   }
+  ],
+  "claimsCheck": [
+   {
+    "claim": "The 2-MNG routine is superior to the thiamidol routine",
+    "source": "Abstract wording and brand-style framing",
+    "status": "Not supported by the primary outcome. Non-inferiority was shown; superiority was not significant. Lesion-number and colour advantages are exploratory and uncorrected."
+   },
+   {
+    "claim": "A serum developed for all skin tones",
+    "source": "Brand page (Canada), read 22 Nov 2026",
+    "status": "Partly supported: the trial enrolled phototypes IV to VI, with most at V and 4 at VI; no subgroup results by phototype; the brand page cites no study."
+   },
+   {
+    "claim": "2-MNG works without acting on tyrosinase",
+    "source": "The paper's introduction, citing prior sponsor-group studies",
+    "status": "Not checked: I did not open the cited studies. Treat as the authors' framing."
+   }
+  ],
+  "products": {
+   "rankNote": "Both product pages were opened on 22 Nov 2026. The trial used the sponsor's Mauritian serum (0.5% 2-MNG per the paper); the Canadian page is a product named 'Anti-Aging Serum for Dark Spots Powered by Melasyl', so I cannot confirm it is the identical formula. The comparator in the paper (with licochalcone A) is not clearly the same as the Canadian retail serum.",
+   "items": [
+    {
+     "name": "La Roche-Posay Mela B3 Anti-Aging Serum for Dark Spots Powered by Melasyl (Canada)",
+     "maker": "La Roche-Posay (L'Oreal)",
+     "kind": "Serum",
+     "price": "$73.00 as printed, no currency code, no size (about 30 ml implied by $2.43/ml; Canadian brand page, 22 Nov 2026)",
+     "note": "Ingredient list shown with 32 items: Aqua, Dimethicone and Niacinamide lead; 2-mercaptonicotinoyl glycine appears about tenth; also capryloyl salicylic acid, retinyl palmitate, fragrance and CI 17200 (a colourant). Page states 10% niacinamide; no 2-MNG percentage and no study cited. The 'is it Melasyl' link is my inference from the INCI name; the paper equates them.",
+     "link": "https://www.laroche-posay.ca/en_CA/mela-b3-anti-aging-serum-for-dark-spots/MelaB3Serum.html",
+     "verified": "Brand page opened and read 22 Nov 2026 (ingredient list and price); formula in the trial not confirmed identical",
+     "tier": "card"
+    },
+    {
+     "name": "Eucerin Anti-Pigment Dual Serum with Thiamidol 30 ml",
+     "maker": "Eucerin (Beiersdorf)",
+     "kind": "Serum",
+     "price": "78.47 CAD (price metadata on one Canadian retailer page, 22 Nov 2026; visible price line not seen)",
+     "note": "Title confirms thiamidol; no percentage stated; the page text I could read reported about 26 ingredients ending with fragrance, but the full list was only partly verbatim. Licochalcone A was not found on this page, unlike the trial comparator.",
+     "link": "https://www.skinlovers.com/en-ca/products/eucerin-anti-pigment-dual-serum-30ml",
+     "verified": "Retailer page opened 22 Nov 2026; ingredient list only partly verified",
+     "tier": "card"
+    }
+   ]
+  },
+  "howToUse": [
+   "Nothing to adopt from this trial alone. If a thiamidol-type or 2-MNG serum is ever tried, treat it as a swap into an existing brightening slot, patch test first, introduce it alone for 1 to 2 weeks before pairing it with an acid or retinoid, and judge it over 12 weeks with daily SPF unchanged.",
+   "Because the tested 2-MNG serum already contains a retinoid ester, an exfoliating acid derivative and 10% niacinamide, count it as three steps in one when checking layering limits."
+  ],
+  "expect": [
+   {
+    "when": "Weeks 1 to 4",
+    "what": "Both routines showed significant improvement at day 28; expect small change."
+   },
+   {
+    "when": "Weeks 8 to 12",
+    "what": "The between-arm gap was largest here (about 0.4 to 0.5 PAHPI points) but its interval spans zero."
+   },
+   {
+    "when": "After stopping",
+    "what": "No follow-up data."
+   }
+  ],
+  "contraindications": "Not tested alongside prescription retinoids, hydroquinone or peels. The 2-MNG serum contains fragrance, 10% niacinamide, a salicylic-acid derivative and retinyl palmitate; anyone who has reacted to those should patch test. Pregnancy and breastfeeding status of participants is not stated in the text I read.",
+  "sideBenefits": "None reported. Participants on both routines reported lower stigmatisation scores (PUSH-D); no between-arm difference.",
+  "wouldChangeVerdict": [
+   "An arm with the same sunscreen and a vehicle serum, to show what the active adds",
+   "Independent replication outside the sponsor's group, with results by phototype for V and VI",
+   "A product page or paper that states the 2-MNG percentage in the retail serum",
+   "A prespecified superiority analysis showing a gap larger than the 1-point margin"
+  ],
+  "transfer": "Does it transfer to you? The skin-tone match is better than most trials I find: 56 of 77 participants were type V or VI. What does not transfer is the question: with no sunscreen-only arm, a deep-skinned reader still does not learn whether 2-MNG beats what she already does. Mechanism-wise, a melanin-precursor trap versus tyrosinase inhibition is plausible on any skin tone (inference), but the trial reports no results by phototype and only 4 people were type VI.",
+  "confidence": [
+   "Read in full: the trial text (tables and body), the Canadian brand page for the 2-MNG serum.",
+   "Partly read: the Eucerin retailer page (ingredient list only partly verbatim).",
+   "Not read: the sponsor-group studies cited for the 2-MNG mechanism and the earlier open-label PIH study.",
+   "Gap: figures and arm-level means per visit are only in the paper's figures, which I did not view."
+  ],
+  "searchedOn": "2026-11-22"
+ },
+ "links": [
+  {
+   "label": "Passeron 2026 (DOI)",
+   "url": "https://doi.org/10.1111/jocd.70913"
+  },
+  {
+   "label": "Passeron 2026 (PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43047047/"
+  },
+  {
+   "label": "Passeron 2026 (full text, PMC)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13254019/"
+  }
+ ],
+ "suggests": "What if the real question is the sunscreen? A cheap experiment: nothing new to buy, just track a dark mark for 12 weeks with daily SPF unchanged and see how much moves before adding any serum. Untested at the deepest tones (only 4 type VI).",
+ "run": "2026-11-22",
+ "id": "2026-11-22-2mng-vs-thiamidol-routine-pih-mauritius",
+ "status": "Watch"
+}

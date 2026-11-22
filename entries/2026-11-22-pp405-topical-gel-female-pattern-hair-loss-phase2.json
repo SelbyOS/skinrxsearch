@@ -1,0 +1,97 @@
+{
+ "title": "PP405 0.05% topical gel for female pattern hair loss: a 200-woman, vehicle-controlled phase 2 trial that began on 10 Nov 2026 (registry record only)",
+ "lane": "Rx / OTC / clinical",
+ "verdict": "NOVEL",
+ "depth": "triage",
+ "headline": "A company-sponsored, randomised, double-blind, vehicle-controlled phase 2 (AWAKENING) in 200 adult women with androgenetic alopecia is recruiting at six US sites; primary outcome is change in non-vellus hair count at week 24, and the record says nothing about skin tone, hair type or what the drug is. An earlier phase 2a, known only from a company press-release write-up, reported mostly subgroup numbers.",
+ "evidenceTier": "Trial registry record only (ClinicalTrials.gov, read in full); earlier phase 2a seen only as a trade-press write-up of a company press release. No peer-reviewed results.",
+ "evidenceScore": 1,
+ "evidenceScale": 5,
+ "fit": "Rx hair-loss lane: of interest for the question 'what is coming for women's pattern hair loss'. Eligibility excludes other hair-loss treatments within protocol windows (specifics not in the record).",
+ "displaces": "Not applicable; it is a trial, not a product. If it ever became available it would sit alongside or replace an existing hair-loss treatment, a question for a clinician.",
+ "readMinutes": 4,
+ "regions": [
+  "USA (six sites: Arkansas, Georgia, New York, South Carolina, Tennessee, Texas)",
+  "Rx candidate: not available outside trials; access = ask a clinician"
+ ],
+ "tags": [
+  "androgenetic alopecia",
+  "women",
+  "topical gel",
+  "phase 2",
+  "vehicle-controlled",
+  "registry",
+  "no results",
+  "Rx candidate",
+  "hair count",
+  "company-sponsored"
+ ],
+ "cost": [
+  {
+   "label": "All markets",
+   "value": "not applicable (investigational)",
+   "kind": "unknown"
+  }
+ ],
+ "buzzCheck": "Not applicable (not sold).",
+ "summaryPoints": [
+  "Observation (registry record read in full): NCT07907783, 'AWAKENING', Pelage Pharmaceuticals. Randomised 1:1, double-blind, vehicle-controlled, 200 women aged 18 to 65 with at least 6 months of androgenetic alopecia (Savin I-3, I-4, II-1, II-2), 24 weeks of treatment with PP405 0.05% gel or vehicle. Start 10 Nov 2026, primary completion Sep 2027.",
+  "Observation: primary outcome is change from baseline in non-vellus target-area hair count at week 24; secondary outcomes include participant-rated scalp coverage and the share with at least a 20% hair-count increase at weeks 12 and 24. Exclusions: other forms of alopecia, other hair-loss treatments within protocol windows, certain medications and conditions (specifics not in the record).",
+  "Observation: the record does not state skin tone, hair type, ethnicity or the drug's mechanism; sites are in six US states, including Atlanta.",
+  "Observation (trade-press write-up of a company press release, 23 Jun 2025, read in full): an earlier randomised, double-blind, vehicle-controlled phase 2a (NCT06393452, 78 adults aged 18 to 55) used the same 0.05% gel once daily for 4 weeks with follow-up to 12 weeks; the efficacy figure quoted was that 31% of men with a higher degree of hair loss had a greater than 20% increase in hair density at 8 weeks versus 0% on vehicle. Sex split, placebo n, confidence intervals, p values and hair counts were not stated; safety was described as well tolerated with no systemic absorption detected.",
+  "Inference: this is early. A phase 2 in women with a 24-week primary endpoint will give the first sizeable data, but company announcements are not a substitute for a paper, and the earlier headline number came from a subgroup of men."
+ ],
+ "humanTrial": true,
+ "toneData": "Not stated in the registry record.",
+ "fitRating": "Unknown",
+ "fitLine": "Interesting to watch for women's pattern hair loss; nothing to act on, and any access question belongs with a clinician.",
+ "priceStrip": [
+  {
+   "m": "All",
+   "v": "not applicable",
+   "k": "unknown"
+  }
+ ],
+ "timeline": "24-week treatment period; primary completion expected Sep 2027.",
+ "fitAxes": [
+  {
+   "axis": "Barrier",
+   "rating": "Unknown",
+   "why": "Not assessed or not stated in what I read."
+  },
+  {
+   "axis": "Retinoid",
+   "rating": "Unknown",
+   "why": "Not assessed or not stated in what I read."
+  },
+  {
+   "axis": "Breakout risk",
+   "rating": "Unknown",
+   "why": "Not assessed or not stated in what I read."
+  },
+  {
+   "axis": "Season",
+   "rating": "Unknown",
+   "why": "Not assessed or not stated in what I read."
+  }
+ ],
+ "links": [
+  {
+   "label": "ClinicalTrials.gov NCT07907783",
+   "url": "https://clinicaltrials.gov/study/NCT07907783"
+  },
+  {
+   "label": "Dermatology Times write-up of the phase 2a press release (trade press)",
+   "url": "https://www.dermatologytimes.com/view/pelage-s-pp405-demonstrates-efficacy-in-phase-2a-trial-for-androgenetic-alopecia"
+  },
+  {
+   "label": "ClinicalTrials.gov NCT06393452 (phase 2a)",
+   "url": "https://clinicaltrials.gov/study/NCT06393452"
+  }
+ ],
+ "suggests": "What if the next hair-loss drug class works by waking dormant follicles instead of blocking hormones? Nothing to try: it is investigational. The gap is deeper hair types; ask a clinician whether trial sites near you enrol them.",
+ "run": "2026-11-22",
+ "id": "2026-11-22-pp405-topical-gel-female-pattern-hair-loss-phase2",
+ "status": "Watch",
+ "estimateNote": "Prices are as printed on the pages named, read on 22 Nov 2026. Anything marked EST is a guess; none appear here."
+}

@@ -1,0 +1,227 @@
+{
+ "title": "Curl type, wash frequency and scalp health: in 243 women, long gaps between washes and tension styling clustered with the tightest curl type, and one week of every-other-day washing erased most scalp differences",
+ "lane": "Hair and scalp",
+ "verdict": "WATCH",
+ "depth": "dossier",
+ "headline": "A two-part US and South Africa study (118 and 125 women, Walker types 2 to 4) found that 36 to 59% of the tightest-curl group went 14 or more days between washes and that frontal traction alopecia was seen in 82% (US) and 48% (SA) of type 4; after one supervised week of washing every other day, scalp lipid, pH and a cytokine marker no longer differed by curl type. It is a one-week, single-arm, industry-consortium study, so it shows habits move scalp measures, not that more washing is better long term.",
+ "evidenceTier": "Cross-sectional baseline plus a one-week single-arm washing intervention (two linked papers, one cohort); industry consortium funded. Full text (PMC) read for both.",
+ "evidenceScore": 2,
+ "evidenceScale": 5,
+ "fit": "Tight-curl, high-porosity hair with protective styles and long gaps between washes: strong match on population and question; the intervention (4 washes in a week) is not a protective-style-friendly routine.",
+ "displaces": "Changes cadence, not products. It would shorten gaps between scalp cleanses for a trial period, which conflicts with styles that are meant to stay in for weeks (the study had participants take braids out for the week).",
+ "readMinutes": 10,
+ "regions": [
+  "USA (Piscataway NJ)",
+  "South Africa (Cape Town)",
+  "Mainly textured-hair care guidance; products not product-specific"
+ ],
+ "tags": [
+  "scalp",
+  "wash frequency",
+  "curl type",
+  "Walker type",
+  "4A/4B",
+  "seborrheic dermatitis",
+  "traction alopecia",
+  "sebum",
+  "IL-1 alpha",
+  "industry consortium",
+  "one-week intervention",
+  "Int J Cosmet Sci"
+ ],
+ "cost": [
+  {
+   "label": "All markets",
+   "value": "not applicable (no product tested; standard drugstore shampoo and conditioner used)",
+   "kind": "unknown"
+  }
+ ],
+ "buzzCheck": "Not applicable: no product is being sold on this result. The funders are hair-care companies that benefit from any message about washing and treatments.",
+ "summaryPoints": [
+  "Observation (full text read): 243 premenopausal or perimenopausal women aged 18 to 55 with untreated hair, in Piscataway, NJ (Jul to Aug 2019) and Cape Town (Nov to Dec 2019). US: Walker type 2 n=40, type 3 n=39, type 4 n=39. South Africa: type 2 n=40, type 3 n=39, type 4 n=46. Type 4 was mainly African American (US) and Black (SA).",
+  "Observation, baseline habits: 36% of US type 4 and 59% of SA type 4 went 14 or more days between washes versus 0% and 18% of type 2; in the past year, US type 4 vs type 2 used braids 62% vs 35%, weaves 36% vs 0%, scarves 64% vs 5%. Self-reported dry scalp 21 of 39 (US type 4) vs 5 of 40 (type 2). Dermatologist-scored seborrheic dermatitis 46% (US type 4) vs 20% (type 2); in SA only about 2% for either, which the authors attribute to different graders.",
+  "Observation: frontal traction alopecia in US type 4 82%, SA type 4 48%, US type 3 36%, SA type 3 0%, type 2 0%.",
+  "Observation, intervention: one supervised wash, then washing every other day for a week with a standard shampoo and conditioner (4 washes), braids taken out and not redone, no scarves, wigs, heat or other products. Everyone rated their scalp as cleaner, less itchy and less dandruff-prone; scalp lipid fell 15%, sebum lipid 21%, pH fell 0.11 (4.98 to 4.87), and curl-type differences in lipid and pH were no longer significant.",
+  "Observation, markers: baseline IL-1 alpha was 2.8-fold (US) and 3.3-fold (SA) higher in type 4 than type 2 in a hand-picked subsample of 80 (lowest-sebum type 2 against highest-sebum type 4); both fell after washing. Visible scalp scaling did not fall in type 4 after the week, which is the group the authors most wanted to help.",
+  "Inference: the baseline scalp differences by curl type look largely driven by wash frequency and styling, not curl type alone, but a week with no control group cannot show lasting benefit or the best interval. The two papers share one cohort and are not independent confirmation."
+ ],
+ "humanTrial": true,
+ "toneData": "Walker types 2, 3 and 4; type 4 largely African American (US) and Black (South Africa); scalp colour (ITA) averaged -3.9, -18.6 and -49.3 for types 2, 3 and 4.",
+ "fitRating": "Strong",
+ "fitLine": "Close population match for tight curl types and long wash gaps, and a rare scalp-and-habits dataset. But a week of every-other-day washing with braids out is a lab protocol, not a plan, and the main scalp finding (scaling) did not improve in type 4.",
+ "priceStrip": [
+  {
+   "m": "All",
+   "v": "not applicable",
+   "k": "unknown"
+  }
+ ],
+ "timeline": "One week of intervention; no longer follow-up.",
+ "fitAxes": [
+  {
+   "axis": "Barrier",
+   "rating": "Partial",
+   "why": "Washing more often lowered scalp lipid and hydration (hydration -12%); whether that helps or dries is ambiguous, and the study did not measure barrier function directly."
+  },
+  {
+   "axis": "Retinoid",
+   "rating": "Unknown",
+   "why": "Not addressed."
+  },
+  {
+   "axis": "Breakout risk",
+   "rating": "Partial",
+   "why": "Seborrheic-type scalp complaints improved by self-report; scaling in type 4 did not, and acne or folliculitis were not studied."
+  },
+  {
+   "axis": "Season",
+   "rating": "Unknown",
+   "why": "Season was not analysed; sites were studied in summer (US) and early summer (SA)."
+  }
+ ],
+ "dossier": {
+  "whatItIs": "Two companion papers from one 243-woman cohort asking whether scalp problems in tight curl types come from curl pattern or from how the hair is cared for. Part 1 covers habits, dermatologist and self-rated scalp conditions and image analysis; Part 2 covers scalp lipids (FTIR), pH, hydration and two cytokines.",
+  "mechanism": {
+   "steps": [
+    "Applied: a standard shampoo and conditioner every other day for one week, after braids were taken out (applied).",
+    "Observed: scalp and sebum lipid fell about 15 to 21%, pH fell, and differences between curl types in lipid, pH and a cytokine level disappeared (human).",
+    "Stated by the authors: scalp measures track wash habit more than curl type (stated).",
+    "Inferred: infrequent cleansing plus tension styles plausibly let sebum, product residue and irritation build up (inferred); the study did not test a mechanism, a control group or a longer interval."
+   ],
+   "inferenceFlag": "The causal chain from long wash gaps to scalp irritation is the authors' interpretation and my inference. The design is a before-and-after in the same people over one week.",
+   "diagramCaption": "Long gaps and tension styles (baseline) -> (observed) more dryness, scaling and higher sebum markers in type 4 -> one week of every-other-day washing -> (observed) markers converge across curl types -> (inferred) habits, not curl pattern alone, drive much of the difference.",
+   "flow": [
+    {
+     "label": "Standard shampoo every other day for a week",
+     "basis": "applied",
+     "note": "Braids out, no other products."
+    },
+    {
+     "label": "Scalp lipid -15%, sebum -21%, pH -0.11",
+     "basis": "human",
+     "note": "Group differences by curl type vanish."
+    },
+    {
+     "label": "Habits, not curl alone, drive scalp measures",
+     "basis": "stated",
+     "note": "Authors' reading."
+    },
+    {
+     "label": "Long gaps plus tension build scalp load",
+     "basis": "inferred",
+     "note": "Not tested directly."
+    }
+   ]
+  },
+  "studies": [
+   {
+    "cite": "Hair curl type, hair habits and scalp health: Part 1 (habits, dermatologist and self-assessment, image analysis). Int J Cosmet Sci. 2026;48(Suppl 1). TRI Princeton and Newtone authors.",
+    "doi": "https://doi.org/10.1111/ics.70114",
+    "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42971785/",
+    "pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13727697/",
+    "readDepth": "Full text (PMC) read 22 Nov 2026 through a PubMed full-text tool; figures not viewed",
+    "design": "Cross-sectional baseline plus a one-week single-arm intervention (supervised first wash, then every other day, 4 washes), US n=118 and South Africa n=125, no control group.",
+    "who": "Healthy women 18 to 55, hair not coloured or chemically treated for at least 6 months, not selected for scalp problems; Walker types 2, 3 and 4; about 70% reported at least one scalp issue.",
+    "results": [
+     "Baseline: 14 or more days between washes in 36% of US type 4 vs 0% of type 2, and 59% of SA type 4 vs 18% of type 2. Traction alopecia in type 4: 82% (US), 48% (SA).",
+     "Self-reported dry scalp: US type 4 21 of 39 vs type 2 5 of 40 (p = 0.0005); oily scalp the reverse (type 4 3 vs type 2 14, p = 0.012).",
+     "After one week: cleanliness (p = 0.022), itch (p = 0.036) and dandruff (p = 0.019) improved most in the least frequent washers; dryness did not change significantly (p = 0.15). Scaling did not fall in type 4.",
+     "Mean scalp ITA by type 2, 3, 4: -3.9, -18.6, -49.3; scaling linked to darker skin between scales; no colour change at one week."
+    ],
+    "effectSize": "Mostly proportions and p-values; no effect sizes with intervals are given for the intervention.",
+    "placebo": "No control group; improvement cannot be separated from removing braids, removing other products and the act of a supervised wash.",
+    "material": "Self-reported cleanliness and itch changes are material to the wearer; scaling in type 4 did not improve, which weakens the headline.",
+    "adverse": "Not reported as a separate outcome.",
+    "conflict": "Industry consortium: the text lists Aveda and Bumble and Bumble (Estee Lauder), BASF, Croda, L'Oreal, Lubrizol, Procter and Gamble, Symrise, Syensqo, Unilever and TRI Princeton as sponsors; authors are at TRI Princeton (and, for image analysis, a company that sells the imaging system); no conflicts declared.",
+    "limits": "Two dermatologists whose scores differed by country; dandruff not defined in the protocol; one week of follow-up; leave-on product use not controlled; self-reported outcomes; the sample was not selected for scalp problems, so prevalence figures are not clinic prevalence."
+   },
+   {
+    "cite": "Hair curl type, hair habits and scalp health: Part 2 (scalp lipids by FTIR, pH, hydration, cytokines). Int J Cosmet Sci. 2026;48(Suppl 1).",
+    "doi": "https://doi.org/10.1111/ics.70113",
+    "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42971787/",
+    "pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13727699/",
+    "readDepth": "Full text (PMC) read 22 Nov 2026 through a PubMed full-text tool; figures not viewed",
+    "design": "Same cohort; 10 scalp sites and 20 FTIR spectra per visit, pH by meter, IL-1 alpha and IL-1RA by ELISA in a selected subsample of 80 (the 20 lowest-lipid type 2 and 20 highest-lipid type 4 per country).",
+    "who": "Same 243 women; cytokine subsample is extremes only.",
+    "results": [
+     "Baseline: type 4 had higher sebum lipid in both countries and higher scalp lipid in SA; pH higher in type 4, mainly in SA. IL-1 alpha 2.8-fold (US) and 3.3-fold (SA) higher in type 4 than type 2; IL-1RA also higher (US p = 0.0465, SA p = 0.0093).",
+     "After the week: scalp lipid 32.06 to 27.30 (-15%), sebum lipid 27.13 to 21.52 (-21%), fatty acids -19% (scalp) and -20% (sebum); scalp hydration 6.08 to 5.37 (-12%, p = 0.0041); pH 4.98 to 4.87 (n=241, p < 0.0001); differences by curl type no longer significant; both cytokines fell.",
+     "The IL-1RA to IL-1 alpha ratio did not differ by hair type; the authors say the assay is not ready for routine scalp assessment."
+    ],
+    "effectSize": "Percent changes as above; no confidence intervals.",
+    "placebo": "No control group.",
+    "material": "Lipid and pH shifts are small and measured by instrument; the clinical meaning of a 0.11 pH fall is unclear.",
+    "adverse": "Not reported.",
+    "conflict": "Industry consortium: the text lists Aveda and Bumble and Bumble (Estee Lauder), BASF, Croda, L'Oreal, Lubrizol, Procter and Gamble, Symrise, Syensqo, Unilever and TRI Princeton as sponsors; authors are at TRI Princeton (and, for image analysis, a company that sells the imaging system); no conflicts declared.",
+    "limits": "Cytokine subsample is extremes only, so it cannot show a curl-type effect; hair oil use was higher in type 4 (14% daily or a few times a week vs 4% in type 2), which may add to the lipid signal; the hydration drop is ambiguous; one week of data, so the best interval is unknown."
+   }
+  ],
+  "claimsCheck": [
+   {
+    "claim": "Tight curl types naturally have worse scalp health",
+    "source": "Common assumption the study tests",
+    "status": "Partly supported at baseline (more dryness, higher lipid and IL-1 alpha in type 4) but the differences mostly disappeared after one week of normalised washing, which points to habits as a main driver."
+   },
+   {
+    "claim": "More frequent washing is better for tight curl types",
+    "source": "Implied by the intervention",
+    "status": "Not established: one week, no control, braids removed, scaling in type 4 unchanged, hydration fell."
+   }
+  ],
+  "products": {
+   "rankNote": "No product is being tested. A standard drugstore shampoo and conditioner were used (named in the paper per country). Nothing to buy from this entry.",
+   "items": []
+  },
+  "howToUse": [
+   "Nothing to adopt wholesale. The usable idea is a short, tracked experiment: if gaps between scalp cleanses are long, move to a shorter gap for a few weeks without changing other products, and note itch, flaking and tenderness at the hairline.",
+   "Treat tension styling at the hairline as its own variable: the traction alopecia figures are high in type 4 in both countries."
+  ],
+  "expect": [
+   {
+    "when": "Within a week",
+    "what": "In the study, self-rated cleanliness and itch improved within one week of every-other-day washing."
+   },
+   {
+    "when": "Longer",
+    "what": "No data; scaling in type 4 did not change at one week."
+   }
+  ],
+  "contraindications": "The protocol removed braids, wigs and products; applying it over protective styles is untested. Washing frequency can dry the scalp and lengths in some people (hydration fell 12%). No data on chemically treated or coloured hair, which was excluded.",
+  "sideBenefits": "Not reported.",
+  "wouldChangeVerdict": [
+   "A randomised comparison of different wash intervals over 8 to 12 weeks in tight curl types, with a control group",
+   "Results by clinical outcome (scaling, itch, hairline density) rather than markers",
+   "Independent funding and replication outside the consortium"
+  ],
+  "transfer": "Does it transfer to you? The population is a good match for tight curl types, and the finding that baseline scalp differences mostly reflect habits is plausible on mechanism. It does not show that any particular interval is right for one person, that it fits protective styling, or that scaling improves. The single-week design, no control group, and sponsor interest in washing messages are real limits.",
+  "confidence": [
+   "Read in full: both papers via PMC.",
+   "Not read: figures, supplements, the other three papers in the same supplement beyond their abstracts.",
+   "Gap: funding statement for Part 1 was not found in the text I retrieved; sponsor list is from the companion papers."
+  ],
+  "searchedOn": "2026-11-22"
+ },
+ "links": [
+  {
+   "label": "Part 1 (DOI)",
+   "url": "https://doi.org/10.1111/ics.70114"
+  },
+  {
+   "label": "Part 1 (PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42971785/"
+  },
+  {
+   "label": "Part 2 (DOI)",
+   "url": "https://doi.org/10.1111/ics.70113"
+  },
+  {
+   "label": "Part 2 (PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42971787/"
+  }
+ ],
+ "suggests": "What if the scalp rules shift with the wash gap, not the curl pattern? A cheap experiment: keep products fixed, shorten the gap between scalp cleanses for a few weeks, and track itch and hairline tenderness. One week, no control group, so it is a hint to test, not a plan.",
+ "run": "2026-11-22",
+ "id": "2026-11-22-curl-type-wash-frequency-scalp-health",
+ "status": "Watch",
+ "estimateNote": "Prices are as printed on the pages named, read on 22 Nov 2026. Anything marked EST is a guess; none appear here."
+}

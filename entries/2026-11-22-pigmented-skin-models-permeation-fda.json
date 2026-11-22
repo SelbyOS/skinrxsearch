@@ -1,0 +1,91 @@
+{
+ "title": "Does skin pigment change what gets through the skin? An in vitro test of real and lab-grown pigmented skin found darker pigment but no difference in water loss or in six test compounds",
+ "lane": "Entropy wildcard",
+ "verdict": "NOVEL",
+ "depth": "triage",
+ "headline": "FDA authors compared excised human skin from Fitzpatrick I/II and V/VI donors and reconstructed pigmented epidermis (African American vs Caucasian melanocytes): pigment was higher in the darker models, but barrier function (TEWL) and permeation of caffeine, salicylic acid, testosterone, mannitol, hydroquinone and ciprofloxacin did not differ significantly. In vitro, abstract only, sample sizes not stated.",
+ "evidenceTier": "In vitro permeation study (excised human skin and reconstructed pigmented epidermis), abstract read; full text not opened.",
+ "evidenceScore": 1,
+ "evidenceScale": 5,
+ "fit": "Relevant to 'what transfers from lighter-skin trials by mechanism': it suggests absorption of some compounds is not obviously different across pigment levels, while response may still differ.",
+ "displaces": "Not applicable.",
+ "readMinutes": 3,
+ "regions": [
+  "USA (FDA authors)"
+ ],
+ "tags": [
+  "permeation",
+  "pigmented skin model",
+  "reconstructed epidermis",
+  "Fitzpatrick V-VI",
+  "hydroquinone",
+  "salicylic acid",
+  "TEWL",
+  "in vitro",
+  "abstract only",
+  "no industry link seen"
+ ],
+ "cost": [
+  {
+   "label": "All markets",
+   "value": "not applicable",
+   "kind": "unknown"
+  }
+ ],
+ "buzzCheck": "Not applicable.",
+ "summaryPoints": [
+  "Observation (abstract read): the study assessed excised human skin from donors of Fitzpatrick I/II and V/VI and reconstructed pigmented epidermis models with African American or Caucasian melanocytes for in vitro permeation testing.",
+  "Observation: pigmentation was higher in the V/VI and African American models; there were no significant differences in barrier function (TEWL) or in the permeation of the six test compounds (caffeine, salicylic acid, testosterone, mannitol, hydroquinone, ciprofloxacin).",
+  "Observation: no industry link visible in the author affiliations (US FDA authors). Sample size, donor numbers and the statistical tests were not stated in the abstract.",
+  "Inference: an absence of a significant difference in a small in vitro set is not proof of equivalence, and single compounds in a vehicle are not a finished product on a real face. The useful reading is narrow: how deep a topical goes may not scale with melanin; how skin responds can still differ."
+ ],
+ "humanTrial": false,
+ "toneData": "Donor skin Fitzpatrick I/II vs V/VI; reconstructed models with African American vs Caucasian melanocytes.",
+ "fitRating": "Partial",
+ "fitLine": "A small, careful hint that lighter-skin permeation data may carry across to deeper skin on absorption grounds; it says nothing about efficacy or irritation. Abstract only.",
+ "priceStrip": [
+  {
+   "m": "All",
+   "v": "not applicable",
+   "k": "unknown"
+  }
+ ],
+ "timeline": "Not applicable.",
+ "fitAxes": [
+  {
+   "axis": "Barrier",
+   "rating": "Partial",
+   "why": "No difference in barrier function (TEWL) was found between the models, in vitro."
+  },
+  {
+   "axis": "Retinoid",
+   "rating": "Unknown",
+   "why": "Not assessed or not stated in what I read."
+  },
+  {
+   "axis": "Breakout risk",
+   "rating": "Unknown",
+   "why": "Not assessed or not stated in what I read."
+  },
+  {
+   "axis": "Season",
+   "rating": "Unknown",
+   "why": "Not assessed or not stated in what I read."
+  }
+ ],
+ "links": [
+  {
+   "label": "Eur J Pharm Sci 2026 (DOI)",
+   "url": "https://doi.org/10.1016/j.ejps.2026.107681"
+  },
+  {
+   "label": "PubMed record",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42830176/"
+  }
+ ],
+ "suggests": "What if dose does not need to change with skin tone, but response might? When a trial excludes deep skin, ask two separate questions: does it get in (this paper hints yes, in vitro) and does it work and tolerate the same (still open).",
+ "run": "2026-11-22",
+ "id": "2026-11-22-pigmented-skin-models-permeation-fda",
+ "status": "Watch",
+ "estimateNote": "Prices are as printed on the pages named, read on 22 Nov 2026. Anything marked EST is a guess; none appear here."
+}
