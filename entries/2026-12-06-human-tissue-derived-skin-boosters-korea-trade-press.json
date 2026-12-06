@@ -1,0 +1,86 @@
+{
+ "id": "2026-12-06-human-tissue-derived-skin-boosters-korea-trade-press",
+ "run": "2026-12-06",
+ "status": "Watch",
+ "estimateNote": "Prices are as printed on the pages named, read on 6 Dec 2026. Anything marked EST is a guess; none appear here.",
+ "evidenceScale": 5,
+ "title": "K-beauty 'skin boosters' made from donated human tissue: a July 2026 trade-press piece reports a product sold in Korean clinics since late 2024 with no clinical data cited",
+ "lane": "Clinic and medspa incl. Korean clinics",
+ "verdict": "NOVEL",
+ "depth": "triage",
+ "headline": "A trade magazine article describes injectable boosters made from decellularised donated human tissue (one product named, Elravie RE2O), classed in South Korea as human-tissue derivatives rather than medical devices, available in clinics since late 2024; the piece cites no study, manufacturer or price and says specialists want more clinical studies.",
+ "evidenceTier": "Trade press only (Next in Beauty, 23 Jul 2026), read in full; no study, regulator record or manufacturer page; not evidence.",
+ "evidenceScore": 1,
+ "fit": "Korean-clinic lane: a new category she might be offered in Seoul. Nothing verifiable about composition or outcomes.",
+ "displaces": "Not applicable; an injectable clinic treatment.",
+ "readMinutes": 3,
+ "regions": [
+  "South Korea (clinics; classed as human tissue derivative per the article)",
+  "Not authorised in the US per the article; EU and UK described as stricter"
+ ],
+ "tags": [
+  "skin booster",
+  "human tissue",
+  "decellularised",
+  "Korea",
+  "injectable",
+  "trade press",
+  "unverified",
+  "regulatory"
+ ],
+ "cost": [
+  {
+   "label": "All markets",
+   "value": "not found",
+   "kind": "unknown"
+  }
+ ],
+ "buzzCheck": "Not applicable.",
+ "summaryPoints": [
+  "Observation (page read in full, 6 Dec 2026): the article says the treatments use donated human tissue from which cells are removed, keeping structural components that support collagen; in South Korea they are classified as human tissue derivatives, distinct from medical devices; the one named product has been in clinics since late 2024; expansion to Singapore and Japan is mentioned; not authorised in the US.",
+  "Observation: no manufacturer, ingredient list, study, sample size, result or price is given; the piece says specialists point to the need for more extensive clinical studies.",
+  "Inference: a category outside the medical-device pathway may have a lighter evidence requirement; I could not confirm any regulatory record. This is a lead only.",
+  "Not read: any regulator (MFDS) record, manufacturer page or clinical study; the Rejuran S registrations from the 22 Nov entry were not re-checked this run."
+ ],
+ "humanTrial": true,
+ "toneData": "Not stated.",
+ "fitRating": "Unknown",
+ "fitLine": "A reason to ask what a booster is made of and what it is based on before accepting it in a clinic; nothing to adopt.",
+ "priceStrip": [
+  {
+   "m": "All",
+   "v": "not found",
+   "k": "unknown"
+  }
+ ],
+ "timeline": "Not applicable.",
+ "fitAxes": [
+  {
+   "axis": "Barrier",
+   "rating": "Unknown",
+   "why": "Not assessed or not stated in what I read."
+  },
+  {
+   "axis": "Retinoid",
+   "rating": "Unknown",
+   "why": "Not assessed or not stated in what I read."
+  },
+  {
+   "axis": "Breakout risk",
+   "rating": "Unknown",
+   "why": "Not assessed or not stated in what I read."
+  },
+  {
+   "axis": "Season",
+   "rating": "Unknown",
+   "why": "Not assessed or not stated in what I read."
+  }
+ ],
+ "links": [
+  {
+   "label": "Next in Beauty, 23 Jul 2026 (trade press)",
+   "url": "https://www.nextinbeautymag.com/en/innovation/k-beauty-drives-new-generation-of-skin-boosters-made-with-human-tissue_2906_102.html"
+  }
+ ],
+ "suggests": "What if the first question in any Seoul consult is 'what is it made from, and which authority classifies it?' A procedure with real risk, so a question for a clinician, not something to start."
+}

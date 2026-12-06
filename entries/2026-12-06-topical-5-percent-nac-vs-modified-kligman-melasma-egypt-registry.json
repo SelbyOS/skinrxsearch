@@ -1,0 +1,89 @@
+{
+ "id": "2026-12-06-topical-5-percent-nac-vs-modified-kligman-melasma-egypt-registry",
+ "run": "2026-12-06",
+ "status": "Watch",
+ "estimateNote": "Prices are as printed on the pages named, read on 6 Dec 2026. Anything marked EST is a guess; none appear here.",
+ "evidenceScale": 5,
+ "title": "Topical 5% N-acetylcysteine against a Kligman-type hydroquinone, tretinoin and steroid formula for melasma: a 40-woman Egyptian trial recruiting now, results not before spring 2027",
+ "lane": "Rx / OTC and cosmetic actives",
+ "verdict": "NOVEL",
+ "depth": "triage",
+ "headline": "A registered phase 2/3 trial (NCT07961148, Tanta University) will compare topical 5% N-acetylcysteine with a modified Kligman formula in 40 women aged 18 to 45 with epidermal or mixed melasma; the primary outcome is change in hemi-MASI at 12 weeks, start 25 Nov 2026, primary completion March 2027. No results exist.",
+ "evidenceTier": "Trial registry record only (ClinicalTrials.gov, read in full); single-centre academic sponsor; no results.",
+ "evidenceScore": 1,
+ "fit": "Rx/OTC pigment lane: tests a thiol-based non-hydroquinone cream against the classic triple cream. Excludes hormonal contraception users and recent topical melasma treatment; Egypt only.",
+ "displaces": "Not applicable; if it ever worked it would compete with the hydroquinone step, not add to it.",
+ "readMinutes": 3,
+ "regions": [
+  "Egypt (single site)",
+  "Investigational formulation; access = none outside trials"
+ ],
+ "tags": [
+  "N-acetylcysteine",
+  "melasma",
+  "Kligman formula",
+  "hydroquinone",
+  "registry",
+  "phase 2/3",
+  "no results"
+ ],
+ "cost": [
+  {
+   "label": "All markets",
+   "value": "not found",
+   "kind": "unknown"
+  }
+ ],
+ "buzzCheck": "Not applicable.",
+ "summaryPoints": [
+  "Observation (registry record read in full, 6 Dec 2026): NCT07961148; 40 women 18 to 45 with epidermal or mixed melasma; topical 5% N-acetylcysteine versus a modified Kligman's formula; primary outcome change in hemi-MASI at baseline, 4 and 12 weeks; recruiting from 25 Nov 2026; no results.",
+  "Observation: exclusions include pregnancy or lactation, any hormonal contraception, topical melasma therapy within two months, hydroquinone hypersensitivity and photosensitive disorders. The record does not state skin type, allocation method, blinding or sample size justification.",
+  "Observation: a second small registry in the same search (NCT07949630, tretinoin plus tranexamic acid cream versus tretinoin alone for post-electrosurgical pigment, n = 12, started 3 Nov 2026) was not read in full.",
+  "Inference: a comparison against a triple cream can show 'not worse' but cannot show a tolerability advantage without a long-term safety arm; 12 weeks is short for melasma."
+ ],
+ "humanTrial": true,
+ "toneData": "Not stated in the record.",
+ "fitRating": "Unknown",
+ "fitLine": "A research question, not an option: a hydroquinone-free melasma cream is a long-standing gap, but this is 40 women in one centre.",
+ "priceStrip": [
+  {
+   "m": "All",
+   "v": "not found",
+   "k": "unknown"
+  }
+ ],
+ "timeline": "12-week treatment; primary completion March 2027.",
+ "fitAxes": [
+  {
+   "axis": "Barrier",
+   "rating": "Unknown",
+   "why": "Not assessed or not stated in what I read."
+  },
+  {
+   "axis": "Retinoid",
+   "rating": "Unknown",
+   "why": "Not assessed or not stated in what I read."
+  },
+  {
+   "axis": "Breakout risk",
+   "rating": "Unknown",
+   "why": "Not assessed or not stated in what I read."
+  },
+  {
+   "axis": "Season",
+   "rating": "Unknown",
+   "why": "Not assessed or not stated in what I read."
+  }
+ ],
+ "links": [
+  {
+   "label": "ClinicalTrials.gov NCT07961148",
+   "url": "https://clinicaltrials.gov/study/NCT07961148"
+  },
+  {
+   "label": "ClinicalTrials.gov NCT07949630 (title only)",
+   "url": "https://clinicaltrials.gov/study/NCT07949630"
+  }
+ ],
+ "suggests": "What if thiol creams are the next hydroquinone alternative to watch? Nothing to try yet. The spark is the question to bring to a clinician: which non-hydroquinone steps have a head-to-head trial against hydroquinone at all?"
+}

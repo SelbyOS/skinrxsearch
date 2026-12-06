@@ -1,0 +1,116 @@
+{
+ "id": "2026-12-06-thiamidol-regimen-vs-spf-alone-randomized-taylor-grimes",
+ "run": "2026-12-06",
+ "status": "Watch",
+ "estimateNote": "Prices are as printed on the pages named, read on 6 Dec 2026. Anything marked EST is a guess; none appear here.",
+ "evidenceScale": 5,
+ "title": "A thiamidol day-and-night regimen versus plain SPF 30 for facial dark spots: a 95-person randomised study reports the regimen ahead by weeks 8 and 12 (abstract-level only, skin types not seen)",
+ "lane": "Black and melanin-rich skin",
+ "verdict": "WATCH",
+ "depth": "triage",
+ "headline": "A randomised comparison (n = 95: 47 on a thiamidol regimen with SPF 30 day lotion, serum and night cream; 48 on a standard SPF 30 lotion) in adults 18 to 65, 12 weeks plus 6 weeks of follow-up, reports both groups improved by week 2 and the thiamidol group did better than SPF alone at weeks 8 and 12. I could read only the first page, so numbers, skin types and funding are unknown.",
+ "evidenceTier": "Randomised study (JDD, Jan 2026), brand-linked product; first page and abstract read only (later pages blocked by the fetch gate); no figures in what I read.",
+ "evidenceScore": 2,
+ "fit": "Pigment-prone deep skin: skin-type range was not visible to me, so fit to deeper tones is unknown. It does add a sunscreen-only control arm, which the earlier head-to-head thiamidol trial lacked.",
+ "displaces": "If a pigment-active step already exists, this fits nowhere. It would compete for one brightening slot, not add one.",
+ "readMinutes": 3,
+ "regions": [
+  "USA authors (University of Pennsylvania; a Los Angeles pigment clinic)",
+  "Product category: cosmetic regimen; access UK/EU via retailers, Canada not checked"
+ ],
+ "tags": [
+  "thiamidol",
+  "regimen",
+  "SPF 30",
+  "randomised",
+  "hyperpigmentation",
+  "brand-linked",
+  "abstract only",
+  "follow-up to earlier thiamidol entries",
+  "cosmetic"
+ ],
+ "cost": [
+  {
+   "label": "UK (retailer, dual serum only)",
+   "value": "GBP 48.00 for 30 ml; price printed on the page, ingredient list taken from a page summary, product may differ from the trial's serum",
+   "kind": "found"
+  },
+  {
+   "label": "CA, KR, EU",
+   "value": "not found",
+   "kind": "unknown"
+  }
+ ],
+ "buzzCheck": "Not assessed; one UK price only.",
+ "summaryPoints": [
+  "Observation (page 1 and abstract read, 6 Dec 2026): Taylor S and Grimes PE, J Drugs Dermatol 2026;25(1):48, published online 29 Dec 2025. Randomised, 95 adults aged 18 to 65 with facial hyperpigmentation measured by colorimeter and individual typology angle; thiamidol regimen n = 47, SPF 30 lotion n = 48; 12 weeks of treatment, then 6 weeks of regression follow-up.",
+  "Observation: the abstract says both groups improved significantly from baseline by week 2, the thiamidol regimen was significantly better than SPF 30 alone at weeks 8 and 12, with durable benefit for lightness, radiance and shine. No means, intervals or p-values were in the text I read, and the primary outcome was not identified.",
+  "Not read: pages 2 to 6 (methods, results tables, Fitzpatrick types, disclosures) were refused by the fetch gate. Whether the study is open access is unconfirmed; the page carried an open-access keyword.",
+  "Observation: a separate 2026 thiamidol review (Shah and Kidangazhiathmana, Indian Dermatol Online J, PMC13021204) exists; its abstract was not available and I did not read its full text, so I make no claim about it.",
+  "What changed since last run: the 12 Oct thiamidol dossier rested on one vehicle-controlled trial and the 22 Nov entry on a head-to-head with no sunscreen-only arm. This is the first sunscreen-alone comparison I found, but I cannot yet read its size or skin types.",
+  "Inference: because the control is SPF alone, a bigger gap than a vehicle-controlled design is plausible; I cannot say how big."
+ ],
+ "humanTrial": true,
+ "toneData": "Fitzpatrick range not seen; ITA values were measured but not read.",
+ "fitRating": "Unknown",
+ "fitLine": "Useful design (sunscreen-only control) but unreadable at depth; verdict stays WATCH until the methods and skin types are read.",
+ "priceStrip": [
+  {
+   "m": "UK",
+   "v": "GBP 48.00 (dual serum, not the trial kit)",
+   "k": "found"
+  },
+  {
+   "m": "CA",
+   "v": "not found",
+   "k": "unknown"
+  },
+  {
+   "m": "KR",
+   "v": "not found",
+   "k": "unknown"
+  }
+ ],
+ "timeline": "12 weeks of treatment, 6 weeks regression follow-up.",
+ "fitAxes": [
+  {
+   "axis": "Barrier",
+   "rating": "Unknown",
+   "why": "Not assessed or not stated in what I read."
+  },
+  {
+   "axis": "Retinoid",
+   "rating": "Unknown",
+   "why": "Not assessed or not stated in what I read."
+  },
+  {
+   "axis": "Breakout risk",
+   "rating": "Unknown",
+   "why": "Not assessed or not stated in what I read."
+  },
+  {
+   "axis": "Season",
+   "rating": "Unknown",
+   "why": "Not assessed or not stated in what I read."
+  }
+ ],
+ "links": [
+  {
+   "label": "JDD article page (Taylor S, Grimes PE, 2026)",
+   "url": "https://jddonline.com/articles/clinical-evaluation-of-thiamidol-based-regimen-with-spf-compared-with-spf-alone-facial-hyperpigmentation-S1545961626P9585X"
+  },
+  {
+   "label": "Shah T, Kidangazhiathmana A. Thiamidol: a new depigmenting agent (DOI; abstract not available)",
+   "url": "https://doi.org/10.4103/idoj.idoj_1082_25"
+  },
+  {
+   "label": "Review full text (PMC13021204, not read)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13021204/"
+  },
+  {
+   "label": "Retailer listing: Eucerin Anti-Pigment Dual Serum 30 ml, LookFantastic (UK; product may differ from the trial serum)",
+   "url": "https://www.lookfantastic.com/p/eucerin-anti-pigment-dual-face-serum-for-pigmentation-and-dark-spots-30ml/13308998/"
+  }
+ ],
+ "suggests": "A cheap experiment: if a thiamidol product is ever trialled, run it against SPF-only on one side for 8 weeks and photograph both. The gap: the Fitzpatrick range is still unread."
+}

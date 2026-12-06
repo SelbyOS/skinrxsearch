@@ -1,0 +1,234 @@
+{
+ "id": "2026-12-06-glutathione-skin-lightening-critical-review-iv-oral-topical",
+ "run": "2026-12-06",
+ "status": "Watch",
+ "estimateNote": "Prices are as printed on the pages named, read on 6 Dec 2026. Anything marked EST is a guess; none appear here.",
+ "evidenceScale": 5,
+ "title": "Glutathione for skin lightening by drip, capsule or cream: a July 2026 critical review finds modest, varied results from small studies and no evidence that the vitamin C often added to drips contributes",
+ "lane": "Rx / OTC and clinic",
+ "verdict": "SKIP",
+ "depth": "dossier",
+ "headline": "A narrative review (PubMed, Scopus, Embase, Google Scholar to March 2026) concludes the evidence for lightening skin with glutathione is limited and varied, that vitamin C co-administration makes it impossible to isolate glutathione's own effect, and that safety questions (liver, hypersensitivity, kidney, endocrine) are unresolved. SKIP applies to the lightening claim, not to any other reason someone uses it.",
+ "evidenceTier": "Critical narrative review, search strategy described (431 records, 407 after de-duplication); open-access full text read; not a systematic review and not a trial.",
+ "evidenceScore": 2,
+ "fit": "Relevant to anyone who has been offered or uses glutathione infusions. This review addresses only skin lightening, not antioxidant or other aims.",
+ "displaces": "Not applicable: a review. If glutathione is used for pigment, it is not a substitute for a sunscreen, tyrosinase-blocking or inflammation-controlling step.",
+ "readMinutes": 8,
+ "regions": [
+  "Saudi Arabia (authors)",
+  "Regulatory warnings cited: Philippines FDA, Saudi FDA; IV cosmetic use is a clinic decision in each country, check local rules"
+ ],
+ "tags": [
+  "glutathione",
+  "IV",
+  "oral",
+  "topical",
+  "skin lightening",
+  "narrative review",
+  "vitamin C co-administration",
+  "safety",
+  "evidence gap",
+  "open access"
+ ],
+ "cost": [
+  {
+   "label": "All markets",
+   "value": "not found",
+   "kind": "unknown"
+  }
+ ],
+ "buzzCheck": "Price tracks buzz more than evidence here: the review describes widespread cosmetic infusion use despite the evidence gap it documents.",
+ "summaryPoints": [
+  "Observation (full text read): critical narrative review in the Journal of Medicine and Life (July 2026); databases searched through March 2026; 431 records, 407 unique; mechanistic, preclinical and clinical studies included.",
+  "Observation: the proposed mechanism is tyrosinase blocking, antioxidant regulation and a shift of melanin type towards pheomelanin; the authors state translation to clinically meaningful lightening is uncertain. Clinical studies are described as small, short, with non-standard outcomes and little follow-up.",
+  "Observation: vitamin C was often co-administered in the trials; the review says no adequately powered study compares glutathione alone, vitamin C alone and both, so glutathione's independent effect is unknown.",
+  "Observation: safety concerns listed in the review's table include hepatotoxicity, hypersensitivity, possible renal and endocrine effects, infection risk with repeated IV injections, and rare paradoxical uneven pigment, all graded low or very low certainty. The text notes high-dose IV vitamin C can cause oxalate kidney injury and, in people with G6PD deficiency, haemolysis.",
+  "Observation: I found no skin-tone breakdown in the full text (searches for Fitzpatrick and Black returned no hits), though the safety table mentions paradoxical pigment particularly in darker phototypes.",
+  "Inference: the review supports not paying for glutathione to lighten skin and treating any other use as a separate question for a clinician."
+ ],
+ "humanTrial": true,
+ "toneData": "No skin-tone analysis found in the text; darker phototypes mentioned only for the risk of uneven pigment.",
+ "fitRating": "Weak",
+ "fitLine": "For pigment alone the evidence is too weak to justify the cost or the needle; the routine-level takeaway is to keep sun protection and proven pigment steps ahead of any infusion.",
+ "priceStrip": [
+  {
+   "m": "CA",
+   "v": "not found",
+   "k": "unknown"
+  },
+  {
+   "m": "KR",
+   "v": "not found",
+   "k": "unknown"
+  },
+  {
+   "m": "EU",
+   "v": "not found",
+   "k": "unknown"
+  }
+ ],
+ "timeline": "Studies in the review ran weeks to a few months; the review says follow-up was limited.",
+ "fitAxes": [
+  {
+   "axis": "Barrier",
+   "rating": "Unknown",
+   "why": "Not assessed."
+  },
+  {
+   "axis": "Retinoid",
+   "rating": "Unknown",
+   "why": "Not assessed."
+  },
+  {
+   "axis": "Breakout risk",
+   "rating": "Unknown",
+   "why": "Not assessed."
+  },
+  {
+   "axis": "Season",
+   "rating": "Unknown",
+   "why": "Not assessed."
+  }
+ ],
+ "links": [
+  {
+   "label": "Aloraini K et al. Glutathione for skin lightening (DOI)",
+   "url": "https://doi.org/10.25122/jml-2026-0054"
+  },
+  {
+   "label": "PubMed 42751591",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42751591/"
+  },
+  {
+   "label": "Full text (PMC13580517)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13580517/"
+  }
+ ],
+ "suggests": "Nothing to try here. The spark is the gap: nobody has run glutathione alone, vitamin C alone and both in the same pigment trial. A question for a clinician: what exactly is in the drip, and what is it for?",
+ "dossier": {
+  "whatItIs": "A critical review of the evidence for glutathione, the body's main cellular antioxidant, as a skin-lightening treatment by intravenous, oral and topical routes.",
+  "mechanism": {
+   "steps": [
+    "Glutathione is proposed to inhibit tyrosinase and to steer melanin production towards the lighter pheomelanin (stated).",
+    "It also buffers oxidative stress that can drive pigment formation (stated).",
+    "IV delivery bypasses gut and liver breakdown and reaches higher blood levels than oral (stated; pharmacokinetic point from the review).",
+    "Inferred: higher blood levels do not by themselves show that skin melanin falls; the clinical studies are the test and they are small."
+   ],
+   "inferenceFlag": "Biological plausibility is not clinical proof; the review makes the same point.",
+   "diagramCaption": "Glutathione dose (IV, oral or topical) -> (stated) tyrosinase block and pheomelanin shift -> (observed in small studies) modest, varied lightening -> (unknown) durability and safety with repeated use.",
+   "flow": [
+    {
+     "label": "IV, oral or topical glutathione",
+     "basis": "applied",
+     "note": "Doses and schedules vary widely."
+    },
+    {
+     "label": "Tyrosinase block, pheomelanin shift",
+     "basis": "stated",
+     "note": "Mostly cell and animal evidence."
+    },
+    {
+     "label": "Modest, varied lightening",
+     "basis": "human",
+     "note": "Small, short studies with non-standard measures."
+    },
+    {
+     "label": "Safety signals",
+     "basis": "stated",
+     "note": "Low or very low certainty."
+    }
+   ]
+  },
+  "studies": [
+   {
+    "cite": "Aloraini K, Alangari A, Arif J, Alkhodairy F. Glutathione for skin lightening via intravenous, oral, and topical routes: a critical narrative review of current evidence, safety, and the evidence-practice gap. J Med Life. 2026;19(7):511-523.",
+    "doi": "https://doi.org/10.25122/jml-2026-0054",
+    "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42751591/",
+    "pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13580517/",
+    "readDepth": "Full text (open access, PMC) read 6 Dec 2026 through a PubMed full-text tool; targeted passages checked",
+    "design": "Critical narrative review; PubMed/MEDLINE, Scopus, Embase, Google Scholar from inception to March 2026; 431 records, 407 after de-duplication.",
+    "who": "Not a pooled population; includes mechanistic, preclinical and clinical studies, with small samples.",
+    "results": [
+     "Evidence of modest, varied pigment improvement, limited by small samples, methodological differences, absent standard outcomes and short follow-up.",
+     "Co-administration of vitamin C in many studies prevents isolating glutathione's effect.",
+     "Safety concerns (liver, hypersensitivity, renal, endocrine, infection) are all graded low or very low certainty; Philippine and Saudi regulators have warned against cosmetic IV use."
+    ],
+    "effectSize": "None pooled; the review does not calculate one.",
+    "placebo": "Some included trials used placebo; not summarised by arm in the passages I read.",
+    "material": "The authors say meaningful clinical benefit is not demonstrated.",
+    "adverse": "As above; the text names oxalate nephropathy and, in people with G6PD deficiency, haemolysis as potential harms of high-dose IV vitamin C.",
+    "conflict": "The authors are affiliated with a private clinic network (evercare, Riyadh) and a Saudi university; funding and conflict statements were not in the text I read.",
+    "limits": "Authors: small, heterogeneous studies; no standard outcome; limited follow-up. Mine: narrative, not systematic, so selection of included studies is the authors' judgement; no skin-tone analysis found; I did not open the individual trials."
+   }
+  ],
+  "claimsCheck": [
+   {
+    "claim": "IV glutathione reliably lightens skin",
+    "source": "Clinic and social media marketing",
+    "status": "Not supported: modest, varied results in small studies; no adequately powered RCTs."
+   },
+   {
+    "claim": "Adding vitamin C makes the drip work better",
+    "source": "Common infusion menus",
+    "status": "Not supported: no study separates the two; vitamin C has its own safety limits."
+   }
+  ],
+  "products": {
+   "rankNote": "No product evaluated; treatments are clinic services.",
+   "items": []
+  },
+  "howToUse": [
+   "Nothing to adopt for lightening. If glutathione is used for another reason, ask the clinic for the exact contents and doses of each infusion bag and the evidence for the stated purpose."
+  ],
+  "expect": [
+   {
+    "when": "Not applicable",
+    "what": "No reliable timeline; studies varied."
+   }
+  ],
+  "contraindications": "Oral oxidant load matters for people with G6PD deficiency: the review notes high-dose IV vitamin C can cause haemolysis in G6PD deficiency, so people with that condition often avoid it. Glutathione itself is not an oxidant, but drip contents should be confirmed with the clinician. Liver, kidney, allergy and pregnancy questions belong to a clinician.",
+  "sideBenefits": "Not shown in this review for skin.",
+  "wouldChangeVerdict": [
+   "A powered RCT comparing glutathione alone, vitamin C alone and both, with standardised pigment measurement and diverse skin tones",
+   "Long-term safety data from regulated clinics"
+  ],
+  "transfer": "Does it transfer to you? The question here is the lightening claim, and the review does not support it for anyone; it also does not analyse deeper skin tones, so effect and risk of uneven pigment there are unknown.",
+  "confidence": [
+   "Read in full: PMC text (targeted passages re-checked).",
+   "Not read: individual trials and the regulator warnings the review cites.",
+   "Gap: funding and conflict statements; skin-tone breakdown."
+  ],
+  "searchedOn": "2026-12-06",
+  "cost": [
+   {
+    "label": "All markets",
+    "value": "not found",
+    "kind": "unknown"
+   }
+  ],
+  "buzzCheck": "Marketing-led.",
+  "fitAxes": [
+   {
+    "axis": "Barrier",
+    "rating": "Unknown",
+    "why": "Not assessed."
+   },
+   {
+    "axis": "Retinoid",
+    "rating": "Unknown",
+    "why": "Not assessed."
+   },
+   {
+    "axis": "Breakout risk",
+    "rating": "Unknown",
+    "why": "Not assessed."
+   },
+   {
+    "axis": "Season",
+    "rating": "Unknown",
+    "why": "Not assessed."
+   }
+  ],
+  "displaces": "Not applicable."
+ }
+}

@@ -1,0 +1,248 @@
+{
+ "id": "2026-12-06-acne-induced-pigmentation-systematic-review",
+ "run": "2026-12-06",
+ "status": "Watch",
+ "estimateNote": "Prices are as printed on the pages named, read on 6 Dec 2026. Anything marked EST is a guess; none appear here.",
+ "evidenceScale": 5,
+ "title": "Treating the dark marks that acne leaves behind: a 2026 systematic review of 50 papers pulls the evidence together, and says retinoids and azelaic acid have the most support",
+ "lane": "Black and melanin-rich skin",
+ "verdict": "WATCH",
+ "depth": "dossier",
+ "headline": "A PRISMA systematic review (1,868 patients, mostly Fitzpatrick III to VI) finds partial improvement is the usual result and complete clearing is rare; topical retinoids and azelaic acid have the broadest support, newer lighteners (thiamidol, 2-MNG, cysteamine, tranexamic acid) show partial responses in small studies, and the authors say the evidence is thin for deeper skin tones.",
+ "evidenceTier": "Systematic review (PROSPERO-registered, PRISMA, descriptive synthesis, no pooled effect sizes); open-access full text read. Underlying studies are mostly small and heterogeneous.",
+ "evidenceScore": 3,
+ "fit": "Pigment-prone deep skin: the review population matches (62.5% Fitzpatrick III to VI, 32% not classified). It is a map of the evidence, not a product to buy.",
+ "displaces": "Nothing: this is a review. It is useful as a check on whether an existing pigment step is backed by more than one small trial.",
+ "readMinutes": 7,
+ "regions": [
+  "UK review team; evidence from many countries",
+  "Treatments discussed span Rx and OTC; access differs by country, ask a clinician about Rx steps"
+ ],
+ "tags": [
+  "acne",
+  "post-inflammatory hyperpigmentation",
+  "systematic review",
+  "retinoid",
+  "azelaic acid",
+  "thiamidol",
+  "2-MNG",
+  "tranexamic acid",
+  "chemical peel",
+  "Fitzpatrick III-VI",
+  "open access",
+  "review"
+ ],
+ "cost": [
+  {
+   "label": "All markets",
+   "value": "not applicable (review of many treatments)",
+   "kind": "unknown"
+  }
+ ],
+ "buzzCheck": "Not applicable. The useful point for price-versus-buzz: the best-supported steps in the review (retinoids, azelaic acid) are also among the older, cheaper ones; the newer branded lighteners have fewer, smaller studies.",
+ "summaryPoints": [
+  "Observation (full text read): 50 papers, 51 studies, 69 interventions, 1,868 patients, published 1999 to 31 July 2025, English only; MEDLINE and Embase searched; registered on PROSPERO (CRD420251041782); risk of bias rated with RoB 2, ROBINS-I and a checklist for case series.",
+  "Observation: Fitzpatrick type was I to II in 5.5%, III to VI in 62.5% and not reported in 32.0%. Women 63%, men 18%, sex missing 18%. The face was the site in 98.9%.",
+  "Observation: the review reports partial response as the usual outcome. Topical retinoid monotherapy: partial response in 125 of 140 (89.3%) across three studies, with complete response rare in combinations (5.0%). Skin-lightening monotherapies: partial response 196 of 208 (94.2%) across seven studies. The authors say these pooled figures are descriptive and not effect sizes.",
+  "Observation: thiamidol is covered through one vehicle-controlled trial in 77 people with Fitzpatrick V (39 on thiamidol; self-graded visibility lower at week 12, P = 0.047) and one 32-person observational regimen study in Fitzpatrick V to VI, both as cited by the review (I did not open the original trial for this entry).",
+  "Observation: chemical peels and some energy-based devices showed benefit but variable results, and the authors flag treatment-induced pigmentation as a live risk in darker phototypes. Adverse events were mostly mild and transient, reporting inconsistent.",
+  "Inference: the review's conclusion that pigmentation should be managed as part of acne care, rather than as a separate cosmetic problem, is the most actionable line. It is a clinical argument from small studies, not a trial result."
+ ],
+ "humanTrial": true,
+ "toneData": "Fitzpatrick III to VI in 62.5% of 1,868 patients; 32% unclassified; no analysis by phototype reported in the text I read.",
+ "fitRating": "Partial",
+ "fitLine": "Useful as an evidence check on pigment steps in a routine; it does not isolate any single product, and deeper-tone numbers are not broken out.",
+ "priceStrip": [
+  {
+   "m": "CA",
+   "v": "not applicable",
+   "k": "unknown"
+  },
+  {
+   "m": "KR",
+   "v": "not applicable",
+   "k": "unknown"
+  },
+  {
+   "m": "EU",
+   "v": "not applicable",
+   "k": "unknown"
+  }
+ ],
+ "timeline": "Trials in the review ran from weeks to 6 months; most pigment outcomes were read at 8 to 12 weeks.",
+ "fitAxes": [
+  {
+   "axis": "Barrier",
+   "rating": "Partial",
+   "why": "Most treatments reviewed reported mild, transient irritation; barrier outcomes were not systematically reported."
+  },
+  {
+   "axis": "Retinoid",
+   "rating": "Partial",
+   "why": "Topical retinoids are the best-supported class in the review; stacking with other acids or peels was variably reported."
+  },
+  {
+   "axis": "Breakout risk",
+   "rating": "Strong",
+   "why": "The review is built around acne-prone skin and recommends treating acne and pigment together."
+  },
+  {
+   "axis": "Season",
+   "rating": "Unknown",
+   "why": "Season and sun exposure were not analysed; sunscreen use was reported by only about half of patients (46.5% concomitant sunscreen use noted)."
+  }
+ ],
+ "links": [
+  {
+   "label": "Chow YC, Siripanich C, Ali FR. Practical management of acne-induced pigmentation (DOI)",
+   "url": "https://doi.org/10.1093/skinhd/vzag112"
+  },
+  {
+   "label": "PubMed 43094815",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43094815/"
+  },
+  {
+   "label": "Full text (PMC13796752)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13796752/"
+  }
+ ],
+ "suggests": "What if the 'which brightener' question comes second and the first is whether the acne and inflammation step is doing its job? A cheap experiment: log which dark marks followed which breakouts for a few weeks, and bring the log to a clinician. The gap: almost no deep-skin subgroup data.",
+ "dossier": {
+  "whatItIs": "A systematic review that sorts every published treatment for acne-related dark marks (including post-inflammatory hyperpigmentation) into classes, and records for each study whether the response was complete, partial, poor or worse.",
+  "mechanism": {
+   "steps": [
+    "Acne inflammation stimulates melanocytes and leaves pigment in the epidermis and dermis (stated by the authors, background).",
+    "Retinoids speed epidermal turnover, calm inflammation and may inhibit tyrosinase (stated by the review).",
+    "Azelaic acid is anti-inflammatory and a tyrosinase inhibitor (stated).",
+    "Newer agents: thiamidol blocks tyrosinase, 2-MNG traps melanin precursors, tranexamic acid acts on plasmin-linked signalling (stated; mechanisms from the review, not tested here).",
+    "Inferred: treating the inflammation that drives pigment is likely to matter more than adding another lightener, but no included study ran that comparison head to head."
+   ],
+   "inferenceFlag": "The 'treat the acne first' ranking is the authors' reading of heterogeneous small studies; it is not a controlled comparison.",
+   "diagramCaption": "Acne inflammation -> (stated) melanocyte activation and pigment deposit -> (stated) anti-inflammatory and turnover agents (retinoid, azelaic acid) plus pigment blockers (thiamidol, 2-MNG, tranexamic acid) -> (observed in small studies) partial lightening in most, complete in few.",
+   "flow": [
+    {
+     "label": "Acne inflammation",
+     "basis": "stated",
+     "note": "Background mechanism from the review."
+    },
+    {
+     "label": "Melanocyte activation, pigment deposit",
+     "basis": "stated",
+     "note": "Epidermal and dermal pigment both possible."
+    },
+    {
+     "label": "Retinoid or azelaic acid",
+     "basis": "human",
+     "note": "Partial response in most included studies."
+    },
+    {
+     "label": "Tyrosinase or precursor blockers",
+     "basis": "human",
+     "note": "Partial response in several small studies."
+    },
+    {
+     "label": "Procedures (peels, lasers)",
+     "basis": "human",
+     "note": "Variable; risk of treatment-induced pigment in darker tones."
+    }
+   ]
+  },
+  "studies": [
+   {
+    "cite": "Chow YC, Siripanich C, Ali FR. Practical management of acne-induced pigmentation: a systematic review. Skin Health Dis. 2026;6(6):892-908.",
+    "doi": "https://doi.org/10.1093/skinhd/vzag112",
+    "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43094815/",
+    "pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13796752/",
+    "readDepth": "Full text (open access, PMC) read 6 Dec 2026 through a PubMed full-text tool; tables partly parsed",
+    "design": "Systematic review, PRISMA, PROSPERO CRD420251041782; MEDLINE and Embase, 1 Jan 1999 to 31 Jul 2025, English; RCTs, non-randomised studies, cohorts and case series of 3 or more patients; descriptive synthesis (SWiM).",
+    "who": "1,868 patients in 51 studies; age range 7 to 65; Fitzpatrick I to II 5.5%, III to VI 62.5%, not reported 32.0%.",
+    "results": [
+     "Retinoid monotherapy: partial response in 89.3% (125 of 140) over three studies; retinoid combinations: partial response 67.1% (94 of 140), complete response 5.0% (7 of 140) over seven studies (figures as reported, descriptive only).",
+     "Skin-lightening monotherapy agents: partial response 94.2% (196 of 208) across seven studies.",
+     "Thiamidol, 2-MNG, cysteamine, tranexamic acid and hydroquinone-containing products each showed partial response in several studies; chemical peels and some devices showed benefit with variable results."
+    ],
+    "effectSize": "No pooled effect sizes; the authors state the subclass percentages are for description only.",
+    "placebo": "Mixed: some included trials were vehicle-controlled, many were single-arm; not summarised by arm in the text I read.",
+    "material": "Not assessed by the review; 'partial response' is not defined as a clinically meaningful change in every study.",
+    "adverse": "Generally mild and transient, with inconsistent reporting; treatment-induced pigmentation noted as a concern with peels and devices in darker tones.",
+    "conflict": "Funding and conflict statements were not in the text I retrieved. The first and corresponding authors are UK clinicians and academics; I did not verify declarations.",
+    "limits": "Authors: heterogeneity, small samples, inconsistent outcome reporting, limited phototype-specific data. Mine: English-only; searched to July 2025 so it misses newer trials; 32% of patients have no recorded skin type; effect sizes mix pigment outcomes that differ by study; no deep-skin subgroup results."
+   }
+  ],
+  "claimsCheck": [
+   {
+    "claim": "Newer brightening actives clearly beat older ones for post-acne marks",
+    "source": "Brand and trade framing",
+    "status": "Not supported by this review: newer actives show partial responses in small studies; no head-to-head against retinoids or azelaic acid is summarised."
+   },
+   {
+    "claim": "Complete clearing is a realistic expectation",
+    "source": "Common product marketing",
+    "status": "Not supported: complete response was rare in the studies summarised."
+   }
+  ],
+  "products": {
+   "rankNote": "No single product is evaluated; the review covers ingredient classes.",
+   "items": []
+  },
+  "howToUse": [
+   "Use as a checklist, not a protocol: confirm an inflammation-controlling step and daily sun protection are in place before adding a new pigment active.",
+   "Bring the review's class table (retinoid, azelaic acid, tyrosinase or precursor blockers, tranexamic acid, peels, devices) to a clinician when choosing between Rx and cosmetic steps."
+  ],
+  "expect": [
+   {
+    "when": "8 to 12 weeks",
+    "what": "Most studies in the review read pigment change at this point; partial improvement was the usual result."
+   },
+   {
+    "when": "3 to 6 months",
+    "what": "Longest trials in the review; marks can persist for months to years, per the review's background data."
+   }
+  ],
+  "contraindications": "Not product-specific. Retinoids and some pigment actives are not used in pregnancy; peels and devices carry a risk of treatment-induced pigment in darker skin. Rx steps are a clinician decision.",
+  "sideBenefits": "Treating acne and pigment together addresses the cause as well as the mark.",
+  "wouldChangeVerdict": [
+   "A head-to-head trial of a retinoid or azelaic acid regimen against a newer lightener in Fitzpatrick V to VI",
+   "Subgroup results by phototype for the existing trials",
+   "A repeat search covering August 2025 onward"
+  ],
+  "transfer": "Does it transfer to you? Largely yes by population (most patients were Fitzpatrick III to VI) and by mechanism (inflammation-driven pigment). It does not tell you which single product works in deep skin: the numbers are pooled and the Fitzpatrick V to VI evidence rests on a few small studies.",
+  "confidence": [
+   "Read in full: the PMC text (parsed; some table cells may be garbled).",
+   "Not read: the original trials the review cites, including the thiamidol Fitzpatrick V trial.",
+   "Gap: funding and conflict statements."
+  ],
+  "searchedOn": "2026-12-06",
+  "cost": [
+   {
+    "label": "All markets",
+    "value": "not applicable",
+    "kind": "unknown"
+   }
+  ],
+  "buzzCheck": "Not applicable.",
+  "fitAxes": [
+   {
+    "axis": "Barrier",
+    "rating": "Partial",
+    "why": "Mild, transient irritation commonly reported; barrier not measured systematically."
+   },
+   {
+    "axis": "Retinoid",
+    "rating": "Partial",
+    "why": "Retinoids best supported; stacking not systematically tested."
+   },
+   {
+    "axis": "Breakout risk",
+    "rating": "Strong",
+    "why": "Built around acne-prone skin."
+   },
+   {
+    "axis": "Season",
+    "rating": "Unknown",
+    "why": "Sun exposure not analysed."
+   }
+  ],
+  "displaces": "Nothing: it is a review."
+ }
+}

@@ -1,0 +1,90 @@
+{
+ "id": "2026-12-06-phyto-oxytocin-signalling-modulator-vs-estriol-postmenopausal",
+ "run": "2026-12-06",
+ "status": "Watch",
+ "estimateNote": "Prices are as printed on the pages named, read on 6 Dec 2026. Anything marked EST is a guess; none appear here.",
+ "evidenceScale": 5,
+ "title": "A plant-derived 'oxytocin-signalling' skincare regimen against estriol 0.3% cream in postmenopausal women: 30 people, both improved, no difference between them",
+ "lane": "Entropy wildcard",
+ "verdict": "NOVEL",
+ "depth": "triage",
+ "headline": "A randomised, investigator-blinded exploratory study (30 women, randomised 2:1, 90 days, 28 completed) compared a topical phyto-oxytocin-signalling modulator (POSM) regimen with a vehicle-controlled estriol cream regimen; both improved investigator-rated skin quality, FACE-Q social function and sexual satisfaction scores, and no outcome differed between groups after false-discovery correction.",
+ "evidenceTier": "Small randomised exploratory active-comparator study (Dermatol Surg, 1 Dec 2026); abstract read only; no placebo-only arm for the POSM regimen.",
+ "evidenceScore": 1,
+ "fit": "Novel mechanism angle (oxytocin signalling in skin) rather than a product to buy; population is postmenopausal women, so it does not describe pre-menopausal skin.",
+ "displaces": "Not applicable; nothing to add or remove.",
+ "readMinutes": 3,
+ "regions": [
+  "USA and Canada (authors in Illinois, California, North Carolina, Florida, British Columbia)",
+  "Product not named in the abstract; access unknown"
+ ],
+ "tags": [
+  "oxytocin signalling",
+  "phyto",
+  "estriol",
+  "postmenopausal",
+  "exploratory",
+  "small",
+  "abstract only",
+  "non-hormonal alternative"
+ ],
+ "cost": [
+  {
+   "label": "All markets",
+   "value": "not found",
+   "kind": "unknown"
+  }
+ ],
+ "buzzCheck": "Not applicable.",
+ "summaryPoints": [
+  "Observation (abstract read, 6 Dec 2026): Cirrincione M et al., Dermatol Surg, 1 Dec 2026. Randomised 2:1 to a POSM regimen or a vehicle-controlled estriol 0.3% regimen for 90 days; 30 randomised (20 POSM, 10 estriol), 28 completed; outcomes were investigator-rated skin quality in 8 domains, FACE-Q Social Function, New Sexual Satisfaction Scale, tolerability and satisfaction, analysed by ANCOVA adjusted for baseline and age.",
+  "Observation: both groups improved significantly from baseline; no domain differed between groups after false-discovery-rate correction; both were well tolerated with high satisfaction.",
+  "Inference: with 10 people in the comparator arm and no placebo-only POSM arm, 'no difference' cannot show equivalence, and improvement from baseline alone could reflect the regimen's moisturiser base, expectation or season.",
+  "Not read: full text, the product name and composition, funding and conflicts, skin tone data."
+ ],
+ "humanTrial": true,
+ "toneData": "Not stated in the abstract.",
+ "fitRating": "Unknown",
+ "fitLine": "An idea, not an option: a skin-signalling angle worth knowing about, with no evidence yet beyond a 30-person pilot.",
+ "priceStrip": [
+  {
+   "m": "All",
+   "v": "not found",
+   "k": "unknown"
+  }
+ ],
+ "timeline": "Not applicable.",
+ "fitAxes": [
+  {
+   "axis": "Barrier",
+   "rating": "Unknown",
+   "why": "Not assessed or not stated in what I read."
+  },
+  {
+   "axis": "Retinoid",
+   "rating": "Unknown",
+   "why": "Not assessed or not stated in what I read."
+  },
+  {
+   "axis": "Breakout risk",
+   "rating": "Unknown",
+   "why": "Not assessed or not stated in what I read."
+  },
+  {
+   "axis": "Season",
+   "rating": "Unknown",
+   "why": "Not assessed or not stated in what I read."
+  }
+ ],
+ "links": [
+  {
+   "label": "Cirrincione M et al. 2026 (DOI)",
+   "url": "https://doi.org/10.1097/DSS.0000000000005480"
+  },
+  {
+   "label": "PubMed 43116970",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43116970/"
+  }
+ ],
+ "suggests": "What if a non-hormonal cosmetic could nudge the same pathways as a topical hormone? Nothing to try: it is a 30-person pilot with an unnamed product. The spark is the question of how skin responds to oxytocin signalling at all."
+}

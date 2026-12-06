@@ -2,6 +2,509 @@
 
 ---
 
+# [ENTRY] Topical 5% N-acetylcysteine against a Kligman-type hydroquinone, tretinoin and steroid formula for melasma: a 40-woman Egyptian trial recruiting now, results not before spring 2027
+- **Verdict:** NOVEL | **Lane:** Rx / OTC and cosmetic actives | **Run:** 2026-12-06
+- **Evidence:** 1 of 5. Trial registry record only (ClinicalTrials.gov, read in full); single-centre academic sponsor; no results.
+- **Human trial:** yes | **Skin-tone data:** Not stated in the record.
+- **Tags:** N-acetylcysteine, melasma, Kligman formula, hydroquinone, registry, phase 2/3, no results
+
+## EXECUTIVE SUMMARY
+A registered phase 2/3 trial (NCT07961148, Tanta University) will compare topical 5% N-acetylcysteine with a modified Kligman formula in 40 women aged 18 to 45 with epidermal or mixed melasma; the primary outcome is change in hemi-MASI at 12 weeks, start 25 Nov 2026, primary completion March 2027. No results exist.
+- Observation (registry record read in full, 6 Dec 2026): NCT07961148; 40 women 18 to 45 with epidermal or mixed melasma; topical 5% N-acetylcysteine versus a modified Kligman's formula; primary outcome change in hemi-MASI at baseline, 4 and 12 weeks; recruiting from 25 Nov 2026; no results.
+- Observation: exclusions include pregnancy or lactation, any hormonal contraception, topical melasma therapy within two months, hydroquinone hypersensitivity and photosensitive disorders. The record does not state skin type, allocation method, blinding or sample size justification.
+- Observation: a second small registry in the same search (NCT07949630, tretinoin plus tranexamic acid cream versus tretinoin alone for post-electrosurgical pigment, n = 12, started 3 Nov 2026) was not read in full.
+- Inference: a comparison against a triple cream can show 'not worse' but cannot show a tolerability advantage without a long-term safety arm; 12 weeks is short for melasma.
+
+## FIT AND REPLACEMENT LOGIC (my judgment, not a measurement)
+- **Fit for you:** Unknown Rx/OTC pigment lane: tests a thiol-based non-hydroquinone cream against the classic triple cream. Excludes hormonal contraception users and recent topical melasma treatment; Egypt only.
+- **Barrier:** Unknown. Not assessed or not stated in what I read.
+- **Retinoid:** Unknown. Not assessed or not stated in what I read.
+- **Breakout risk:** Unknown. Not assessed or not stated in what I read.
+- **Season:** Unknown. Not assessed or not stated in what I read.
+- **What it displaces:** Not applicable; if it ever worked it would compete with the hydroquinone step, not add to it.
+
+## COST AND MARKETS
+- **All markets** (unknown): not found
+- **Buzz check:** Not applicable.
+
+## SOURCES
+- [ClinicalTrials.gov NCT07961148](https://clinicaltrials.gov/study/NCT07961148)
+- [ClinicalTrials.gov NCT07949630 (title only)](https://clinicaltrials.gov/study/NCT07949630)
+
+---
+
+# [ENTRY] A thiamidol day-and-night regimen versus plain SPF 30 for facial dark spots: a 95-person randomised study reports the regimen ahead by weeks 8 and 12 (abstract-level only, skin types not seen)
+- **Verdict:** WATCH | **Lane:** Black and melanin-rich skin | **Run:** 2026-12-06
+- **Evidence:** 2 of 5. Randomised study (JDD, Jan 2026), brand-linked product; first page and abstract read only (later pages blocked by the fetch gate); no figures in what I read.
+- **Human trial:** yes | **Skin-tone data:** Fitzpatrick range not seen; ITA values were measured but not read.
+- **Tags:** thiamidol, regimen, SPF 30, randomised, hyperpigmentation, brand-linked, abstract only, follow-up to earlier thiamidol entries, cosmetic
+
+## EXECUTIVE SUMMARY
+A randomised comparison (n = 95: 47 on a thiamidol regimen with SPF 30 day lotion, serum and night cream; 48 on a standard SPF 30 lotion) in adults 18 to 65, 12 weeks plus 6 weeks of follow-up, reports both groups improved by week 2 and the thiamidol group did better than SPF alone at weeks 8 and 12. I could read only the first page, so numbers, skin types and funding are unknown.
+- Observation (page 1 and abstract read, 6 Dec 2026): Taylor S and Grimes PE, J Drugs Dermatol 2026;25(1):48, published online 29 Dec 2025. Randomised, 95 adults aged 18 to 65 with facial hyperpigmentation measured by colorimeter and individual typology angle; thiamidol regimen n = 47, SPF 30 lotion n = 48; 12 weeks of treatment, then 6 weeks of regression follow-up.
+- Observation: the abstract says both groups improved significantly from baseline by week 2, the thiamidol regimen was significantly better than SPF 30 alone at weeks 8 and 12, with durable benefit for lightness, radiance and shine. No means, intervals or p-values were in the text I read, and the primary outcome was not identified.
+- Not read: pages 2 to 6 (methods, results tables, Fitzpatrick types, disclosures) were refused by the fetch gate. Whether the study is open access is unconfirmed; the page carried an open-access keyword.
+- Observation: a separate 2026 thiamidol review (Shah and Kidangazhiathmana, Indian Dermatol Online J, PMC13021204) exists; its abstract was not available and I did not read its full text, so I make no claim about it.
+- What changed since last run: the 12 Oct thiamidol dossier rested on one vehicle-controlled trial and the 22 Nov entry on a head-to-head with no sunscreen-only arm. This is the first sunscreen-alone comparison I found, but I cannot yet read its size or skin types.
+- Inference: because the control is SPF alone, a bigger gap than a vehicle-controlled design is plausible; I cannot say how big.
+
+## FIT AND REPLACEMENT LOGIC (my judgment, not a measurement)
+- **Fit for you:** Unknown Pigment-prone deep skin: skin-type range was not visible to me, so fit to deeper tones is unknown. It does add a sunscreen-only control arm, which the earlier head-to-head thiamidol trial lacked.
+- **Barrier:** Unknown. Not assessed or not stated in what I read.
+- **Retinoid:** Unknown. Not assessed or not stated in what I read.
+- **Breakout risk:** Unknown. Not assessed or not stated in what I read.
+- **Season:** Unknown. Not assessed or not stated in what I read.
+- **What it displaces:** If a pigment-active step already exists, this fits nowhere. It would compete for one brightening slot, not add one.
+
+## COST AND MARKETS
+- **UK (retailer, dual serum only)** (found): GBP 48.00 for 30 ml; price printed on the page, ingredient list taken from a page summary, product may differ from the trial's serum
+- **CA, KR, EU** (unknown): not found
+- **Buzz check:** Not assessed; one UK price only.
+
+## SOURCES
+- [JDD article page (Taylor S, Grimes PE, 2026)](https://jddonline.com/articles/clinical-evaluation-of-thiamidol-based-regimen-with-spf-compared-with-spf-alone-facial-hyperpigmentation-S1545961626P9585X)
+- [Shah T, Kidangazhiathmana A. Thiamidol: a new depigmenting agent (DOI; abstract not available)](https://doi.org/10.4103/idoj.idoj_1082_25)
+- [Review full text (PMC13021204, not read)](https://pmc.ncbi.nlm.nih.gov/articles/PMC13021204/)
+- [Retailer listing: Eucerin Anti-Pigment Dual Serum 30 ml, LookFantastic (UK; product may differ from the trial serum)](https://www.lookfantastic.com/p/eucerin-anti-pigment-dual-face-serum-for-pigmentation-and-dark-spots-30ml/13308998/)
+
+---
+
+# [ENTRY] A plant-derived 'oxytocin-signalling' skincare regimen against estriol 0.3% cream in postmenopausal women: 30 people, both improved, no difference between them
+- **Verdict:** NOVEL | **Lane:** Entropy wildcard | **Run:** 2026-12-06
+- **Evidence:** 1 of 5. Small randomised exploratory active-comparator study (Dermatol Surg, 1 Dec 2026); abstract read only; no placebo-only arm for the POSM regimen.
+- **Human trial:** yes | **Skin-tone data:** Not stated in the abstract.
+- **Tags:** oxytocin signalling, phyto, estriol, postmenopausal, exploratory, small, abstract only, non-hormonal alternative
+
+## EXECUTIVE SUMMARY
+A randomised, investigator-blinded exploratory study (30 women, randomised 2:1, 90 days, 28 completed) compared a topical phyto-oxytocin-signalling modulator (POSM) regimen with a vehicle-controlled estriol cream regimen; both improved investigator-rated skin quality, FACE-Q social function and sexual satisfaction scores, and no outcome differed between groups after false-discovery correction.
+- Observation (abstract read, 6 Dec 2026): Cirrincione M et al., Dermatol Surg, 1 Dec 2026. Randomised 2:1 to a POSM regimen or a vehicle-controlled estriol 0.3% regimen for 90 days; 30 randomised (20 POSM, 10 estriol), 28 completed; outcomes were investigator-rated skin quality in 8 domains, FACE-Q Social Function, New Sexual Satisfaction Scale, tolerability and satisfaction, analysed by ANCOVA adjusted for baseline and age.
+- Observation: both groups improved significantly from baseline; no domain differed between groups after false-discovery-rate correction; both were well tolerated with high satisfaction.
+- Inference: with 10 people in the comparator arm and no placebo-only POSM arm, 'no difference' cannot show equivalence, and improvement from baseline alone could reflect the regimen's moisturiser base, expectation or season.
+- Not read: full text, the product name and composition, funding and conflicts, skin tone data.
+
+## FIT AND REPLACEMENT LOGIC (my judgment, not a measurement)
+- **Fit for you:** Unknown Novel mechanism angle (oxytocin signalling in skin) rather than a product to buy; population is postmenopausal women, so it does not describe pre-menopausal skin.
+- **Barrier:** Unknown. Not assessed or not stated in what I read.
+- **Retinoid:** Unknown. Not assessed or not stated in what I read.
+- **Breakout risk:** Unknown. Not assessed or not stated in what I read.
+- **Season:** Unknown. Not assessed or not stated in what I read.
+- **What it displaces:** Not applicable; nothing to add or remove.
+
+## COST AND MARKETS
+- **All markets** (unknown): not found
+- **Buzz check:** Not applicable.
+
+## SOURCES
+- [Cirrincione M et al. 2026 (DOI)](https://doi.org/10.1097/DSS.0000000000005480)
+- [PubMed 43116970](https://pubmed.ncbi.nlm.nih.gov/43116970/)
+
+---
+
+# [ENTRY] K-beauty 'skin boosters' made from donated human tissue: a July 2026 trade-press piece reports a product sold in Korean clinics since late 2024 with no clinical data cited
+- **Verdict:** NOVEL | **Lane:** Clinic and medspa incl. Korean clinics | **Run:** 2026-12-06
+- **Evidence:** 1 of 5. Trade press only (Next in Beauty, 23 Jul 2026), read in full; no study, regulator record or manufacturer page; not evidence.
+- **Human trial:** yes | **Skin-tone data:** Not stated.
+- **Tags:** skin booster, human tissue, decellularised, Korea, injectable, trade press, unverified, regulatory
+
+## EXECUTIVE SUMMARY
+A trade magazine article describes injectable boosters made from decellularised donated human tissue (one product named, Elravie RE2O), classed in South Korea as human-tissue derivatives rather than medical devices, available in clinics since late 2024; the piece cites no study, manufacturer or price and says specialists want more clinical studies.
+- Observation (page read in full, 6 Dec 2026): the article says the treatments use donated human tissue from which cells are removed, keeping structural components that support collagen; in South Korea they are classified as human tissue derivatives, distinct from medical devices; the one named product has been in clinics since late 2024; expansion to Singapore and Japan is mentioned; not authorised in the US.
+- Observation: no manufacturer, ingredient list, study, sample size, result or price is given; the piece says specialists point to the need for more extensive clinical studies.
+- Inference: a category outside the medical-device pathway may have a lighter evidence requirement; I could not confirm any regulatory record. This is a lead only.
+- Not read: any regulator (MFDS) record, manufacturer page or clinical study; the Rejuran S registrations from the 22 Nov entry were not re-checked this run.
+
+## FIT AND REPLACEMENT LOGIC (my judgment, not a measurement)
+- **Fit for you:** Unknown Korean-clinic lane: a new category she might be offered in Seoul. Nothing verifiable about composition or outcomes.
+- **Barrier:** Unknown. Not assessed or not stated in what I read.
+- **Retinoid:** Unknown. Not assessed or not stated in what I read.
+- **Breakout risk:** Unknown. Not assessed or not stated in what I read.
+- **Season:** Unknown. Not assessed or not stated in what I read.
+- **What it displaces:** Not applicable; an injectable clinic treatment.
+
+## COST AND MARKETS
+- **All markets** (unknown): not found
+- **Buzz check:** Not applicable.
+
+## SOURCES
+- [Next in Beauty, 23 Jul 2026 (trade press)](https://www.nextinbeautymag.com/en/innovation/k-beauty-drives-new-generation-of-skin-boosters-made-with-human-tissue_2906_102.html)
+
+---
+
+# [ENTRY] Hair cortisol as a stress marker: a 1,000-person Swiss cohort finds hair washing, chemical treatment and hair colour track with the result as strongly as some stress measures
+- **Verdict:** WATCH | **Lane:** HPA axis and nervous system | **Run:** 2026-12-06
+- **Evidence:** 3 of 5. Cohort, cross-sectional multiverse (specification curve) analysis; abstract read only (journal full text not opened, not open access as far as I could tell).
+- **Human trial:** yes | **Skin-tone data:** Not reported in the abstract; cohort is a Swiss community sample.
+- **Tags:** hair cortisol, hair cortisone, stress biomarker, confounders, chemical treatment, washing, cohort, abstract only, HPA axis
+
+## EXECUTIVE SUMMARY
+A multiverse analysis of more than 60 variables at ages 20 (n = 1,002) and 24 (n = 887) found hair characteristics (colour, washing intensity, chemical treatment), season, body mass index and, in women, hormonal contraception were strongly associated with hair cortisol and cortisone, alongside perceived stress, anxiety and depression symptoms and social exclusion. The authors say hair steroids can reflect stress facets once confounders are handled.
+- Observation (abstract read, 6 Dec 2026): Janousch C et al., Psychoneuroendocrinology 2026;192:107953. Zurich Project on the Social Development from Childhood to Adulthood; more than 60 biological, psychological and contextual variables against hair cortisol, cortisone and a combined score, at age 20 (n = 1,002) and 24 (n = 887); specification curve analysis varied covariates.
+- Observation: hair characteristics (colour, washing intensity, chemical treatment), sampling season, body mass index and, in women, hormonal contraception showed strong associations with hair glucocorticoids and were used as covariates. Hair concentrations of some drugs and testosterone were consistently linked to steroid levels.
+- Observation: perceived stress, anxiety and depression symptoms, sports activity, migration background and social exclusion were associated with hair cortisol more strongly than with cortisone; associations differed by age and sex.
+- Not read: full text, effect sizes and the sample's skin or hair type breakdown. The abstract does not report hair texture or ethnicity.
+- What changed since last run: the 25 Oct entry flagged a cheaper hair cortisol method; this adds the caution that treatment and washing of the hair move the number. Re-search by name of that prior entry found no newer method paper.
+- Inference: for textured or chemically treated hair, a hair cortisol value is harder to read than the headline suggests; the cohort did not report textured hair.
+
+## FIT AND REPLACEMENT LOGIC (my judgment, not a measurement)
+- **Fit for you:** Unknown Directly relevant to the 25 Oct entry on hair-cortisol methods: before trusting a hair cortisol number, the hair itself (chemical treatment, washing) has to be accounted for.
+- **Barrier:** Unknown. Not assessed or not stated in what I read.
+- **Retinoid:** Unknown. Not assessed or not stated in what I read.
+- **Breakout risk:** Unknown. Not assessed or not stated in what I read.
+- **Season:** Unknown. Not assessed or not stated in what I read.
+- **What it displaces:** Not applicable (a research finding about a lab test).
+
+## COST AND MARKETS
+- **All markets** (unknown): not found
+- **Buzz check:** Not applicable.
+
+## SOURCES
+- [Janousch C et al. 2026 (DOI)](https://doi.org/10.1016/j.psyneuen.2026.107953)
+- [PubMed 42419163](https://pubmed.ncbi.nlm.nih.gov/42419163/)
+
+---
+
+# [ENTRY] Glutathione for skin lightening by drip, capsule or cream: a July 2026 critical review finds modest, varied results from small studies and no evidence that the vitamin C often added to drips contributes
+- **Verdict:** SKIP | **Lane:** Rx / OTC and clinic | **Run:** 2026-12-06
+- **Evidence:** 2 of 5. Critical narrative review, search strategy described (431 records, 407 after de-duplication); open-access full text read; not a systematic review and not a trial.
+- **Human trial:** yes | **Skin-tone data:** No skin-tone analysis found in the text; darker phototypes mentioned only for the risk of uneven pigment.
+- **Tags:** glutathione, IV, oral, topical, skin lightening, narrative review, vitamin C co-administration, safety, evidence gap, open access
+
+## EXECUTIVE SUMMARY
+A narrative review (PubMed, Scopus, Embase, Google Scholar to March 2026) concludes the evidence for lightening skin with glutathione is limited and varied, that vitamin C co-administration makes it impossible to isolate glutathione's own effect, and that safety questions (liver, hypersensitivity, kidney, endocrine) are unresolved. SKIP applies to the lightening claim, not to any other reason someone uses it.
+- Observation (full text read): critical narrative review in the Journal of Medicine and Life (July 2026); databases searched through March 2026; 431 records, 407 unique; mechanistic, preclinical and clinical studies included.
+- Observation: the proposed mechanism is tyrosinase blocking, antioxidant regulation and a shift of melanin type towards pheomelanin; the authors state translation to clinically meaningful lightening is uncertain. Clinical studies are described as small, short, with non-standard outcomes and little follow-up.
+- Observation: vitamin C was often co-administered in the trials; the review says no adequately powered study compares glutathione alone, vitamin C alone and both, so glutathione's independent effect is unknown.
+- Observation: safety concerns listed in the review's table include hepatotoxicity, hypersensitivity, possible renal and endocrine effects, infection risk with repeated IV injections, and rare paradoxical uneven pigment, all graded low or very low certainty. The text notes high-dose IV vitamin C can cause oxalate kidney injury and, in people with G6PD deficiency, haemolysis.
+- Observation: I found no skin-tone breakdown in the full text (searches for Fitzpatrick and Black returned no hits), though the safety table mentions paradoxical pigment particularly in darker phototypes.
+- Inference: the review supports not paying for glutathione to lighten skin and treating any other use as a separate question for a clinician.
+
+## FIT AND REPLACEMENT LOGIC (my judgment, not a measurement)
+- **Fit for you:** Weak Relevant to anyone who has been offered or uses glutathione infusions. This review addresses only skin lightening, not antioxidant or other aims.
+- **Barrier:** Unknown. Not assessed.
+- **Retinoid:** Unknown. Not assessed.
+- **Breakout risk:** Unknown. Not assessed.
+- **Season:** Unknown. Not assessed.
+- **What it displaces:** Not applicable: a review. If glutathione is used for pigment, it is not a substitute for a sunscreen, tyrosinase-blocking or inflammation-controlling step.
+
+## WHAT IT IS
+A critical review of the evidence for glutathione, the body's main cellular antioxidant, as a skin-lightening treatment by intravenous, oral and topical routes.
+
+## MECHANISM
+IV, oral or topical glutathione [applied] -> Tyrosinase block, pheomelanin shift [stated] -> Modest, varied lightening [human] -> Safety signals [stated]
+1. Glutathione is proposed to inhibit tyrosinase and to steer melanin production towards the lighter pheomelanin (stated).
+2. It also buffers oxidative stress that can drive pigment formation (stated).
+3. IV delivery bypasses gut and liver breakdown and reaches higher blood levels than oral (stated; pharmacokinetic point from the review).
+4. Inferred: higher blood levels do not by themselves show that skin melanin falls; the clinical studies are the test and they are small.
+- **Inference, not observation:** Biological plausibility is not clinical proof; the review makes the same point.
+
+## STUDIES
+### Aloraini K, Alangari A, Arif J, Alkhodairy F. Glutathione for skin lightening via intravenous, oral, and topical routes: a critical narrative review of current evidence, safety, and the evidence-practice gap. J Med Life. 2026;19(7):511-523.
+- **Read depth:** Full text (open access, PMC) read 6 Dec 2026 through a PubMed full-text tool; targeted passages checked
+- **Design:** Critical narrative review; PubMed/MEDLINE, Scopus, Embase, Google Scholar from inception to March 2026; 431 records, 407 after de-duplication.
+- **Who was included:** Not a pooled population; includes mechanistic, preclinical and clinical studies, with small samples.
+- **Effect size:** None pooled; the review does not calculate one.
+- **Placebo comparison:** Some included trials used placebo; not summarised by arm in the passages I read.
+- **Material outcome:** The authors say meaningful clinical benefit is not demonstrated.
+- **Adverse events:** As above; the text names oxalate nephropathy and, in people with G6PD deficiency, haemolysis as potential harms of high-dose IV vitamin C.
+- **Funding and conflicts:** The authors are affiliated with a private clinic network (evercare, Riyadh) and a Saudi university; funding and conflict statements were not in the text I read.
+- **Limits:** Authors: small, heterogeneous studies; no standard outcome; limited follow-up. Mine: narrative, not systematic, so selection of included studies is the authors' judgement; no skin-tone analysis found; I did not open the individual trials.
+  - Evidence of modest, varied pigment improvement, limited by small samples, methodological differences, absent standard outcomes and short follow-up.
+  - Co-administration of vitamin C in many studies prevents isolating glutathione's effect.
+  - Safety concerns (liver, hypersensitivity, renal, endocrine, infection) are all graded low or very low certainty; Philippine and Saudi regulators have warned against cosmetic IV use.
+
+## CLAIMS CHECK
+- IV glutathione reliably lightens skin | source: Clinic and social media marketing | Not supported: modest, varied results in small studies; no adequately powered RCTs.
+- Adding vitamin C makes the drip work better | source: Common infusion menus | Not supported: no study separates the two; vitamin C has its own safety limits.
+
+## PRODUCTS AND FORMULATIONS
+No product evaluated; treatments are clinic services.
+
+## HOW TO ADAPT IT
+- Nothing to adopt for lightening. If glutathione is used for another reason, ask the clinic for the exact contents and doses of each infusion bag and the evidence for the stated purpose.
+
+## WHAT TO EXPECT, AND WHEN
+- **Not applicable:** No reliable timeline; studies varied.
+
+## SAFETY
+- **Contraindications and unknowns:** Oral oxidant load matters for people with G6PD deficiency: the review notes high-dose IV vitamin C can cause haemolysis in G6PD deficiency, so people with that condition often avoid it. Glutathione itself is not an oxidant, but drip contents should be confirmed with the clinician. Liver, kidney, allergy and pregnancy questions belong to a clinician.
+- **Side benefits:** Not shown in this review for skin.
+
+## DOES IT TRANSFER?
+Does it transfer to you? The question here is the lightening claim, and the review does not support it for anyone; it also does not analyse deeper skin tones, so effect and risk of uneven pigment there are unknown.
+
+## WHAT WOULD CHANGE THE VERDICT
+- A powered RCT comparing glutathione alone, vitamin C alone and both, with standardised pigment measurement and diverse skin tones
+- Long-term safety data from regulated clinics
+
+## COST AND MARKETS
+- **All markets** (unknown): not found
+- **Buzz check:** Price tracks buzz more than evidence here: the review describes widespread cosmetic infusion use despite the evidence gap it documents.
+
+## SOURCES
+- [Aloraini K et al. 2026 (DOI)](https://doi.org/10.25122/jml-2026-0054)
+- [Aloraini K et al. 2026 (PubMed)](https://pubmed.ncbi.nlm.nih.gov/42751591/)
+- [Aloraini K et al. 2026 (full text)](https://pmc.ncbi.nlm.nih.gov/articles/PMC13580517/)
+
+## CONFIDENCE AND GAPS
+- Read in full: PMC text (targeted passages re-checked).
+- Not read: individual trials and the regulator warnings the review cites.
+- Gap: funding and conflict statements; skin-tone breakdown.
+- Searched on 2026-12-06
+
+---
+
+# [ENTRY] Drug-related changes in hair texture (curling, coarseness, fragility): 13,271 reports in two North American safety databases, docetaxel the strongest signal and topical minoxidil among others
+- **Verdict:** WATCH | **Lane:** Hair and scalp | **Run:** 2026-12-06
+- **Evidence:** 2 of 5. Pharmacovigilance disproportionality study (FAERS and Canada Vigilance), published as an editorial-type article; abstract read only.
+- **Human trial:** yes | **Skin-tone data:** Not reported in the abstract.
+- **Tags:** hair texture, adverse drug reaction, pharmacovigilance, FAERS, Canada Vigilance, minoxidil, docetaxel, abstract only
+
+## EXECUTIVE SUMMARY
+A pharmacovigilance analysis of US and Canadian adverse-event reports found 13,271 hair-texture-abnormality cases (80.1% in women, mostly breast-cancer treatment, median onset 37 days), with antineoplastic drugs most often implicated and docetaxel strongest; non-cancer drugs including topical minoxidil also showed statistical signals. Reports show association, not cause.
+- Observation (abstract read, 6 Dec 2026): Le DV et al., Support Care Cancer 2026;34(12). FAERS and Canada Vigilance searched with MedDRA v27.0 terms; 13,271 cases; 80.1% female; median time to onset 37 days.
+- Observation: antineoplastic agents were most often implicated, docetaxel the strongest signal; several non-oncologic drugs, including topical minoxidil, also showed significant signals.
+- Inference: spontaneous reports cannot give incidence or prove causation, and reporting favours conspicuous, well-known effects. Hair type or ethnicity was not in the abstract, so I cannot say how textured-hair users appear.
+- Not read: full text, the minoxidil case count and the list of other drugs.
+
+## FIT AND REPLACEMENT LOGIC (my judgment, not a measurement)
+- **Fit for you:** Unknown Relevant to anyone using minoxidil or hair-loss drugs who notices a change in curl or strand feel: it is a documented, if under-recognised, reported effect.
+- **Barrier:** Unknown. Not assessed or not stated in what I read.
+- **Retinoid:** Unknown. Not assessed or not stated in what I read.
+- **Breakout risk:** Unknown. Not assessed or not stated in what I read.
+- **Season:** Unknown. Not assessed or not stated in what I read.
+- **What it displaces:** Not applicable.
+
+## COST AND MARKETS
+- **All markets** (unknown): not found
+- **Buzz check:** Not applicable.
+
+## SOURCES
+- [Le DV et al. 2026 (DOI)](https://doi.org/10.1007/s00520-026-11498-w)
+
+---
+
+# [ENTRY] Scalp 'booster' injections of hyaluronic acid with amino acids and minerals: a registered 55-person post-market study planned for France, excluding people with dyed, bleached or permed hair and phototypes above IV
+- **Verdict:** NOVEL | **Lane:** Clinic and medspa incl. Korean clinics | **Run:** 2026-12-06
+- **Evidence:** 1 of 5. Trial registry record only (ClinicalTrials.gov, read in full); manufacturer-sponsored; no results.
+- **Human trial:** yes | **Skin-tone data:** Phototype I to IV only; hair dark brown or black, not dyed, bleached or permed.
+- **Tags:** scalp booster, hyaluronic acid, injectable, hair density, phototrichogram, registry, open-label, not yet recruiting, manufacturer-sponsored, eligibility
+
+## EXECUTIVE SUMMARY
+A not-yet-recruiting, open-label post-market study (NCT07929857, Suisselle) will inject a CE-marked hyaluronic-acid scalp booster in six sessions two weeks apart and measure hair density by phototrichogram at day 130; eligibility is phototype I to IV, dark brown or black hair, no dyed, bleached or permed hair, so it will not describe textured, chemically treated or deeper-skinned scalps.
+- Observation (registry record read in full, 6 Dec 2026): NCT07929857, sponsor Suisselle; open-label, 55 healthy adults with early hair loss, 6 injection sessions at 2-week intervals, follow-up to day 130; start 27 Jan 2027, primary completion Oct 2027. Product: stabilised hyaluronic acid 6 mg/ml with amino acids, vitamins, zinc and copper.
+- Observation: primary outcome is change in total hair density at day 130 by phototrichogram; secondary outcomes include hair diameter, anagen and telogen counts, scalp hydration, TEWL, dermis thickness, investigator global assessment and injection-site reactions.
+- Observation: inclusion requires phototype I to IV, dark brown or black root hair, at least 3 cm vertex hair; exclusions include coloured, bleached or permed hair, scalp disorders, autoimmune disease and scarring alopecia.
+- Observation: a sister record, NCT07929870 (CellBooster Glow, face), was found in the same search but not read in full.
+- Inference: with no control group and a manufacturer sponsor, this will show whether hair count changes, not whether the injection caused it; it is a safety-and-signal study, not proof.
+
+## FIT AND REPLACEMENT LOGIC (my judgment, not a measurement)
+- **Fit for you:** Weak Clinic lane: scalp-booster injections are offered in several markets including Korea; this is the registered evidence behind one type. Eligibility excludes the usual scalp of chemically treated or textured hair.
+- **Barrier:** Unknown. Not assessed or not stated in what I read.
+- **Retinoid:** Unknown. Not assessed or not stated in what I read.
+- **Breakout risk:** Unknown. Not assessed or not stated in what I read.
+- **Season:** Unknown. Not assessed or not stated in what I read.
+- **What it displaces:** Not applicable; an injectable clinic treatment.
+
+## COST AND MARKETS
+- **All markets** (unknown): not found
+- **Buzz check:** Not applicable.
+
+## SOURCES
+- [ClinicalTrials.gov NCT07929857 (scalp)](https://clinicaltrials.gov/study/NCT07929857)
+- [ClinicalTrials.gov NCT07929870 (face, title only)](https://clinicaltrials.gov/study/NCT07929870)
+
+---
+
+# [ENTRY] Treating the dark marks that acne leaves behind: a 2026 systematic review of 50 papers pulls the evidence together, and says retinoids and azelaic acid have the most support
+- **Verdict:** WATCH | **Lane:** Black and melanin-rich skin | **Run:** 2026-12-06
+- **Evidence:** 3 of 5. Systematic review (PROSPERO-registered, PRISMA, descriptive synthesis, no pooled effect sizes); open-access full text read. Underlying studies are mostly small and heterogeneous.
+- **Human trial:** yes | **Skin-tone data:** Fitzpatrick III to VI in 62.5% of 1,868 patients; 32% unclassified; no analysis by phototype reported in the text I read.
+- **Tags:** acne, post-inflammatory hyperpigmentation, systematic review, retinoid, azelaic acid, thiamidol, 2-MNG, tranexamic acid, chemical peel, Fitzpatrick III-VI, open access, review
+
+## EXECUTIVE SUMMARY
+A PRISMA systematic review (1,868 patients, mostly Fitzpatrick III to VI) finds partial improvement is the usual result and complete clearing is rare; topical retinoids and azelaic acid have the broadest support, newer lighteners (thiamidol, 2-MNG, cysteamine, tranexamic acid) show partial responses in small studies, and the authors say the evidence is thin for deeper skin tones.
+- Observation (full text read): 50 papers, 51 studies, 69 interventions, 1,868 patients, published 1999 to 31 July 2025, English only; MEDLINE and Embase searched; registered on PROSPERO (CRD420251041782); risk of bias rated with RoB 2, ROBINS-I and a checklist for case series.
+- Observation: Fitzpatrick type was I to II in 5.5%, III to VI in 62.5% and not reported in 32.0%. Women 63%, men 18%, sex missing 18%. The face was the site in 98.9%.
+- Observation: the review reports partial response as the usual outcome. Topical retinoid monotherapy: partial response in 125 of 140 (89.3%) across three studies, with complete response rare in combinations (5.0%). Skin-lightening monotherapies: partial response 196 of 208 (94.2%) across seven studies. The authors say these pooled figures are descriptive and not effect sizes.
+- Observation: thiamidol is covered through one vehicle-controlled trial in 77 people with Fitzpatrick V (39 on thiamidol; self-graded visibility lower at week 12, P = 0.047) and one 32-person observational regimen study in Fitzpatrick V to VI, both as cited by the review (I did not open the original trial for this entry).
+- Observation: chemical peels and some energy-based devices showed benefit but variable results, and the authors flag treatment-induced pigmentation as a live risk in darker phototypes. Adverse events were mostly mild and transient, reporting inconsistent.
+- Inference: the review's conclusion that pigmentation should be managed as part of acne care, rather than as a separate cosmetic problem, is the most actionable line. It is a clinical argument from small studies, not a trial result.
+
+## FIT AND REPLACEMENT LOGIC (my judgment, not a measurement)
+- **Fit for you:** Partial Pigment-prone deep skin: the review population matches (62.5% Fitzpatrick III to VI, 32% not classified). It is a map of the evidence, not a product to buy.
+- **Barrier:** Partial. Most treatments reviewed reported mild, transient irritation; barrier outcomes were not systematically reported.
+- **Retinoid:** Partial. Topical retinoids are the best-supported class in the review; stacking with other acids or peels was variably reported.
+- **Breakout risk:** Strong. The review is built around acne-prone skin and recommends treating acne and pigment together.
+- **Season:** Unknown. Season and sun exposure were not analysed; sunscreen use was reported by only about half of patients (46.5% concomitant sunscreen use noted).
+- **What it displaces:** Nothing: this is a review. It is useful as a check on whether an existing pigment step is backed by more than one small trial.
+
+## WHAT IT IS
+A systematic review that sorts every published treatment for acne-related dark marks (including post-inflammatory hyperpigmentation) into classes, and records for each study whether the response was complete, partial, poor or worse.
+
+## MECHANISM
+Acne inflammation [stated] -> Melanocyte activation, pigment deposit [stated] -> Retinoid or azelaic acid [human] -> Tyrosinase or precursor blockers [human] -> Procedures (peels, lasers) [human]
+1. Acne inflammation stimulates melanocytes and leaves pigment in the epidermis and dermis (stated by the authors, background).
+2. Retinoids speed epidermal turnover, calm inflammation and may inhibit tyrosinase (stated by the review).
+3. Azelaic acid is anti-inflammatory and a tyrosinase inhibitor (stated).
+4. Newer agents: thiamidol blocks tyrosinase, 2-MNG traps melanin precursors, tranexamic acid acts on plasmin-linked signalling (stated; mechanisms from the review, not tested here).
+5. Inferred: treating the inflammation that drives pigment is likely to matter more than adding another lightener, but no included study ran that comparison head to head.
+- **Inference, not observation:** The 'treat the acne first' ranking is the authors' reading of heterogeneous small studies; it is not a controlled comparison.
+
+## STUDIES
+### Chow YC, Siripanich C, Ali FR. Practical management of acne-induced pigmentation: a systematic review. Skin Health Dis. 2026;6(6):892-908.
+- **Read depth:** Full text (open access, PMC) read 6 Dec 2026 through a PubMed full-text tool; tables partly parsed
+- **Design:** Systematic review, PRISMA, PROSPERO CRD420251041782; MEDLINE and Embase, 1 Jan 1999 to 31 Jul 2025, English; RCTs, non-randomised studies, cohorts and case series of 3 or more patients; descriptive synthesis (SWiM).
+- **Who was included:** 1,868 patients in 51 studies; age range 7 to 65; Fitzpatrick I to II 5.5%, III to VI 62.5%, not reported 32.0%.
+- **Effect size:** No pooled effect sizes; the authors state the subclass percentages are for description only.
+- **Placebo comparison:** Mixed: some included trials were vehicle-controlled, many were single-arm; not summarised by arm in the text I read.
+- **Material outcome:** Not assessed by the review; 'partial response' is not defined as a clinically meaningful change in every study.
+- **Adverse events:** Generally mild and transient, with inconsistent reporting; treatment-induced pigmentation noted as a concern with peels and devices in darker tones.
+- **Funding and conflicts:** Funding and conflict statements were not in the text I retrieved. The first and corresponding authors are UK clinicians and academics; I did not verify declarations.
+- **Limits:** Authors: heterogeneity, small samples, inconsistent outcome reporting, limited phototype-specific data. Mine: English-only; searched to July 2025 so it misses newer trials; 32% of patients have no recorded skin type; effect sizes mix pigment outcomes that differ by study; no deep-skin subgroup results.
+  - Retinoid monotherapy: partial response in 89.3% (125 of 140) over three studies; retinoid combinations: partial response 67.1% (94 of 140), complete response 5.0% (7 of 140) over seven studies (figures as reported, descriptive only).
+  - Skin-lightening monotherapy agents: partial response 94.2% (196 of 208) across seven studies.
+  - Thiamidol, 2-MNG, cysteamine, tranexamic acid and hydroquinone-containing products each showed partial response in several studies; chemical peels and some devices showed benefit with variable results.
+
+## CLAIMS CHECK
+- Newer brightening actives clearly beat older ones for post-acne marks | source: Brand and trade framing | Not supported by this review: newer actives show partial responses in small studies; no head-to-head against retinoids or azelaic acid is summarised.
+- Complete clearing is a realistic expectation | source: Common product marketing | Not supported: complete response was rare in the studies summarised.
+
+## PRODUCTS AND FORMULATIONS
+No single product is evaluated; the review covers ingredient classes.
+
+## HOW TO ADAPT IT
+- Use as a checklist, not a protocol: confirm an inflammation-controlling step and daily sun protection are in place before adding a new pigment active.
+- Bring the review's class table (retinoid, azelaic acid, tyrosinase or precursor blockers, tranexamic acid, peels, devices) to a clinician when choosing between Rx and cosmetic steps.
+
+## WHAT TO EXPECT, AND WHEN
+- **8 to 12 weeks:** Most studies in the review read pigment change at this point; partial improvement was the usual result.
+- **3 to 6 months:** Longest trials in the review; marks can persist for months to years, per the review's background data.
+
+## SAFETY
+- **Contraindications and unknowns:** Not product-specific. Retinoids and some pigment actives are not used in pregnancy; peels and devices carry a risk of treatment-induced pigment in darker skin. Rx steps are a clinician decision.
+- **Side benefits:** Treating acne and pigment together addresses the cause as well as the mark.
+
+## DOES IT TRANSFER?
+Does it transfer to you? Largely yes by population (most patients were Fitzpatrick III to VI) and by mechanism (inflammation-driven pigment). It does not tell you which single product works in deep skin: the numbers are pooled and the Fitzpatrick V to VI evidence rests on a few small studies.
+
+## WHAT WOULD CHANGE THE VERDICT
+- A head-to-head trial of a retinoid or azelaic acid regimen against a newer lightener in Fitzpatrick V to VI
+- Subgroup results by phototype for the existing trials
+- A repeat search covering August 2025 onward
+
+## COST AND MARKETS
+- **All markets** (unknown): not applicable (review of many treatments)
+- **Buzz check:** Not applicable. The useful point for price-versus-buzz: the best-supported steps in the review (retinoids, azelaic acid) are also among the older, cheaper ones; the newer branded lighteners have fewer, smaller studies.
+
+## SOURCES
+- [Chow YC et al. 2026 (DOI)](https://doi.org/10.1093/skinhd/vzag112)
+- [Chow YC et al. 2026 (PubMed)](https://pubmed.ncbi.nlm.nih.gov/43094815/)
+- [Chow YC et al. 2026 (full text)](https://pmc.ncbi.nlm.nih.gov/articles/PMC13796752/)
+
+## CONFIDENCE AND GAPS
+- Read in full: the PMC text (parsed; some table cells may be garbled).
+- Not read: the original trials the review cites, including the thiamidol Fitzpatrick V trial.
+- Gap: funding and conflict statements.
+- Searched on 2026-12-06
+
+---
+
+# [ENTRY] 755 nm picosecond laser for melasma plus photoaging: the flat handpiece and the fractionated handpiece lightened about equally, but the fractionated one caused post-inflammatory pigment on 60% of sides versus 36%
+- **Verdict:** WATCH | **Lane:** Tools, devices and clinic | **Run:** 2026-12-06
+- **Evidence:** 3 of 5. Randomised split-face trial, single centre, registered (ChiCTR2200065607); open-access full text read. Non-identical pulse and pass protocols between sides; histology on 3 people.
+- **Human trial:** yes | **Skin-tone data:** Fitzpatrick III (21.8%) and IV (78.2%); no deeper tones.
+- **Tags:** picosecond laser, 755 nm, melasma, photoaging, split-face, post-inflammatory hyperpigmentation, Fitzpatrick III-IV, 24-month follow-up, clinic, open access
+
+## EXECUTIVE SUMMARY
+In an 80-woman split-face trial (Fitzpatrick III to IV, Shanghai, six sessions, 24-month follow-up) both handpieces improved pigment and photoaging to a similar degree, while post-inflammatory hyperpigmentation was less common and shorter with the flat optic (35.9% vs 60.3%). A useful question to put to a clinic; not evidence for darker skin than III to IV.
+- Observation (full text read): 80 Chinese women aged 20 to 60 with Fitzpatrick III to IV skin, moderate facial photoaging and melasma randomised to flat optic on one half-face and a diffractive lens array (DLA) on the other; 78 analysed. Fitzpatrick III 17 (21.8%), IV 61 (78.2%); mean age 42.95. Six sessions at 4-week intervals, 24 months follow-up.
+- Observation: the primary outcome (change in dyschromia score at 4 weeks after the third session) did not differ between handpieces (time-by-treatment P = 0.15). Dyschromia after six sessions: 1.60 (flat) vs 1.65 (DLA) on a 0 to 4 scale; hemi-MASI 3.76 vs 3.82, from about 8.4 at baseline. At 24 months: dyschromia 1.79 vs 1.86; hemi-MASI 5.68 vs 5.65.
+- Observation: post-inflammatory hyperpigmentation occurred on 28 of 78 (35.9%) flat-optic sides and 47 of 78 (60.3%) DLA sides (McNemar P = 0.002). Of those with PIH, 60.7% (flat) recovered within a week versus 25.5% (DLA); 13 of 47 DLA-side cases (27.7%) and 2 of 28 flat-side cases (7.1%) took over 4 weeks. Erythema lasted 2.5 vs 4.6 days; pain 4.18 vs 5.83 of 10.
+- Observation: histology on 3 people showed more collagen and elastin staining after both handpieces; the between-handpiece differences were not significant. Texture improved sooner on the DLA side.
+- Inference: for a pigment-prone face the main difference is tolerability and PIH risk, not result. That is a question for a laser clinic, with the caveats that the two sides used different passes and total energy, and that III to IV is lighter than deep skin.
+
+## FIT AND REPLACEMENT LOGIC (my judgment, not a measurement)
+- **Fit for you:** Partial Clinic and device lane: relevant to anyone weighing laser pigment or rejuvenation treatments in a pigment-prone skin, including clinics abroad. Population is lighter (III to IV) than deep skin.
+- **Barrier:** Partial. Sensitivity lasted 1.7 days (flat) vs 3.8 days (DLA); barrier not measured directly.
+- **Retinoid:** Unknown. Retinoids were stopped 4 weeks before and during the trial; how a retinoid user should time sessions is not addressed.
+- **Breakout risk:** Unknown. Acne not assessed.
+- **Season:** Partial. Daily SPF 50+ was required throughout; season effects were not analysed.
+- **What it displaces:** Nothing at home; it is a clinic decision. It would be one of the questions that decides which laser setting a clinic uses.
+
+## WHAT IT IS
+A comparison of two ways of delivering the same 755 nm picosecond laser to the face: a flat, uniform beam (flat optic) and a beam split into a fractionated pattern by a diffractive lens array that creates tiny zones of optical breakdown in the epidermis.
+
+## MECHANISM
+755 nm picosecond pulse [applied] -> Flat optic: uniform beam [applied] -> DLA: fractionated beam [applied] -> Similar pigment and collagen change [human] -> PIH 36% vs 60% [human]
+1. Picosecond pulses act mostly by photomechanical shock on pigment, with less heat than longer pulses (stated).
+2. Flat optic: uniform beam targets melanin with lower peak temperature (stated, citing thermal imaging work).
+3. DLA: fractionated beam creates focal injury zones that drive collagen remodelling but more inflammation (stated).
+4. Observed: both raised collagen I and III and elastin staining in 3 people; no significant difference between handpieces (human, tiny sample).
+5. Inferred by authors: lower inflammatory heat explains the lower PIH with flat optic (inferred; not tested directly).
+- **Inference, not observation:** Why flat optic gave less PIH is the authors' explanation; temperature and inflammation were not measured in this trial.
+
+## STUDIES
+### Flat optic versus diffractive lens array for 755-nm picosecond laser treatment of melasma-associated photoaging: a randomized split-face trial in Chinese women. Front Med (Lausanne). 2026.
+- **Read depth:** Full text (open access, PMC) read 6 Dec 2026 through a PubMed full-text tool
+- **Design:** Prospective randomised split-face trial, single centre (Shanghai Ninth People's Hospital), registered ChiCTR2200065607 before first participant; computer-generated randomisation, concealed allocation, assessors and participants blinded (the authors note post-procedure signs may have compromised blinding); six sessions; 24-month follow-up; sample size calculated on pilot data for the primary endpoint.
+- **Who was included:** 80 randomised, 78 analysed, all women; age 23 to 58 (mean 42.95); Fitzpatrick III 17, IV 61; photoaging and melasma for a mean of 4.16 years. Excluded: laser within 3 months, retinoids within 4 weeks, pregnancy, active infection. SPF 50+ daily and no depigmenting agents, retinoids or peels during the trial.
+- **Effect size:** Between-handpiece differences in pigment scores were 0.05 points (dyschromia) and 0.06 (hemi-MASI) at six sessions; PIH difference 24.4 percentage points.
+- **Placebo comparison:** Not applicable (each face is its own comparator); no untreated side.
+- **Material outcome:** Pigment and photoaging differences between handpieces were not clinically meaningful; the PIH and recovery differences are. Both sides improved clearly from baseline and kept most of it at 24 months.
+- **Adverse events:** PIH, erythema, oedema, sensitivity and pain were common, more on the DLA side; one DLA-side case of transient vesiculation; no serious adverse events.
+- **Funding and conflicts:** No funding or conflict-of-interest statement was in the text I retrieved. The device is a commercial system (PicoSure); I did not verify declarations.
+- **Limits:** Authors: single centre, only 3 biopsied, multiple secondary outcomes not corrected for multiplicity, the two protocols were not energy-matched so differences reflect protocols, not optics alone, some blinding risk. Mine: Fitzpatrick III to IV only; the PIH counts are per hemiface, not per person, and the PIH recovery table has no test statistic; the sequential 'flat then DLA' strategy is the authors' untested hypothesis.
+  - Primary (dyschromia at 4 weeks after session 3): no significant time-by-treatment interaction (P = 0.15); flat optic improved faster early on.
+  - After six sessions: dyschromia 1.60 vs 1.65; hemi-MASI 3.76 vs 3.82; at 24 months 1.79 vs 1.86 and 5.68 vs 5.65 (flat vs DLA).
+  - PIH: 35.9% vs 60.3% of hemifaces (P = 0.002); recovery within 1 week 60.7% vs 25.5%; erythema 2.51 vs 4.59 days; pain 4.18 vs 5.83.
+
+## CLAIMS CHECK
+- Fractionated picosecond delivery is needed for collagen remodelling | source: Common clinic framing | Not supported here: collagen and elastin staining rose with both handpieces, in 3 people, with no significant difference.
+- Picosecond lasers are safe for pigment-prone skin | source: Marketing and clinic framing | Partly: both sides caused PIH in many women (36% and 60%); safer was relative, not absent.
+
+## PRODUCTS AND FORMULATIONS
+No product is being recommended; the device is a clinic service.
+- **PicoSure 755 nm picosecond laser (Cynosure), as used in the trial** (): .  [unverified: device named in the paper only; no clinic or manufacturer page opened]
+
+## HOW TO ADAPT IT
+- Not a home step. If a clinic offers picosecond laser for pigment, ask which handpiece is used, whether a non-fractionated setting exists, the number of passes and energy, and how the clinic handles pigment that follows treatment.
+- Trial participants avoided retinoids for 4 weeks before and during treatment and used SPF 50+ daily; any pause timing for a given person is a clinician decision.
+
+## WHAT TO EXPECT, AND WHEN
+- **Sessions 1 to 3 (12 weeks):** Flat optic gave faster early pigment improvement in the trial; primary read at week 16.
+- **After 6 sessions (about 24 weeks):** Both sides similar; best scores in the trial.
+- **24 months:** Most gains kept in both, with some regression (dyschromia about 1.8 vs 1.6 at six sessions).
+
+## SAFETY
+- **Contraindications and unknowns:** Pregnancy, active infection, recent sun exposure or laser, and recent retinoid use were exclusions. Post-inflammatory pigment is the main risk in pigment-prone skin. Not a G6PD consideration: a topical or device step.
+- **Side benefits:** Photoaging (texture, fine lines, pores) improved alongside pigment in both arms.
+
+## DOES IT TRANSFER?
+Does it transfer to you? Partly, by mechanism. The less-inflammatory beam lowering PIH is plausible in any pigment-prone skin, but the trial included only Fitzpatrick III to IV, so the absolute PIH rates in deeper skin could be higher and are untested here.
+
+## WHAT WOULD CHANGE THE VERDICT
+- A trial in Fitzpatrick V to VI reporting PIH by handpiece
+- An energy-matched comparison
+- Independent replication or a registry report of the sequential strategy
+
+## COST AND MARKETS
+- **All markets** (unknown): per-session prices not found
+- **Buzz check:** Not assessed: no clinic price pages were opened. The trial's own result is that the cheaper-to-tolerate setting (flat optic) lowered side effects without losing efficacy on the primary measure.
+
+## SOURCES
+- [Flat optic versus diffractive lens array for 755-nm picosecond laser treatment of melasma-associated photoaging: a randomized split-face trial in Chinese women et al. 2026 (DOI)](https://doi.org/10.3389/fmed.2026.2007032)
+- [Flat optic versus diffractive lens array for 755-nm picosecond laser treatment of melasma-associated photoaging: a randomized split-face trial in Chinese women et al. 2026 (PubMed)](https://pubmed.ncbi.nlm.nih.gov/43115208/)
+- [Flat optic versus diffractive lens array for 755-nm picosecond laser treatment of melasma-associated photoaging: a randomized split-face trial in Chinese women et al. 2026 (full text)](https://pmc.ncbi.nlm.nih.gov/articles/PMC13816716/)
+- [ChiCTR2200065607 (registry identifier, page not opened)](https://www.chictr.org.cn/)
+
+## CONFIDENCE AND GAPS
+- Read in full: the PMC text including tables.
+- Not read: the registry record (ChiCTR) and the prior split-face study the authors cite.
+- Gap: funding and conflict statements; no deep-skin data.
+- Searched on 2026-12-06
+
+---
+
 # [ENTRY] Tinted sunscreens on Fitzpatrick III to VI: a split-face colour-match study found the 'universal' shade rejected on deeper skin, and the deepest shades fixing white cast but not undertone
 - **Verdict:** TRY | **Lane:** Black and melanin-rich skin | **Run:** 2026-11-22
 - **Evidence:** 2 of 5. Randomised, double-blind split-face colour and acceptability study, single timepoint (15 minutes), descriptive statistics only. Full text (PMC) read.

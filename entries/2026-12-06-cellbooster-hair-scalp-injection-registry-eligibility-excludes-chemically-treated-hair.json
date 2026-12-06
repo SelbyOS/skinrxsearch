@@ -1,0 +1,93 @@
+{
+ "id": "2026-12-06-cellbooster-hair-scalp-injection-registry-eligibility-excludes-chemically-treated-hair",
+ "run": "2026-12-06",
+ "status": "Watch",
+ "estimateNote": "Prices are as printed on the pages named, read on 6 Dec 2026. Anything marked EST is a guess; none appear here.",
+ "evidenceScale": 5,
+ "title": "Scalp 'booster' injections of hyaluronic acid with amino acids and minerals: a registered 55-person post-market study planned for France, excluding people with dyed, bleached or permed hair and phototypes above IV",
+ "lane": "Clinic and medspa incl. Korean clinics",
+ "verdict": "NOVEL",
+ "depth": "triage",
+ "headline": "A not-yet-recruiting, open-label post-market study (NCT07929857, Suisselle) will inject a CE-marked hyaluronic-acid scalp booster in six sessions two weeks apart and measure hair density by phototrichogram at day 130; eligibility is phototype I to IV, dark brown or black hair, no dyed, bleached or permed hair, so it will not describe textured, chemically treated or deeper-skinned scalps.",
+ "evidenceTier": "Trial registry record only (ClinicalTrials.gov, read in full); manufacturer-sponsored; no results.",
+ "evidenceScore": 1,
+ "fit": "Clinic lane: scalp-booster injections are offered in several markets including Korea; this is the registered evidence behind one type. Eligibility excludes the usual scalp of chemically treated or textured hair.",
+ "displaces": "Not applicable; an injectable clinic treatment.",
+ "readMinutes": 4,
+ "regions": [
+  "France (two Eurofins Dermscan sites)",
+  "Class III CE-marked medical device in the EU; access = ask the clinic"
+ ],
+ "tags": [
+  "scalp booster",
+  "hyaluronic acid",
+  "injectable",
+  "hair density",
+  "phototrichogram",
+  "registry",
+  "open-label",
+  "not yet recruiting",
+  "manufacturer-sponsored",
+  "eligibility"
+ ],
+ "cost": [
+  {
+   "label": "All markets",
+   "value": "not found",
+   "kind": "unknown"
+  }
+ ],
+ "buzzCheck": "Not applicable.",
+ "summaryPoints": [
+  "Observation (registry record read in full, 6 Dec 2026): NCT07929857, sponsor Suisselle; open-label, 55 healthy adults with early hair loss, 6 injection sessions at 2-week intervals, follow-up to day 130; start 27 Jan 2027, primary completion Oct 2027. Product: stabilised hyaluronic acid 6 mg/ml with amino acids, vitamins, zinc and copper.",
+  "Observation: primary outcome is change in total hair density at day 130 by phototrichogram; secondary outcomes include hair diameter, anagen and telogen counts, scalp hydration, TEWL, dermis thickness, investigator global assessment and injection-site reactions.",
+  "Observation: inclusion requires phototype I to IV, dark brown or black root hair, at least 3 cm vertex hair; exclusions include coloured, bleached or permed hair, scalp disorders, autoimmune disease and scarring alopecia.",
+  "Observation: a sister record, NCT07929870 (CellBooster Glow, face), was found in the same search but not read in full.",
+  "Inference: with no control group and a manufacturer sponsor, this will show whether hair count changes, not whether the injection caused it; it is a safety-and-signal study, not proof."
+ ],
+ "humanTrial": true,
+ "toneData": "Phototype I to IV only; hair dark brown or black, not dyed, bleached or permed.",
+ "fitRating": "Weak",
+ "fitLine": "Not informative for textured, chemically treated hair or deeper skin on its own terms; worth knowing about before any scalp-injection consult.",
+ "priceStrip": [
+  {
+   "m": "All",
+   "v": "not found",
+   "k": "unknown"
+  }
+ ],
+ "timeline": "Six sessions two weeks apart; primary read at day 130.",
+ "fitAxes": [
+  {
+   "axis": "Barrier",
+   "rating": "Unknown",
+   "why": "Not assessed or not stated in what I read."
+  },
+  {
+   "axis": "Retinoid",
+   "rating": "Unknown",
+   "why": "Not assessed or not stated in what I read."
+  },
+  {
+   "axis": "Breakout risk",
+   "rating": "Unknown",
+   "why": "Not assessed or not stated in what I read."
+  },
+  {
+   "axis": "Season",
+   "rating": "Unknown",
+   "why": "Not assessed or not stated in what I read."
+  }
+ ],
+ "links": [
+  {
+   "label": "ClinicalTrials.gov NCT07929857 (scalp)",
+   "url": "https://clinicaltrials.gov/study/NCT07929857"
+  },
+  {
+   "label": "ClinicalTrials.gov NCT07929870 (face, title only)",
+   "url": "https://clinicaltrials.gov/study/NCT07929870"
+  }
+ ],
+ "suggests": "What if the question for a scalp-booster consult is simply 'what is this based on, and has it been tested on hair like mine'? Ask the clinic for any published study that includes textured or chemically treated hair. A procedure with real risk, so a question, not a start."
+}

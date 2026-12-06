@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-06-hair-cortisol-multiverse-confounders-chemical-treatment-washing",
+ "run": "2026-12-06",
+ "status": "Watch",
+ "estimateNote": "Prices are as printed on the pages named, read on 6 Dec 2026. Anything marked EST is a guess; none appear here.",
+ "evidenceScale": 5,
+ "title": "Hair cortisol as a stress marker: a 1,000-person Swiss cohort finds hair washing, chemical treatment and hair colour track with the result as strongly as some stress measures",
+ "lane": "HPA axis and nervous system",
+ "verdict": "WATCH",
+ "depth": "triage",
+ "headline": "A multiverse analysis of more than 60 variables at ages 20 (n = 1,002) and 24 (n = 887) found hair characteristics (colour, washing intensity, chemical treatment), season, body mass index and, in women, hormonal contraception were strongly associated with hair cortisol and cortisone, alongside perceived stress, anxiety and depression symptoms and social exclusion. The authors say hair steroids can reflect stress facets once confounders are handled.",
+ "evidenceTier": "Cohort, cross-sectional multiverse (specification curve) analysis; abstract read only (journal full text not opened, not open access as far as I could tell).",
+ "evidenceScore": 3,
+ "fit": "Directly relevant to the 25 Oct entry on hair-cortisol methods: before trusting a hair cortisol number, the hair itself (chemical treatment, washing) has to be accounted for.",
+ "displaces": "Not applicable (a research finding about a lab test).",
+ "readMinutes": 3,
+ "regions": [
+  "Switzerland (Zurich cohort); lab test availability varies, ask a clinician"
+ ],
+ "tags": [
+  "hair cortisol",
+  "hair cortisone",
+  "stress biomarker",
+  "confounders",
+  "chemical treatment",
+  "washing",
+  "cohort",
+  "abstract only",
+  "HPA axis"
+ ],
+ "cost": [
+  {
+   "label": "All markets",
+   "value": "not found",
+   "kind": "unknown"
+  }
+ ],
+ "buzzCheck": "Not applicable.",
+ "summaryPoints": [
+  "Observation (abstract read, 6 Dec 2026): Janousch C et al., Psychoneuroendocrinology 2026;192:107953. Zurich Project on the Social Development from Childhood to Adulthood; more than 60 biological, psychological and contextual variables against hair cortisol, cortisone and a combined score, at age 20 (n = 1,002) and 24 (n = 887); specification curve analysis varied covariates.",
+  "Observation: hair characteristics (colour, washing intensity, chemical treatment), sampling season, body mass index and, in women, hormonal contraception showed strong associations with hair glucocorticoids and were used as covariates. Hair concentrations of some drugs and testosterone were consistently linked to steroid levels.",
+  "Observation: perceived stress, anxiety and depression symptoms, sports activity, migration background and social exclusion were associated with hair cortisol more strongly than with cortisone; associations differed by age and sex.",
+  "Not read: full text, effect sizes and the sample's skin or hair type breakdown. The abstract does not report hair texture or ethnicity.",
+  "What changed since last run: the 25 Oct entry flagged a cheaper hair cortisol method; this adds the caution that treatment and washing of the hair move the number. Re-search by name of that prior entry found no newer method paper.",
+  "Inference: for textured or chemically treated hair, a hair cortisol value is harder to read than the headline suggests; the cohort did not report textured hair."
+ ],
+ "humanTrial": true,
+ "toneData": "Not reported in the abstract; cohort is a Swiss community sample.",
+ "fitRating": "Unknown",
+ "fitLine": "A reason to interpret any hair-cortisol result cautiously if hair is chemically treated or washed often; nothing to adopt.",
+ "priceStrip": [
+  {
+   "m": "All",
+   "v": "not found",
+   "k": "unknown"
+  }
+ ],
+ "timeline": "Not applicable.",
+ "fitAxes": [
+  {
+   "axis": "Barrier",
+   "rating": "Unknown",
+   "why": "Not assessed or not stated in what I read."
+  },
+  {
+   "axis": "Retinoid",
+   "rating": "Unknown",
+   "why": "Not assessed or not stated in what I read."
+  },
+  {
+   "axis": "Breakout risk",
+   "rating": "Unknown",
+   "why": "Not assessed or not stated in what I read."
+  },
+  {
+   "axis": "Season",
+   "rating": "Unknown",
+   "why": "Not assessed or not stated in what I read."
+  }
+ ],
+ "links": [
+  {
+   "label": "Janousch C et al. 2026 (DOI)",
+   "url": "https://doi.org/10.1016/j.psyneuen.2026.107953"
+  },
+  {
+   "label": "PubMed 42419163",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42419163/"
+  }
+ ],
+ "suggests": "What if the more useful stress read is a repeated, boring measure (sleep, resting heart rate trend) than a one-off hair cortisol? A question for a clinician: if hair cortisol is ever offered, ask how treatment and washing history are handled."
+}

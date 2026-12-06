@@ -1,0 +1,260 @@
+{
+ "id": "2026-12-06-755nm-picosecond-flat-optic-vs-diffractive-melasma-photoaging",
+ "run": "2026-12-06",
+ "status": "Watch",
+ "estimateNote": "Prices are as printed on the pages named, read on 6 Dec 2026. Anything marked EST is a guess; none appear here.",
+ "evidenceScale": 5,
+ "title": "755 nm picosecond laser for melasma plus photoaging: the flat handpiece and the fractionated handpiece lightened about equally, but the fractionated one caused post-inflammatory pigment on 60% of sides versus 36%",
+ "lane": "Tools, devices and clinic",
+ "verdict": "WATCH",
+ "depth": "dossier",
+ "headline": "In an 80-woman split-face trial (Fitzpatrick III to IV, Shanghai, six sessions, 24-month follow-up) both handpieces improved pigment and photoaging to a similar degree, while post-inflammatory hyperpigmentation was less common and shorter with the flat optic (35.9% vs 60.3%). A useful question to put to a clinic; not evidence for darker skin than III to IV.",
+ "evidenceTier": "Randomised split-face trial, single centre, registered (ChiCTR2200065607); open-access full text read. Non-identical pulse and pass protocols between sides; histology on 3 people.",
+ "evidenceScore": 3,
+ "fit": "Clinic and device lane: relevant to anyone weighing laser pigment or rejuvenation treatments in a pigment-prone skin, including clinics abroad. Population is lighter (III to IV) than deep skin.",
+ "displaces": "Nothing at home; it is a clinic decision. It would be one of the questions that decides which laser setting a clinic uses.",
+ "readMinutes": 8,
+ "regions": [
+  "China (single centre, Shanghai)",
+  "Device used: PicoSure 755 nm, widely available in clinics; access = ask the clinic which handpiece and protocol it uses"
+ ],
+ "tags": [
+  "picosecond laser",
+  "755 nm",
+  "melasma",
+  "photoaging",
+  "split-face",
+  "post-inflammatory hyperpigmentation",
+  "Fitzpatrick III-IV",
+  "24-month follow-up",
+  "clinic",
+  "open access"
+ ],
+ "cost": [
+  {
+   "label": "All markets",
+   "value": "per-session prices not found",
+   "kind": "unknown"
+  }
+ ],
+ "buzzCheck": "Not assessed: no clinic price pages were opened. The trial's own result is that the cheaper-to-tolerate setting (flat optic) lowered side effects without losing efficacy on the primary measure.",
+ "summaryPoints": [
+  "Observation (full text read): 80 Chinese women aged 20 to 60 with Fitzpatrick III to IV skin, moderate facial photoaging and melasma randomised to flat optic on one half-face and a diffractive lens array (DLA) on the other; 78 analysed. Fitzpatrick III 17 (21.8%), IV 61 (78.2%); mean age 42.95. Six sessions at 4-week intervals, 24 months follow-up.",
+  "Observation: the primary outcome (change in dyschromia score at 4 weeks after the third session) did not differ between handpieces (time-by-treatment P = 0.15). Dyschromia after six sessions: 1.60 (flat) vs 1.65 (DLA) on a 0 to 4 scale; hemi-MASI 3.76 vs 3.82, from about 8.4 at baseline. At 24 months: dyschromia 1.79 vs 1.86; hemi-MASI 5.68 vs 5.65.",
+  "Observation: post-inflammatory hyperpigmentation occurred on 28 of 78 (35.9%) flat-optic sides and 47 of 78 (60.3%) DLA sides (McNemar P = 0.002). Of those with PIH, 60.7% (flat) recovered within a week versus 25.5% (DLA); 13 of 47 DLA-side cases (27.7%) and 2 of 28 flat-side cases (7.1%) took over 4 weeks. Erythema lasted 2.5 vs 4.6 days; pain 4.18 vs 5.83 of 10.",
+  "Observation: histology on 3 people showed more collagen and elastin staining after both handpieces; the between-handpiece differences were not significant. Texture improved sooner on the DLA side.",
+  "Inference: for a pigment-prone face the main difference is tolerability and PIH risk, not result. That is a question for a laser clinic, with the caveats that the two sides used different passes and total energy, and that III to IV is lighter than deep skin."
+ ],
+ "humanTrial": true,
+ "toneData": "Fitzpatrick III (21.8%) and IV (78.2%); no deeper tones.",
+ "fitRating": "Partial",
+ "fitLine": "Informative about handpiece choice and PIH risk with a picosecond laser; tested in lighter skin than deep tones, so PIH risk in darker skin could be higher and is not shown here.",
+ "priceStrip": [
+  {
+   "m": "CA",
+   "v": "not found",
+   "k": "unknown"
+  },
+  {
+   "m": "KR",
+   "v": "not found",
+   "k": "unknown"
+  },
+  {
+   "m": "CN",
+   "v": "not found",
+   "k": "unknown"
+  }
+ ],
+ "timeline": "Six sessions at 4-week intervals; primary read 4 weeks after the third session; follow-up to 24 months.",
+ "fitAxes": [
+  {
+   "axis": "Barrier",
+   "rating": "Partial",
+   "why": "Sensitivity lasted 1.7 days (flat) vs 3.8 days (DLA); barrier not measured directly."
+  },
+  {
+   "axis": "Retinoid",
+   "rating": "Unknown",
+   "why": "Retinoids were stopped 4 weeks before and during the trial; how a retinoid user should time sessions is not addressed."
+  },
+  {
+   "axis": "Breakout risk",
+   "rating": "Unknown",
+   "why": "Acne not assessed."
+  },
+  {
+   "axis": "Season",
+   "rating": "Partial",
+   "why": "Daily SPF 50+ was required throughout; season effects were not analysed."
+  }
+ ],
+ "links": [
+  {
+   "label": "Flat optic vs diffractive lens array, 755 nm picosecond laser (DOI)",
+   "url": "https://doi.org/10.3389/fmed.2026.2007032"
+  },
+  {
+   "label": "PubMed 43115208",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43115208/"
+  },
+  {
+   "label": "Full text (PMC13816716)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13816716/"
+  },
+  {
+   "label": "ChiCTR2200065607 (registry identifier, page not opened)",
+   "url": "https://www.chictr.org.cn/"
+  }
+ ],
+ "suggests": "What if the useful clinic question is not 'which laser' but 'which handpiece and how many passes'? A question to bring to a Seoul consult: ask whether the clinic offers a non-fractionated pico setting for pigment, and what its post-treatment pigment rate has been in deeper skin tones.",
+ "dossier": {
+  "whatItIs": "A comparison of two ways of delivering the same 755 nm picosecond laser to the face: a flat, uniform beam (flat optic) and a beam split into a fractionated pattern by a diffractive lens array that creates tiny zones of optical breakdown in the epidermis.",
+  "mechanism": {
+   "steps": [
+    "Picosecond pulses act mostly by photomechanical shock on pigment, with less heat than longer pulses (stated).",
+    "Flat optic: uniform beam targets melanin with lower peak temperature (stated, citing thermal imaging work).",
+    "DLA: fractionated beam creates focal injury zones that drive collagen remodelling but more inflammation (stated).",
+    "Observed: both raised collagen I and III and elastin staining in 3 people; no significant difference between handpieces (human, tiny sample).",
+    "Inferred by authors: lower inflammatory heat explains the lower PIH with flat optic (inferred; not tested directly)."
+   ],
+   "inferenceFlag": "Why flat optic gave less PIH is the authors' explanation; temperature and inflammation were not measured in this trial.",
+   "diagramCaption": "Same 755 nm laser -> flat beam (uniform, less focal heat) or fractionated beam (focal injury zones) -> similar pigment and collagen results at 24 months -> more post-inflammatory pigment and longer recovery with the fractionated beam.",
+   "flow": [
+    {
+     "label": "755 nm picosecond pulse",
+     "basis": "applied",
+     "note": "750 ps, 0.71 J/cm2, 6 mm spot, 10 Hz on both sides."
+    },
+    {
+     "label": "Flat optic: uniform beam",
+     "basis": "applied",
+     "note": "2,000 to 2,500 pulses over 3 to 4 passes."
+    },
+    {
+     "label": "DLA: fractionated beam",
+     "basis": "applied",
+     "note": "1,500 to 1,800 pulses over 1 to 3 passes."
+    },
+    {
+     "label": "Similar pigment and collagen change",
+     "basis": "human",
+     "note": "Primary outcome not different; histology 3 people."
+    },
+    {
+     "label": "PIH 36% vs 60%",
+     "basis": "human",
+     "note": "Fewer, shorter episodes with flat optic."
+    }
+   ]
+  },
+  "studies": [
+   {
+    "cite": "Flat optic versus diffractive lens array for 755-nm picosecond laser treatment of melasma-associated photoaging: a randomized split-face trial in Chinese women. Front Med (Lausanne). 2026.",
+    "doi": "https://doi.org/10.3389/fmed.2026.2007032",
+    "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43115208/",
+    "pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13816716/",
+    "readDepth": "Full text (open access, PMC) read 6 Dec 2026 through a PubMed full-text tool",
+    "design": "Prospective randomised split-face trial, single centre (Shanghai Ninth People's Hospital), registered ChiCTR2200065607 before first participant; computer-generated randomisation, concealed allocation, assessors and participants blinded (the authors note post-procedure signs may have compromised blinding); six sessions; 24-month follow-up; sample size calculated on pilot data for the primary endpoint.",
+    "who": "80 randomised, 78 analysed, all women; age 23 to 58 (mean 42.95); Fitzpatrick III 17, IV 61; photoaging and melasma for a mean of 4.16 years. Excluded: laser within 3 months, retinoids within 4 weeks, pregnancy, active infection. SPF 50+ daily and no depigmenting agents, retinoids or peels during the trial.",
+    "results": [
+     "Primary (dyschromia at 4 weeks after session 3): no significant time-by-treatment interaction (P = 0.15); flat optic improved faster early on.",
+     "After six sessions: dyschromia 1.60 vs 1.65; hemi-MASI 3.76 vs 3.82; at 24 months 1.79 vs 1.86 and 5.68 vs 5.65 (flat vs DLA).",
+     "PIH: 35.9% vs 60.3% of hemifaces (P = 0.002); recovery within 1 week 60.7% vs 25.5%; erythema 2.51 vs 4.59 days; pain 4.18 vs 5.83."
+    ],
+    "effectSize": "Between-handpiece differences in pigment scores were 0.05 points (dyschromia) and 0.06 (hemi-MASI) at six sessions; PIH difference 24.4 percentage points.",
+    "placebo": "Not applicable (each face is its own comparator); no untreated side.",
+    "material": "Pigment and photoaging differences between handpieces were not clinically meaningful; the PIH and recovery differences are. Both sides improved clearly from baseline and kept most of it at 24 months.",
+    "adverse": "PIH, erythema, oedema, sensitivity and pain were common, more on the DLA side; one DLA-side case of transient vesiculation; no serious adverse events.",
+    "conflict": "No funding or conflict-of-interest statement was in the text I retrieved. The device is a commercial system (PicoSure); I did not verify declarations.",
+    "limits": "Authors: single centre, only 3 biopsied, multiple secondary outcomes not corrected for multiplicity, the two protocols were not energy-matched so differences reflect protocols, not optics alone, some blinding risk. Mine: Fitzpatrick III to IV only; the PIH counts are per hemiface, not per person, and the PIH recovery table has no test statistic; the sequential 'flat then DLA' strategy is the authors' untested hypothesis."
+   }
+  ],
+  "claimsCheck": [
+   {
+    "claim": "Fractionated picosecond delivery is needed for collagen remodelling",
+    "source": "Common clinic framing",
+    "status": "Not supported here: collagen and elastin staining rose with both handpieces, in 3 people, with no significant difference."
+   },
+   {
+    "claim": "Picosecond lasers are safe for pigment-prone skin",
+    "source": "Marketing and clinic framing",
+    "status": "Partly: both sides caused PIH in many women (36% and 60%); safer was relative, not absent."
+   }
+  ],
+  "products": {
+   "rankNote": "No product is being recommended; the device is a clinic service.",
+   "items": [
+    {
+     "name": "PicoSure 755 nm picosecond laser (Cynosure), as used in the trial",
+     "tier": "list",
+     "verified": "unverified: device named in the paper only; no clinic or manufacturer page opened",
+     "link": "https://doi.org/10.3389/fmed.2026.2007032"
+    }
+   ]
+  },
+  "howToUse": [
+   "Not a home step. If a clinic offers picosecond laser for pigment, ask which handpiece is used, whether a non-fractionated setting exists, the number of passes and energy, and how the clinic handles pigment that follows treatment.",
+   "Trial participants avoided retinoids for 4 weeks before and during treatment and used SPF 50+ daily; any pause timing for a given person is a clinician decision."
+  ],
+  "expect": [
+   {
+    "when": "Sessions 1 to 3 (12 weeks)",
+    "what": "Flat optic gave faster early pigment improvement in the trial; primary read at week 16."
+   },
+   {
+    "when": "After 6 sessions (about 24 weeks)",
+    "what": "Both sides similar; best scores in the trial."
+   },
+   {
+    "when": "24 months",
+    "what": "Most gains kept in both, with some regression (dyschromia about 1.8 vs 1.6 at six sessions)."
+   }
+  ],
+  "contraindications": "Pregnancy, active infection, recent sun exposure or laser, and recent retinoid use were exclusions. Post-inflammatory pigment is the main risk in pigment-prone skin. Not a G6PD consideration: a topical or device step.",
+  "sideBenefits": "Photoaging (texture, fine lines, pores) improved alongside pigment in both arms.",
+  "wouldChangeVerdict": [
+   "A trial in Fitzpatrick V to VI reporting PIH by handpiece",
+   "An energy-matched comparison",
+   "Independent replication or a registry report of the sequential strategy"
+  ],
+  "transfer": "Does it transfer to you? Partly, by mechanism. The less-inflammatory beam lowering PIH is plausible in any pigment-prone skin, but the trial included only Fitzpatrick III to IV, so the absolute PIH rates in deeper skin could be higher and are untested here.",
+  "confidence": [
+   "Read in full: the PMC text including tables.",
+   "Not read: the registry record (ChiCTR) and the prior split-face study the authors cite.",
+   "Gap: funding and conflict statements; no deep-skin data."
+  ],
+  "searchedOn": "2026-12-06",
+  "cost": [
+   {
+    "label": "All markets",
+    "value": "clinic prices not found",
+    "kind": "unknown"
+   }
+  ],
+  "buzzCheck": "Not assessed.",
+  "fitAxes": [
+   {
+    "axis": "Barrier",
+    "rating": "Partial",
+    "why": "Sensitivity days differ by handpiece; barrier not measured."
+   },
+   {
+    "axis": "Retinoid",
+    "rating": "Unknown",
+    "why": "Retinoid timing not addressed beyond a 4-week pause."
+   },
+   {
+    "axis": "Breakout risk",
+    "rating": "Unknown",
+    "why": "Not assessed."
+   },
+   {
+    "axis": "Season",
+    "rating": "Partial",
+    "why": "Daily SPF 50+ required."
+   }
+  ],
+  "displaces": "Nothing at home; a clinic procedure."
+ }
+}

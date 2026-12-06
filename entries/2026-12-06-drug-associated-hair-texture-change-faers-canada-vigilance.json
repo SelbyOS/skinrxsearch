@@ -1,0 +1,86 @@
+{
+ "id": "2026-12-06-drug-associated-hair-texture-change-faers-canada-vigilance",
+ "run": "2026-12-06",
+ "status": "Watch",
+ "estimateNote": "Prices are as printed on the pages named, read on 6 Dec 2026. Anything marked EST is a guess; none appear here.",
+ "evidenceScale": 5,
+ "title": "Drug-related changes in hair texture (curling, coarseness, fragility): 13,271 reports in two North American safety databases, docetaxel the strongest signal and topical minoxidil among others",
+ "lane": "Hair and scalp",
+ "verdict": "WATCH",
+ "depth": "triage",
+ "headline": "A pharmacovigilance analysis of US and Canadian adverse-event reports found 13,271 hair-texture-abnormality cases (80.1% in women, mostly breast-cancer treatment, median onset 37 days), with antineoplastic drugs most often implicated and docetaxel strongest; non-cancer drugs including topical minoxidil also showed statistical signals. Reports show association, not cause.",
+ "evidenceTier": "Pharmacovigilance disproportionality study (FAERS and Canada Vigilance), published as an editorial-type article; abstract read only.",
+ "evidenceScore": 2,
+ "fit": "Relevant to anyone using minoxidil or hair-loss drugs who notices a change in curl or strand feel: it is a documented, if under-recognised, reported effect.",
+ "displaces": "Not applicable.",
+ "readMinutes": 3,
+ "regions": [
+  "USA and Canada (reports)",
+  "Topical minoxidil: OTC in Canada and the USA"
+ ],
+ "tags": [
+  "hair texture",
+  "adverse drug reaction",
+  "pharmacovigilance",
+  "FAERS",
+  "Canada Vigilance",
+  "minoxidil",
+  "docetaxel",
+  "abstract only"
+ ],
+ "cost": [
+  {
+   "label": "All markets",
+   "value": "not found",
+   "kind": "unknown"
+  }
+ ],
+ "buzzCheck": "Not applicable.",
+ "summaryPoints": [
+  "Observation (abstract read, 6 Dec 2026): Le DV et al., Support Care Cancer 2026;34(12). FAERS and Canada Vigilance searched with MedDRA v27.0 terms; 13,271 cases; 80.1% female; median time to onset 37 days.",
+  "Observation: antineoplastic agents were most often implicated, docetaxel the strongest signal; several non-oncologic drugs, including topical minoxidil, also showed significant signals.",
+  "Inference: spontaneous reports cannot give incidence or prove causation, and reporting favours conspicuous, well-known effects. Hair type or ethnicity was not in the abstract, so I cannot say how textured-hair users appear.",
+  "Not read: full text, the minoxidil case count and the list of other drugs."
+ ],
+ "humanTrial": true,
+ "toneData": "Not reported in the abstract.",
+ "fitRating": "Unknown",
+ "fitLine": "Nothing to adopt; useful to know that a change in curl pattern or strand feel after starting a drug is a recognised reported effect worth mentioning to a clinician.",
+ "priceStrip": [
+  {
+   "m": "All",
+   "v": "not found",
+   "k": "unknown"
+  }
+ ],
+ "timeline": "Not applicable.",
+ "fitAxes": [
+  {
+   "axis": "Barrier",
+   "rating": "Unknown",
+   "why": "Not assessed or not stated in what I read."
+  },
+  {
+   "axis": "Retinoid",
+   "rating": "Unknown",
+   "why": "Not assessed or not stated in what I read."
+  },
+  {
+   "axis": "Breakout risk",
+   "rating": "Unknown",
+   "why": "Not assessed or not stated in what I read."
+  },
+  {
+   "axis": "Season",
+   "rating": "Unknown",
+   "why": "Not assessed or not stated in what I read."
+  }
+ ],
+ "links": [
+  {
+   "label": "Le DV et al. 2026 (DOI)",
+   "url": "https://doi.org/10.1007/s00520-026-11498-w"
+  }
+ ],
+ "suggests": "A cheap experiment: note the date a hair-loss or other drug is started and photograph curl pattern monthly. The gap: nobody has studied how this looks in 3C to 4C hair."
+}
