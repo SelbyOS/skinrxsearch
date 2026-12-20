@@ -1,0 +1,114 @@
+{
+ "id": "2026-12-20-polynucleotide-skin-boosters-meta-analysis-facial-rejuvenation",
+ "run": "2026-12-20",
+ "status": "Watch",
+ "estimateNote": "Prices, where given, are as printed on the page named. Anything marked EST is a guess. None appear here.",
+ "evidenceScale": 5,
+ "title": "Polynucleotide 'skin booster' injections for facial rejuvenation: a systematic review of nine small studies, with a pooled estimate whose range includes no effect",
+ "lane": "Clinic and medspa incl. Korean clinics",
+ "verdict": "WATCH",
+ "depth": "dossier",
+ "headline": "The first review to try to pool the evidence on intradermal salmon- or trout-derived polynucleotides found nine studies, mostly small, uncontrolled or at serious risk of bias. The only pooled number (3 studies, 92 people) had a confidence interval from -0.38 to 2.40, so it does not show benefit. No serious adverse events were reported. Update to earlier polynucleotide entries: this is the first consolidated look, and it is cautious.",
+ "evidenceTier": "Systematic review with exploratory meta-analysis (J Med Life, 2026); open-access full text read. The pooled figure mixes within-treatment change from randomized and uncontrolled studies, so it is not a treatment-versus-control estimate.",
+ "evidenceScore": 2,
+ "fit": "Relevant to anyone considering intradermal polynucleotide treatments (including Korean 'salmon DNA' boosters). Supports waiting for better trials rather than assuming a proven effect.",
+ "displaces": "Nothing proven to displace. If tried, it is a clinic procedure, not a routine step.",
+ "readMinutes": 9,
+ "regions": [
+  "Search covered international literature to 31 Aug 2026",
+  "Products named in the paper: PLINEST (Italy) and REJURAN (South Korea); both are clinic-administered",
+  "Country-by-country regulatory status is discussed in the paper as inconsistent; check locally"
+ ],
+ "tags": [
+  "polynucleotide",
+  "PN",
+  "skin booster",
+  "intradermal",
+  "systematic review",
+  "meta-analysis",
+  "periorbital",
+  "safety",
+  "heterogeneity",
+  "open access"
+ ],
+ "summaryPoints": [
+  "Observation (full text read): systematic review and exploratory meta-analysis; PubMed, Embase, Cochrane Central and Scopus searched from inception to 31 August 2026; nine studies of injectable polynucleotide products included (randomized trials, controlled trials, prospective cohorts, case series).",
+  "Observation: randomized split-face trials reported improvement in the eye area and crow's feet, with no significant difference between polynucleotide and polycaprolactone (a different injectable). A 48-person observational cohort had mean Wrinkle Severity Rating Scale scores fall from 3.3 to 1.8 (P < 0.001) with 87.5% responders on a global improvement scale. A real-world survey of 654 injections reported satisfaction above 90%.",
+  "Observation: the pooled estimate is a standardized mean change of 1.01 (95% CI -0.38 to 2.40) across three studies and 92 participants, I-squared 84.9%. The paper states this is within-treatment change, not benefit compared with control, and that the interval includes zero.",
+  "Observation: risk of bias: the four non-randomized studies were rated serious; the three randomized trials raised some concerns (incomplete reporting of allocation, assessor blinding, missing data). Sample sizes ranged from 5 participants up to uncontrolled surveys. The authors note industry sponsorship of several pivotal products and many single-centre studies.",
+  "Observation: adverse events were mostly mild and transient (for example pain and focal bruising); no serious adverse events were reported. The authors caution that unreported events were not assumed absent, and follow-up was short, so rare or delayed problems are not excluded.",
+  "Observation: searches of the full text for skin-type or ethnicity breakdowns (Fitzpatrick, phototype, ethnic) found none. I could not see who was enrolled by skin tone.",
+  "Inference: 'safe in short-term small studies' is supported; 'works' is not yet shown by controlled data. Satisfaction and uncontrolled before-after scores are the weakest kind of evidence for a procedure like this.",
+  "What would change the verdict: independently funded randomized trials with a sham or saline control, standardized endpoints, and reporting by skin tone."
+ ],
+ "toneData": "Not reported in the text searched; transfer to deep skin tones is by mechanism only and untested here.",
+ "fitRating": "Unknown",
+ "fitLine": "Evidence is too thin to rate fit. The review gives no deep-skin data; any decision belongs with a clinician who treats deeper tones.",
+ "timeline": "Studies in the review ran weeks to a few months; the authors say follow-up was generally short.",
+ "fitAxes": [
+  {
+   "axis": "Barrier",
+   "rating": "Unknown",
+   "why": "Not assessed."
+  },
+  {
+   "axis": "Retinoid",
+   "rating": "Unknown",
+   "why": "Not assessed."
+  },
+  {
+   "axis": "Breakout risk",
+   "rating": "Unknown",
+   "why": "Not assessed."
+  },
+  {
+   "axis": "Season",
+   "rating": "Unknown",
+   "why": "Not assessed."
+  }
+ ],
+ "links": [
+  {
+   "label": "Efficacy and safety of polynucleotides for facial skin rejuvenation (DOI)",
+   "url": "https://doi.org/10.25122/jml-2026-0129"
+  },
+  {
+   "label": "PubMed 43195842",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43195842/"
+  },
+  {
+   "label": "Full text (PMC13872329)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13872329/"
+  },
+  {
+   "label": "Related: PDRN and skin photoaging review (PubMed 43176355), seen, not opened",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43176355/"
+  }
+ ],
+ "suggests": "What if the question to a Seoul clinic is not 'which polynucleotide' but 'what does your own before-and-after data look like in deeper tones'? Ask for it. Evidence stops at small, mostly uncontrolled studies.",
+ "priceStrip": [
+  {
+   "m": "CA",
+   "v": "not found",
+   "k": "unknown"
+  },
+  {
+   "m": "KR",
+   "v": "not found",
+   "k": "unknown"
+  },
+  {
+   "m": "EU",
+   "v": "not found",
+   "k": "unknown"
+  }
+ ],
+ "cost": [
+  {
+   "label": "All markets",
+   "value": "not found",
+   "kind": "unknown"
+  }
+ ],
+ "humanTrial": true
+}

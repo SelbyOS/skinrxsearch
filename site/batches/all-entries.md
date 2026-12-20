@@ -2,6 +2,329 @@
 
 ---
 
+# [ENTRY] Seven skin-lightening tyrosinase blockers compared in one 2026 review (hydroquinone, arbutin, deoxyarbutin, kojic acid, resveratrol, 4-butylresorcinol, thiamidol): mostly favourable but small, short, often multi-ingredient studies
+- **Verdict:** WATCH | **Lane:** Ingredients | **Run:** 2026-12-20
+- **Evidence:** 2 of 5. Narrative review (Clinical Drug Investigation, 2026); abstract read, full text not opened. Search sources named in the abstract: Google Scholar, PubMed, ScienceDirect, WorldCat Discovery.
+- **Human trial:** yes | **Skin-tone data:** Not visible in the abstract.
+- **Tags:** tyrosinase inhibitors, hydroquinone, thiamidol, 4-butylresorcinol, arbutin, kojic acid, review, abstract only
+
+## EXECUTIVE SUMMARY
+A South African review of clinical studies on seven tyrosinase blockers reports generally favourable efficacy and acceptable short-term tolerability, but small samples, short durations, inconsistent adverse-event reporting and multi-ingredient products that make single-ingredient credit hard. No head-to-head ranking. Abstract only.
+- Observation (abstract read): reviews hydroquinone, arbutin, deoxyarbutin, kojic acid, resveratrol, 4-butylresorcinol and thiamidol; many studies favourable; short-term tolerability acceptable with mostly mild local reactions; limits include small samples, short duration, inconsistent adverse-event monitoring and multi-ingredient products.
+- Not verified: which studies were included, any deep-skin data, and conclusions on long-term safety (full text not opened).
+- Watch re-check: no new thiamidol randomized trial turned up in a PubMed search by name for items entered after 6 December; this review is the only new hit.
+
+## FIT AND REPLACEMENT LOGIC (my judgment, not a measurement)
+- **Fit for you:** Unknown Context for pigment-ingredient decisions and a check on the thiamidol Watch entries: no new thiamidol trial was found this run, only this review.
+- **Barrier:** Unknown. Not assessed in the source.
+- **Retinoid:** Unknown. Not assessed in the source.
+- **Breakout risk:** Unknown. Not assessed in the source.
+- **Season:** Unknown. Not assessed in the source.
+- **What it displaces:** Nothing: a review.
+
+## COST AND MARKETS
+- **All markets** (unknown): not found
+
+## SOURCES
+- [Tyrosinase inhibitors for skin hyperpigmentation: clinical evidence review (DOI)](https://doi.org/10.1007/s40261-026-01616-1)
+- [PubMed 43147519](https://pubmed.ncbi.nlm.nih.gov/43147519/)
+- [Related, seen not entered: resorcinol in dermatology review (DOI)](https://doi.org/10.1159/drm/ackag017)
+
+---
+
+# [ENTRY] Adding 30% topical metformin to a Kligman-type melasma cream: a 31-person split-face trial found similar lightening, a trend to steadier results after stopping, and fewer cases of post-inflammatory pigment, none statistically significant
+- **Verdict:** NOVEL | **Lane:** Rx / OTC / clinical | **Run:** 2026-12-20
+- **Evidence:** 2 of 5. Randomized, double-blind split-face trial, n = 31, 2 months of treatment (abstract read; full text not opened, paywalled). Registry number given as IRCT20150706023081N2 (the abstract labels it ClinicalTrials.gov; it is an Iranian registry ID).
+- **Human trial:** yes | **Skin-tone data:** Not visible in the abstract.
+- **Tags:** metformin, topical, melasma, Kligman formula, split-face, randomized, post-inflammatory hyperpigmentation, abstract only
+
+## EXECUTIVE SUMMARY
+Randomized, double-blind split-face trial in Iran (J Cosmet Dermatol, 2026): both sides improved; the standard cream alone lightened slightly more, the metformin side had steadier pigment 2 months after stopping and fewer post-inflammatory marks, but the authors say the differences were not significant. Abstract only; skin types not visible to me.
+- Observation (abstract read): 31 patients with symmetric facial melasma; one side Kligman's formula plus 30% metformin, the other Kligman's formula alone, for 2 months; outcomes MASI, repigmentation grade, satisfaction and side effects at baseline, end and 2 months after stopping.
+- Observation: both treatments significantly reduced pigment. The comparator side showed a slightly greater reduction in darkness; the metformin side showed more stable repigmentation and fewer cases of post-inflammatory hyperpigmentation. No significant differences between post-treatment and follow-up scores; satisfaction high in both. The authors conclude it is safe and comparably effective and call for larger, longer trials.
+- Inference: with 'slightly less lightening' on the metformin side and non-significant differences elsewhere, there is no signal that metformin adds benefit. The Kligman-type base (typically hydroquinone, a retinoid and a steroid, not stated in the abstract) is itself a prescription regimen with its own limits.
+- Not verified: Fitzpatrick range, funding, conflicts and adverse-event detail (full text not opened).
+
+## FIT AND REPLACEMENT LOGIC (my judgment, not a measurement)
+- **Fit for you:** Unknown An Rx and compounded-pigment lead; follows the 8 November oral-metformin registry entry. Topical metformin at 30% is not something I found as a commercial product; I did not search for one.
+- **Barrier:** Unknown. Not assessed in the source.
+- **Retinoid:** Unknown. Not assessed in the source.
+- **Breakout risk:** Unknown. Not assessed in the source.
+- **Season:** Unknown. Not assessed in the source.
+- **What it displaces:** Nothing now. A question for a clinician, not something to start.
+
+## COST AND MARKETS
+- **All markets** (unknown): not found
+
+## SOURCES
+- [Kligman's formula plus 30% topical metformin, melasma (DOI)](https://doi.org/10.1111/jocd.70983)
+- [PubMed 43047029](https://pubmed.ncbi.nlm.nih.gov/43047029/)
+
+---
+
+# [ENTRY] Polynucleotide 'skin booster' injections for facial rejuvenation: a systematic review of nine small studies, with a pooled estimate whose range includes no effect
+- **Verdict:** WATCH | **Lane:** Clinic and medspa incl. Korean clinics | **Run:** 2026-12-20
+- **Evidence:** 2 of 5. Systematic review with exploratory meta-analysis (J Med Life, 2026); open-access full text read. The pooled figure mixes within-treatment change from randomized and uncontrolled studies, so it is not a treatment-versus-control estimate.
+- **Human trial:** yes | **Skin-tone data:** Not reported in the text searched; transfer to deep skin tones is by mechanism only and untested here.
+- **Tags:** polynucleotide, PN, skin booster, intradermal, systematic review, meta-analysis, periorbital, safety, heterogeneity, open access
+
+## EXECUTIVE SUMMARY
+The first review to try to pool the evidence on intradermal salmon- or trout-derived polynucleotides found nine studies, mostly small, uncontrolled or at serious risk of bias. The only pooled number (3 studies, 92 people) had a confidence interval from -0.38 to 2.40, so it does not show benefit. No serious adverse events were reported. Update to earlier polynucleotide entries: this is the first consolidated look, and it is cautious.
+- Observation (full text read): systematic review and exploratory meta-analysis; PubMed, Embase, Cochrane Central and Scopus searched from inception to 31 August 2026; nine studies of injectable polynucleotide products included (randomized trials, controlled trials, prospective cohorts, case series).
+- Observation: randomized split-face trials reported improvement in the eye area and crow's feet, with no significant difference between polynucleotide and polycaprolactone (a different injectable). A 48-person observational cohort had mean Wrinkle Severity Rating Scale scores fall from 3.3 to 1.8 (P < 0.001) with 87.5% responders on a global improvement scale. A real-world survey of 654 injections reported satisfaction above 90%.
+- Observation: the pooled estimate is a standardized mean change of 1.01 (95% CI -0.38 to 2.40) across three studies and 92 participants, I-squared 84.9%. The paper states this is within-treatment change, not benefit compared with control, and that the interval includes zero.
+- Observation: risk of bias: the four non-randomized studies were rated serious; the three randomized trials raised some concerns (incomplete reporting of allocation, assessor blinding, missing data). Sample sizes ranged from 5 participants up to uncontrolled surveys. The authors note industry sponsorship of several pivotal products and many single-centre studies.
+- Observation: adverse events were mostly mild and transient (for example pain and focal bruising); no serious adverse events were reported. The authors caution that unreported events were not assumed absent, and follow-up was short, so rare or delayed problems are not excluded.
+- Observation: searches of the full text for skin-type or ethnicity breakdowns (Fitzpatrick, phototype, ethnic) found none. I could not see who was enrolled by skin tone.
+- Inference: 'safe in short-term small studies' is supported; 'works' is not yet shown by controlled data. Satisfaction and uncontrolled before-after scores are the weakest kind of evidence for a procedure like this.
+- What would change the verdict: independently funded randomized trials with a sham or saline control, standardized endpoints, and reporting by skin tone.
+
+## FIT AND REPLACEMENT LOGIC (my judgment, not a measurement)
+- **Fit for you:** Unknown Relevant to anyone considering intradermal polynucleotide treatments (including Korean 'salmon DNA' boosters). Supports waiting for better trials rather than assuming a proven effect.
+- **Barrier:** Unknown. Not assessed.
+- **Retinoid:** Unknown. Not assessed.
+- **Breakout risk:** Unknown. Not assessed.
+- **Season:** Unknown. Not assessed.
+- **What it displaces:** Nothing proven to displace. If tried, it is a clinic procedure, not a routine step.
+
+## COST AND MARKETS
+- **All markets** (unknown): not found
+
+## SOURCES
+- [Efficacy and safety of polynucleotides for facial skin rejuvenation (DOI)](https://doi.org/10.25122/jml-2026-0129)
+- [PubMed 43195842](https://pubmed.ncbi.nlm.nih.gov/43195842/)
+- [Full text (PMC13872329)](https://pmc.ncbi.nlm.nih.gov/articles/PMC13872329/)
+- [Related: PDRN and skin photoaging review (PubMed 43176355), seen, not opened](https://pubmed.ncbi.nlm.nih.gov/43176355/)
+
+---
+
+# [ENTRY] Plasma skin regeneration versus a 1064 nm picosecond fractional laser for enlarged pores in 20 Asian adults: similar pore reduction, less pain and no pigment or bruising side effects with plasma
+- **Verdict:** WATCH | **Lane:** Tools, devices and clinic | **Run:** 2026-12-20
+- **Evidence:** 2 of 5. Randomized, evaluator-blinded split-face trial (Skin Research and Technology, 2026), n = 20; open-access full text read. Unregistered in the text I read.
+- **Human trial:** yes | **Skin-tone data:** Fitzpatrick III to IV only; transfer to V and VI is by mechanism (lower energy, less epidermal injury) and untested.
+- **Tags:** plasma skin regeneration, PSR, 1064 nm picosecond, enlarged pores, split-face, Fitzpatrick III-IV, post-treatment pigment, open access
+
+## EXECUTIVE SUMMARY
+A 20-person split-face randomized trial (Fitzpatrick III to IV, three monthly sessions) found both treatments reduced pore counts about equally; plasma caused less discomfort, shorter redness and swelling, and none of the pigment change, pinpoint bleeding or itch seen with the laser. Small, short, and only III to IV, so it says nothing yet about deeper tones.
+- Observation (full text read): 20 participants (3 men, 17 women), age 30.1 +/- 4.2 years (range 21 to 48), Fitzpatrick III to IV; three sessions one month apart, plasma on one side and a 1064 nm picosecond fractional laser on the other; pore counts from VISIA images, plus clinician and patient scores at 1 and 2 months.
+- Observation: both sides had significant pore-count reductions. Quartile improvement scores were 2.02 +/- 0.96 (plasma) versus 2.19 +/- 1.32 (laser) and patient self-assessment 3.33 +/- 0.54 versus 3.48 +/- 0.74, with no significant differences between treatments.
+- Observation: discomfort during treatment was 1.76 +/- 0.23 (plasma) versus 2.76 +/- 0.25 (laser), and duration of redness and swelling 1.82 +/- 0.26 versus 2.58 +/- 0.38 (scales as reported in the paper). Plasma did not cause the hyperpigmentation, pinpoint bleeding or itch seen with the laser.
+- Observation: funding statement says no specific grant; authors declare no competing interests. Ethics approval from the clinic's own committee.
+- Observation (limits): n = 20, follow-up two months after treatment, Fitzpatrick III to IV only, one centre. 'Both worked' means roughly equal in this sample, not that either is better than doing nothing, because there was no untreated side.
+- Inference: the background claim that plasma suits all Fitzpatrick types is the authors' framing, not a result of this trial. The pigment finding is the thing to test in V and VI.
+- What would change the verdict: a larger trial with an untreated or sham control and Fitzpatrick V to VI enrolment, with pigment outcomes at 3 months or more.
+
+## FIT AND REPLACEMENT LOGIC (my judgment, not a measurement)
+- **Fit for you:** Partial Relevant to texture and pore concerns and to anyone weighing a gentler energy device in Asia. The pigment-safety signal is the interesting part; it is untested in Fitzpatrick V and VI.
+- **Barrier:** Unknown. Barrier healing not measured beyond redness and swelling duration.
+- **Retinoid:** Unknown. Retinoid use during the study not described in what I read.
+- **Breakout risk:** Unknown. Not assessed.
+- **Season:** Unknown. Season not stated.
+- **What it displaces:** Nothing proven; a clinic procedure alternative to a laser for pores.
+
+## COST AND MARKETS
+- **All markets** (unknown): not found
+
+## SOURCES
+- [Plasma skin regeneration vs 1064 nm picosecond fractional laser (DOI)](https://doi.org/10.1111/srt.70365)
+- [PubMed 43171278](https://pubmed.ncbi.nlm.nih.gov/43171278/)
+- [Full text (PMC13861995)](https://pmc.ncbi.nlm.nih.gov/articles/PMC13861995/)
+
+---
+
+# [ENTRY] Honey- and pollen-derived nanovesicles in lab cells: reduced pigment-gene activity in mouse melanoma cells and faster closure of a scratch in skin cells (wildcard)
+- **Verdict:** NOVEL | **Lane:** Entropy wildcard | **Run:** 2026-12-20
+- **Evidence:** 1 of 5. In vitro cell-line study (Tissue & Cell, 2026); abstract read, full text not opened. Source type: mechanistic, early.
+- **Human trial:** none found | **Skin-tone data:** Not applicable: cell lines.
+- **Tags:** extracellular vesicles, honey, pollen, MITF, tyrosinase, wound healing, in vitro, wildcard, abstract only
+
+## EXECUTIVE SUMMARY
+A Korean university lab isolated tiny vesicles (about 170 to 215 nm) from honey and pollen and tested them in cell lines only: they lowered MITF, tyrosinase and TRP2 in activated mouse melanoma cells and sped up a scratch-wound assay in a human keratinocyte line, with no toxicity up to 10 micrograms per millilitre. Cell-level only; nothing has been applied to skin.
+- Observation (abstract read): honey- and pollen-derived extracellular vesicles, mean diameter 168.5 to 216.5 nm; taken up by mouse melanoma and human skin-associated cell lines; no cytotoxicity up to 10 micrograms per millilitre; dose-dependent reduction of MITF, tyrosinase and TRP2 in alpha-MSH-activated B16F10 cells; faster keratinocyte (HaCaT) migration in scratch assays.
+- Inference: a cell-line result on pigment pathways is a screen, not evidence for skin. Penetration through intact skin, stability and allergy risk from bee products are not addressed in the abstract.
+- Not verified: full methods, controls and funding (full text not opened).
+
+## FIT AND REPLACEMENT LOGIC (my judgment, not a measurement)
+- **Fit for you:** Unknown Novel application of an existing idea (plant and food-derived vesicles as cosmetic carriers). No product, no human data.
+- **Barrier:** Unknown. Not assessed in the source.
+- **Retinoid:** Unknown. Not assessed in the source.
+- **Breakout risk:** Unknown. Not assessed in the source.
+- **Season:** Unknown. Not assessed in the source.
+- **What it displaces:** Nothing.
+
+## COST AND MARKETS
+- **All markets** (unknown): not found
+
+## SOURCES
+- [Honey- and pollen-derived extracellular vesicles (DOI)](https://doi.org/10.1016/j.tice.2026.104000)
+- [PubMed 42832913](https://pubmed.ncbi.nlm.nih.gov/42832913/)
+- [Related, seen not entered: extracellular vesicles in hair regeneration, narrative review (PubMed 43163546)](https://pubmed.ncbi.nlm.nih.gov/43163546/)
+
+---
+
+# [ENTRY] EU safety committee's preliminary opinion (16 December 2026, as reported by trade press): glyoxylic acid in hair-straightening products is 'not safe', citing cases of acute kidney injury
+- **Verdict:** SKIP | **Lane:** Hair and scalp | **Run:** 2026-12-20
+- **Evidence:** 1 of 5. Trade-press report of a regulator's preliminary opinion (ChemLinked, 17 Dec 2026). Primary SCCS document not opened; the SCCS opinions page copy I could read (stored 15 Dec) predates it. Preliminary, not final.
+- **Human trial:** yes | **Skin-tone data:** Not applicable: no user breakdown reported.
+- **Tags:** glyoxylic acid, hair straightening, SCCS, preliminary opinion, kidney injury, trade press, safety
+
+## EXECUTIVE SUMMARY
+Trade press reports that the EU consumer-safety scientific committee (SCCS) judged glyoxylic acid unsafe in hair-straightening products, with comments open until 22 February 2027. I could not open the opinion itself, so the details (concentration, heat, who is at risk) are unverified. SKIP means avoid the use until the final opinion is out, not a claim about every product with the ingredient.
+- Observation (trade press read, 20 Dec 2026): the article says the SCCS opinion is dated 16 December 2026 and is preliminary; it says glyoxylic acid in hair-straightening products is 'not safe', citing reported cases of acute kidney injury after use; comments are open until 22 February 2027.
+- Observation: the article says the European Commission asked for data in April 2025 after kidney-injury concerns tied to straightening products used at high temperatures. It gives no concentrations, pH, safety margins or age groups, and does not give a separate conclusion for other uses (pH adjuster, exfoliating or brightening formulas, depilatories).
+- Observation: the SCCS opinions page I could open (stored 15 Dec) listed no glyoxylic acid opinion, which is consistent with its being newer; I could not confirm it from the primary source.
+- Inference: if confirmed, this affects salon straighteners, not skincare products at typical use, but the report does not say. Check labels for 'glyoxylic acid' before heat-based smoothing services.
+
+## FIT AND REPLACEMENT LOGIC (my judgment, not a measurement)
+- **Fit for you:** Unknown Relevant to anyone who uses or is offered 'smoothing', 'keratin' or straightening treatments (used on textured hair). The report does not break users down, so any link to textured hair is my inference.
+- **Barrier:** Unknown. Not assessed in the source.
+- **Retinoid:** Unknown. Not assessed in the source.
+- **Breakout risk:** Unknown. Not assessed in the source.
+- **Season:** Unknown. Not assessed in the source.
+- **What it displaces:** Not applicable: a safety signal. If a straightening service is booked, ask for the active ingredient list.
+
+## COST AND MARKETS
+- **All markets** (unknown): not found
+
+## SOURCES
+- [ChemLinked report on the SCCS preliminary opinion (trade press)](https://cosmetic.chemlinked.com/news/cosmetic-news/eu-sccs-flags-safety-concerns-over-glyoxylic-acid-in-hair-straightening-products)
+- [EU SCCS opinions page (primary; newest opinion may not be listed)](https://health.ec.europa.eu/scientific-committees/scientific-committee-consumer-safety-sccs/sccs-opinions_en)
+
+---
+
+# [ENTRY] Hair loss with semaglutide and tirzepatide: a 2026 adverse-event database study finds a reporting signal for semaglutide, and a post hoc trial analysis and a skin-reactions review add to it
+- **Verdict:** WATCH | **Lane:** Hair and scalp (follow-up to the tirzepatide entry) | **Run:** 2026-12-20
+- **Evidence:** 2 of 5. Pharmacovigilance disproportionality analysis (J Cosmet Dermatol, 2026, abstract read); post hoc trial analysis (JAAD, 19 Nov 2026, no abstract in the record: not read); systematic review of tirzepatide skin events (Dermatol, Dec 2026, abstract read).
+- **Human trial:** yes | **Skin-tone data:** Not visible in the abstracts.
+- **Tags:** GLP-1, semaglutide, tirzepatide, alopecia, FAERS, pharmacovigilance, hypopigmentation, abstract only
+
+## EXECUTIVE SUMMARY
+Update to the 3 November tirzepatide-in-scarring-alopecia entry: no trial of tirzepatide for CCCA turned up. The new items are about hair loss as a side effect: a US reporting-database analysis (semaglutide reports from 2022 and 2024 above expected) and a post hoc analysis of trial data (abstract not available to me). Association in a reporting system is not cause.
+- Observation (abstract read): FAERS analysis 2016 to 2025 of seven GLP-1 medicines and alopecia reports: semaglutide had the most reports (697) and signals in 2022 (reporting odds ratio 1.43, 95% CI 1.15 to 1.77) and 2024 (1.55, 1.35 to 1.77); 25% of semaglutide reports recorded improvement after stopping and 18% recurrence on restarting. The authors call for further monitoring.
+- Observation (abstract read): a systematic review of 41 studies on tirzepatide skin events found injection-site reactions most common and mild, with alopecia, hypersensitivity, acneiform and pigment changes reported after marketing; it includes one case of persistent localized hypopigmentation at injection sites (causality not established).
+- Not read: the 19 November 2026 post hoc analysis of randomized-trial data on hair loss with semaglutide and tirzepatide (the PubMed record has no abstract).
+- Inference: reporting databases cannot give rates or prove cause. Rapid weight change and nutrition shifts are alternative explanations for shedding that these sources do not separate.
+
+## FIT AND REPLACEMENT LOGIC (my judgment, not a measurement)
+- **Fit for you:** Unknown Context for anyone on, or considering, a GLP-1 medicine and watching hair shedding. It says nothing about CCCA treatment.
+- **Barrier:** Unknown. Not assessed in the source.
+- **Retinoid:** Unknown. Not assessed in the source.
+- **Breakout risk:** Unknown. Not assessed in the source.
+- **Season:** Unknown. Not assessed in the source.
+- **What it displaces:** Not applicable.
+
+## COST AND MARKETS
+- **All markets** (unknown): not found
+
+## SOURCES
+- [Alopecia risk with GLP-1 receptor agonists, FAERS analysis (DOI)](https://doi.org/10.1111/jocd.70967)
+- [PubMed 43047049](https://pubmed.ncbi.nlm.nih.gov/43047049/)
+- [Hair loss with semaglutide and tirzepatide, post hoc analysis (DOI; abstract not seen)](https://doi.org/10.1016/j.jaad.2026.11.052)
+- [Tirzepatide skin adverse events, systematic review and case (DOI)](https://doi.org/10.1007/s13340-026-00939-w)
+
+---
+
+# [ENTRY] A fractional 1927 nm laser series for facial dark marks in Fitzpatrick V and VI, with and without a 12-week topical lead-in: a registered, not-yet-recruiting randomized trial with skin biopsies
+- **Verdict:** NOVEL | **Lane:** Tools, devices and clinic | **Run:** 2026-12-20
+- **Evidence:** 1 of 5. Trial registration (ClinicalTrials.gov NCT07996378), full record read; no results exist. Source type: registry entry, not evidence of effect.
+- **Human trial:** yes | **Skin-tone data:** Enrols Fitzpatrick V and VI only (deep skin tones), which is the point of the trial.
+- **Tags:** registry, 1927 nm, non-ablative fractional laser, Fitzpatrick V-VI, hyperpigmentation, pre-treatment lead-in, biopsy, no results yet, deep skin tone
+
+## EXECUTIVE SUMMARY
+Registry record only, no results: a 100-person randomized trial at a US university plans four sessions of a non-ablative fractional 1927 nm laser in Fitzpatrick V to VI skin, testing whether a 12-week hydroquinone-plus-retinol lead-in changes the outcome, with melanocyte counts from biopsies. It is worth knowing about because it enrols only deep skin tones, which most laser trials do not.
+- Observation (full registry record read): NCT07996378, University of Texas Southwestern; status 'not yet recruiting', status verified October 2026; estimated start 1 March 2027, primary completion 30 June 2028, 100 participants (estimated). Registered phase label is Phase 1.
+- Observation: randomized, parallel, no masking. Group A uses a standard topical regimen (hydroquinone plus retinol, as described in the record) for 12 weeks and then has four laser sessions; Group B starts the topical regimen at the same time as the laser. Both continue the topical regimen afterwards. Two follow-up visits.
+- Observation: primary outcomes are change in hyperpigmentation by VISIA CR5 imaging and by DermaLab at baseline, 1 month and 3 months, and change in melanocytes on biopsy (baseline and 3 months). A biopsy cohort covers the first 10 participants at each visit.
+- Observation: eligibility requires Fitzpatrick V or VI, age 18 to 75. Exclusions include a history of keloid or hypertrophic scarring, skin conditions the investigator judges inappropriate (post-inflammatory hyperpigmentation is named in that list), allergy to hydroquinone, retinol or sunscreen ingredients, and a 4-week washout for people already using hydroquinone or tretinoin.
+- Observation: participants are healthy volunteers, English-speaking, and must avoid other aesthetic treatments during the study.
+- Inference: the lead-in arm is a direct test of a common clinic practice (prime the skin with topicals before a laser). The protocol does not state a hypothesis or expected effect size, and there are no results, so nothing here shows the laser works or is safe in deep skin.
+- Inference: because people with existing post-inflammatory marks or a scarring tendency may be excluded, the eventual results may not describe the people who most want the treatment.
+- What would change the verdict: posted results (not expected before 2028), a peer-reviewed report with adverse events by arm and rebound pigment rates, or a replication outside one centre.
+
+## FIT AND REPLACEMENT LOGIC (my judgment, not a measurement)
+- **Fit for you:** Unknown Relevant to deep skin tones with persistent dark marks who are weighing lasers. The open question the trial asks (does a pre-treatment topical lead-in protect against rebound pigment?) is one to put to a clinician before any laser series.
+- **Barrier:** Unknown. Not assessed.
+- **Retinoid:** Partial. The protocol itself pairs a retinoid with hydroquinone around the laser series; no outcome data.
+- **Breakout risk:** Unknown. Post-inflammatory marks are the main risk the trial is designed around; no results.
+- **Season:** Unknown. Season of treatment not stated.
+- **What it displaces:** Nothing: a registry record. If lasers are ever considered, the trial's design suggests the topical step comes first, not instead.
+
+## COST AND MARKETS
+- **All markets** (unknown): not found
+
+## SOURCES
+- [ClinicalTrials.gov NCT07996378 (full record read)](https://clinicaltrials.gov/study/NCT07996378)
+
+---
+
+# [ENTRY] How stress, diet, pollution and sun may switch pigment genes on and off: a 2026 review says chronic stress in mouse models lowers pigment production, with no human epigenetic data yet
+- **Verdict:** WATCH | **Lane:** HPA axis and nervous system | **Run:** 2026-12-20
+- **Evidence:** 1 of 5. Narrative review (Epigenetics & Chromatin, 2026), open-access full text retrieved; I read the abstract, introduction and the stress passages, not every section in detail. Mostly animal and cell data.
+- **Human trial:** yes | **Skin-tone data:** Not discussed in the text searched; mechanism-level only.
+- **Tags:** melanogenesis, epigenetics, chronic stress, HPA axis, glucocorticoid, POMC, pigmentation, narrative review, open access, mouse data
+
+## EXECUTIVE SUMMARY
+A narrative review of how environment and lifestyle change pigment production through epigenetic marks. The stress section rests on mouse work (chronic mild stress reduced pigment production and local stress-axis genes; blocking the glucocorticoid receptor partly restored it) and on an association between cortisol and a pigment-signalling gene. The authors themselves say direct epigenetic mechanisms in stress models have not been studied. Mechanism and hypotheses, not a finding about people.
+- Observation (full text retrieved, stress passages read): the review covers UV, air pollution, diet, smoking, alcohol and stress, linking each to DNA methylation, histone changes, non-coding RNAs and RNA methylation that regulate pigment genes (MITF, tyrosinase and related genes).
+- Observation: for stress, it cites an unpredictable chronic mild stress mouse model with reduced pigment production and reduced expression of skin stress-axis elements; higher glucocorticoid levels were associated with reduced pigmentation and glucocorticoid-receptor blockade partly restored pigment production.
+- Observation: it also cites an association between elevated cortisol and epigenetic modification of the POMC gene (a precursor of the pigment-stimulating hormone family). The authors state direct epigenetic mechanisms have not been investigated in the stress models.
+- Observation: I searched the text for skin type and ethnicity and found no discussion of either, so who is covered by the human data is unclear.
+- Inference: the direction (stress lowers pigment in mice) is the opposite of the clinical worry about stress worsening dark marks, which shows how little this translates. It is a map of hypotheses.
+- What would change the verdict: a human study that measures stress hormones, methylation at pigment genes and pigment together, ideally in deeper skin tones.
+
+## FIT AND REPLACEMENT LOGIC (my judgment, not a measurement)
+- **Fit for you:** Unknown Interest for the stress and pigment link in one paragraph. It does not change a routine: no intervention is tested.
+- **Barrier:** Unknown. Not assessed in the source.
+- **Retinoid:** Unknown. Not assessed in the source.
+- **Breakout risk:** Unknown. Not assessed in the source.
+- **Season:** Unknown. Not assessed in the source.
+- **What it displaces:** Nothing.
+
+## COST AND MARKETS
+- **All markets** (unknown): not found
+
+## SOURCES
+- [Epigenetic modulators of melanogenesis (DOI)](https://doi.org/10.1186/s13072-026-00701-1)
+- [PubMed 43200122](https://pubmed.ncbi.nlm.nih.gov/43200122/)
+- [Full text (PMC13875807)](https://pmc.ncbi.nlm.nih.gov/articles/PMC13875807/)
+- [Related, seen not entered: stress-axis Mendelian randomization in acne, European-ancestry data (PubMed 43182471)](https://pubmed.ncbi.nlm.nih.gov/43182471/)
+
+---
+
+# [ENTRY] Scarring alopecia in a 941-person patient survey: central centrifugal cicatricial alopecia (CCCA, 190 people, 90% Black) waited an average of 5.8 years for diagnosis, and most people on treatment were on several drugs at once with low satisfaction
+- **Verdict:** WATCH | **Lane:** Hair and scalp | **Run:** 2026-12-20
+- **Evidence:** 2 of 5. Cross-sectional patient survey, research letter (JAAD International, 2026); open-access full text read (a short letter). Self-reported, no clinical confirmation of diagnosis, low response rate.
+- **Human trial:** yes | **Skin-tone data:** Directly relevant: the CCCA group was about 90% Black, though diagnoses were self-reported.
+- **Tags:** CCCA, scarring alopecia, patient survey, diagnostic delay, Black patients, textured hair, treatment satisfaction, open access
+
+## EXECUTIVE SUMMARY
+A research letter reporting a 2022 patient-foundation survey: among 190 people with CCCA, the average gap from first symptoms to diagnosis was 5.8 years (3.4 years across all scarring alopecias). The numbers are self-reported with a 15.4% response rate, so they show a pattern, not a rate. The practical read: itch, tenderness or a spreading bald patch on the crown deserve an early skin-specialist look.
+- Observation (full text of the letter read): 941 respondents: CCCA 190, frontal fibrosing alopecia 484, lichen planopilaris 248, folliculitis decalvans 9, and a folliculitis decalvans to lichen planopilaris overlap 10. Mean age 58.0 years; 97.3% female. CCCA respondents were 89.9% Black; the other diagnoses were mostly White (77.8% to 92.5%).
+- Observation: in CCCA the share reporting a bald spot rose from 54% at onset to 76% at survey, thinning from 71% to 86%, itching from 43% to 70%, and pain or tenderness from 34% to 51%.
+- Observation: average time from first symptoms to diagnosis was 3.4 years overall and 5.8 years in CCCA. Among people who waited more than 2 years to see a dermatologist after recognising the need, diagnosis took 6.9 more years than for people seen immediately. The authors say this is partly structural and not proof of cause.
+- Observation: 73% (691 people) were on active treatment and 81% of them used several agents at once, most often antimalarials, tetracyclines and corticosteroids. Satisfaction was low, mainly for lack of perceived effect and cost.
+- Observation (authors' limits): self-reported data with diagnostic misclassification and recall bias; 15.4% completion (1,047 of 6,800) in a five-day window in December 2022; recruitment through patient networks may over-represent severe disease; satisfaction is not efficacy.
+- Inference: the survey cannot say what causes CCCA or what treatment works. Its useful message is the delay: when the average CCCA patient is diagnosed after almost six years, early evaluation is the modifiable step.
+- What would change the verdict: a treatment trial in people of African descent (see the baricitinib registry entry from 25 October) or a clinician-verified cohort with time-to-diagnosis data.
+
+## FIT AND REPLACEMENT LOGIC (my judgment, not a measurement)
+- **Fit for you:** Partial Relevant to anyone with 3C to 4C hair, a history of tension or heat styling, or crown thinning. No new treatment is tested; this is about how long diagnosis takes and how people feel about treatment.
+- **Barrier:** Unknown. Not assessed.
+- **Retinoid:** Unknown. Not assessed.
+- **Breakout risk:** Unknown. Not assessed.
+- **Season:** Unknown. Not assessed.
+- **What it displaces:** Nothing: no product or procedure.
+
+## COST AND MARKETS
+- **All markets** (unknown): not found
+
+## SOURCES
+- [CAPAIR survey letter (DOI)](https://doi.org/10.1016/j.jdin.2026.10.016)
+- [PubMed 43182559](https://pubmed.ncbi.nlm.nih.gov/43182559/)
+- [Full text (PMC13864027)](https://pmc.ncbi.nlm.nih.gov/articles/PMC13864027/)
+
+---
+
 # [ENTRY] Topical 5% N-acetylcysteine against a Kligman-type hydroquinone, tretinoin and steroid formula for melasma: a 40-woman Egyptian trial recruiting now, results not before spring 2027
 - **Verdict:** NOVEL | **Lane:** Rx / OTC and cosmetic actives | **Run:** 2026-12-06
 - **Evidence:** 1 of 5. Trial registry record only (ClinicalTrials.gov, read in full); single-centre academic sponsor; no results.

@@ -1,0 +1,99 @@
+{
+ "id": "2026-12-20-topical-metformin-30-percent-added-to-kligman-formula-melasma-split-face",
+ "run": "2026-12-20",
+ "status": "Watch",
+ "estimateNote": "Prices, where given, are as printed on the page named. Anything marked EST is a guess. None appear here.",
+ "evidenceScale": 5,
+ "title": "Adding 30% topical metformin to a Kligman-type melasma cream: a 31-person split-face trial found similar lightening, a trend to steadier results after stopping, and fewer cases of post-inflammatory pigment, none statistically significant",
+ "lane": "Rx / OTC / clinical",
+ "verdict": "NOVEL",
+ "depth": "triage",
+ "headline": "Randomized, double-blind split-face trial in Iran (J Cosmet Dermatol, 2026): both sides improved; the standard cream alone lightened slightly more, the metformin side had steadier pigment 2 months after stopping and fewer post-inflammatory marks, but the authors say the differences were not significant. Abstract only; skin types not visible to me.",
+ "evidenceTier": "Randomized, double-blind split-face trial, n = 31, 2 months of treatment (abstract read; full text not opened, paywalled). Registry number given as IRCT20150706023081N2 (the abstract labels it ClinicalTrials.gov; it is an Iranian registry ID).",
+ "evidenceScore": 2,
+ "fit": "An Rx and compounded-pigment lead; follows the 8 November oral-metformin registry entry. Topical metformin at 30% is not something I found as a commercial product; I did not search for one.",
+ "displaces": "Nothing now. A question for a clinician, not something to start.",
+ "readMinutes": 3,
+ "regions": [
+  "Iran (single centre)",
+  "Compounded only, as far as I can tell; not verified"
+ ],
+ "tags": [
+  "metformin",
+  "topical",
+  "melasma",
+  "Kligman formula",
+  "split-face",
+  "randomized",
+  "post-inflammatory hyperpigmentation",
+  "abstract only"
+ ],
+ "summaryPoints": [
+  "Observation (abstract read): 31 patients with symmetric facial melasma; one side Kligman's formula plus 30% metformin, the other Kligman's formula alone, for 2 months; outcomes MASI, repigmentation grade, satisfaction and side effects at baseline, end and 2 months after stopping.",
+  "Observation: both treatments significantly reduced pigment. The comparator side showed a slightly greater reduction in darkness; the metformin side showed more stable repigmentation and fewer cases of post-inflammatory hyperpigmentation. No significant differences between post-treatment and follow-up scores; satisfaction high in both. The authors conclude it is safe and comparably effective and call for larger, longer trials.",
+  "Inference: with 'slightly less lightening' on the metformin side and non-significant differences elsewhere, there is no signal that metformin adds benefit. The Kligman-type base (typically hydroquinone, a retinoid and a steroid, not stated in the abstract) is itself a prescription regimen with its own limits.",
+  "Not verified: Fitzpatrick range, funding, conflicts and adverse-event detail (full text not opened)."
+ ],
+ "toneData": "Not visible in the abstract.",
+ "fitRating": "Unknown",
+ "fitLine": "Cannot rate fit without skin-type data and without a commercial product. Treat as a research lead, not a routine option.",
+ "timeline": "2 months of treatment plus 2 months after stopping.",
+ "fitAxes": [
+  {
+   "axis": "Barrier",
+   "rating": "Unknown",
+   "why": "Not assessed in the source."
+  },
+  {
+   "axis": "Retinoid",
+   "rating": "Unknown",
+   "why": "Not assessed in the source."
+  },
+  {
+   "axis": "Breakout risk",
+   "rating": "Unknown",
+   "why": "Not assessed in the source."
+  },
+  {
+   "axis": "Season",
+   "rating": "Unknown",
+   "why": "Not assessed in the source."
+  }
+ ],
+ "links": [
+  {
+   "label": "Kligman's formula plus 30% topical metformin, melasma (DOI)",
+   "url": "https://doi.org/10.1111/jocd.70983"
+  },
+  {
+   "label": "PubMed 43047029",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43047029/"
+  }
+ ],
+ "suggests": "What if the question for a dermatologist is whether metformin has any role in melasma beyond sun protection and the standard steps? No product to try. Evidence is one 31-person trial with non-significant differences.",
+ "priceStrip": [
+  {
+   "m": "CA",
+   "v": "not found",
+   "k": "unknown"
+  },
+  {
+   "m": "KR",
+   "v": "not found",
+   "k": "unknown"
+  },
+  {
+   "m": "EU",
+   "v": "not found",
+   "k": "unknown"
+  }
+ ],
+ "cost": [
+  {
+   "label": "All markets",
+   "value": "not found",
+   "kind": "unknown"
+  }
+ ],
+ "humanTrial": true
+}

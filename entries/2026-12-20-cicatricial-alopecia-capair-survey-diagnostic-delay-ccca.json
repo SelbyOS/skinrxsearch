@@ -1,0 +1,106 @@
+{
+ "id": "2026-12-20-cicatricial-alopecia-capair-survey-diagnostic-delay-ccca",
+ "run": "2026-12-20",
+ "status": "Watch",
+ "estimateNote": "Prices, where given, are as printed on the page named. Anything marked EST is a guess. None appear here.",
+ "evidenceScale": 5,
+ "title": "Scarring alopecia in a 941-person patient survey: central centrifugal cicatricial alopecia (CCCA, 190 people, 90% Black) waited an average of 5.8 years for diagnosis, and most people on treatment were on several drugs at once with low satisfaction",
+ "lane": "Hair and scalp",
+ "verdict": "WATCH",
+ "depth": "dossier",
+ "headline": "A research letter reporting a 2022 patient-foundation survey: among 190 people with CCCA, the average gap from first symptoms to diagnosis was 5.8 years (3.4 years across all scarring alopecias). The numbers are self-reported with a 15.4% response rate, so they show a pattern, not a rate. The practical read: itch, tenderness or a spreading bald patch on the crown deserve an early skin-specialist look.",
+ "evidenceTier": "Cross-sectional patient survey, research letter (JAAD International, 2026); open-access full text read (a short letter). Self-reported, no clinical confirmation of diagnosis, low response rate.",
+ "evidenceScore": 2,
+ "fit": "Relevant to anyone with 3C to 4C hair, a history of tension or heat styling, or crown thinning. No new treatment is tested; this is about how long diagnosis takes and how people feel about treatment.",
+ "displaces": "Nothing: no product or procedure.",
+ "readMinutes": 5,
+ "regions": [
+  "Survey run through a US scarring-alopecia foundation; respondent countries not stated in the letter",
+  "Care pathway: dermatology (ideally hair-disorder clinic)"
+ ],
+ "tags": [
+  "CCCA",
+  "scarring alopecia",
+  "patient survey",
+  "diagnostic delay",
+  "Black patients",
+  "textured hair",
+  "treatment satisfaction",
+  "open access"
+ ],
+ "summaryPoints": [
+  "Observation (full text of the letter read): 941 respondents: CCCA 190, frontal fibrosing alopecia 484, lichen planopilaris 248, folliculitis decalvans 9, and a folliculitis decalvans to lichen planopilaris overlap 10. Mean age 58.0 years; 97.3% female. CCCA respondents were 89.9% Black; the other diagnoses were mostly White (77.8% to 92.5%).",
+  "Observation: in CCCA the share reporting a bald spot rose from 54% at onset to 76% at survey, thinning from 71% to 86%, itching from 43% to 70%, and pain or tenderness from 34% to 51%.",
+  "Observation: average time from first symptoms to diagnosis was 3.4 years overall and 5.8 years in CCCA. Among people who waited more than 2 years to see a dermatologist after recognising the need, diagnosis took 6.9 more years than for people seen immediately. The authors say this is partly structural and not proof of cause.",
+  "Observation: 73% (691 people) were on active treatment and 81% of them used several agents at once, most often antimalarials, tetracyclines and corticosteroids. Satisfaction was low, mainly for lack of perceived effect and cost.",
+  "Observation (authors' limits): self-reported data with diagnostic misclassification and recall bias; 15.4% completion (1,047 of 6,800) in a five-day window in December 2022; recruitment through patient networks may over-represent severe disease; satisfaction is not efficacy.",
+  "Inference: the survey cannot say what causes CCCA or what treatment works. Its useful message is the delay: when the average CCCA patient is diagnosed after almost six years, early evaluation is the modifiable step.",
+  "What would change the verdict: a treatment trial in people of African descent (see the baricitinib registry entry from 25 October) or a clinician-verified cohort with time-to-diagnosis data."
+ ],
+ "toneData": "Directly relevant: the CCCA group was about 90% Black, though diagnoses were self-reported.",
+ "fitRating": "Partial",
+ "fitLine": "No product to fit. The finding that matters for routine decisions is behavioural: report persistent crown itch, tenderness or thinning early rather than waiting.",
+ "timeline": "Not applicable (survey). Diagnosis delay averaged 5.8 years in CCCA.",
+ "fitAxes": [
+  {
+   "axis": "Barrier",
+   "rating": "Unknown",
+   "why": "Not assessed."
+  },
+  {
+   "axis": "Retinoid",
+   "rating": "Unknown",
+   "why": "Not assessed."
+  },
+  {
+   "axis": "Breakout risk",
+   "rating": "Unknown",
+   "why": "Not assessed."
+  },
+  {
+   "axis": "Season",
+   "rating": "Unknown",
+   "why": "Not assessed."
+  }
+ ],
+ "links": [
+  {
+   "label": "CAPAIR survey letter (DOI)",
+   "url": "https://doi.org/10.1016/j.jdin.2026.10.016"
+  },
+  {
+   "label": "PubMed 43182559",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43182559/"
+  },
+  {
+   "label": "Full text (PMC13864027)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13864027/"
+  }
+ ],
+ "suggests": "The easy one to try: photograph the crown on the same day each month in the same light, so a clinician sees change over time rather than a memory. Evidence stops at 'earlier diagnosis is possible', not 'earlier diagnosis saves hair'.",
+ "priceStrip": [
+  {
+   "m": "CA",
+   "v": "not found",
+   "k": "unknown"
+  },
+  {
+   "m": "KR",
+   "v": "not found",
+   "k": "unknown"
+  },
+  {
+   "m": "EU",
+   "v": "not found",
+   "k": "unknown"
+  }
+ ],
+ "cost": [
+  {
+   "label": "All markets",
+   "value": "not found",
+   "kind": "unknown"
+  }
+ ],
+ "humanTrial": true
+}

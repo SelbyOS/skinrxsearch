@@ -1,0 +1,98 @@
+{
+ "id": "2026-12-20-glyoxylic-acid-hair-straightening-sccs-preliminary-opinion",
+ "run": "2026-12-20",
+ "status": "Watch",
+ "estimateNote": "Prices, where given, are as printed on the page named. Anything marked EST is a guess. None appear here.",
+ "evidenceScale": 5,
+ "title": "EU safety committee's preliminary opinion (16 December 2026, as reported by trade press): glyoxylic acid in hair-straightening products is 'not safe', citing cases of acute kidney injury",
+ "lane": "Hair and scalp",
+ "verdict": "SKIP",
+ "depth": "triage",
+ "headline": "Trade press reports that the EU consumer-safety scientific committee (SCCS) judged glyoxylic acid unsafe in hair-straightening products, with comments open until 22 February 2027. I could not open the opinion itself, so the details (concentration, heat, who is at risk) are unverified. SKIP means avoid the use until the final opinion is out, not a claim about every product with the ingredient.",
+ "evidenceTier": "Trade-press report of a regulator's preliminary opinion (ChemLinked, 17 Dec 2026). Primary SCCS document not opened; the SCCS opinions page copy I could read (stored 15 Dec) predates it. Preliminary, not final.",
+ "evidenceScore": 1,
+ "fit": "Relevant to anyone who uses or is offered 'smoothing', 'keratin' or straightening treatments (used on textured hair). The report does not break users down, so any link to textured hair is my inference.",
+ "displaces": "Not applicable: a safety signal. If a straightening service is booked, ask for the active ingredient list.",
+ "readMinutes": 3,
+ "regions": [
+  "EU (regulatory opinion; EU cosmetics law)",
+  "Other markets: not reported; check local regulator"
+ ],
+ "tags": [
+  "glyoxylic acid",
+  "hair straightening",
+  "SCCS",
+  "preliminary opinion",
+  "kidney injury",
+  "trade press",
+  "safety"
+ ],
+ "summaryPoints": [
+  "Observation (trade press read, 20 Dec 2026): the article says the SCCS opinion is dated 16 December 2026 and is preliminary; it says glyoxylic acid in hair-straightening products is 'not safe', citing reported cases of acute kidney injury after use; comments are open until 22 February 2027.",
+  "Observation: the article says the European Commission asked for data in April 2025 after kidney-injury concerns tied to straightening products used at high temperatures. It gives no concentrations, pH, safety margins or age groups, and does not give a separate conclusion for other uses (pH adjuster, exfoliating or brightening formulas, depilatories).",
+  "Observation: the SCCS opinions page I could open (stored 15 Dec) listed no glyoxylic acid opinion, which is consistent with its being newer; I could not confirm it from the primary source.",
+  "Inference: if confirmed, this affects salon straighteners, not skincare products at typical use, but the report does not say. Check labels for 'glyoxylic acid' before heat-based smoothing services."
+ ],
+ "toneData": "Not applicable: no user breakdown reported.",
+ "fitRating": "Unknown",
+ "fitLine": "No skincare product implied. For hair, the practical step is to ask what a straightening service contains and whether heat tools are used with it.",
+ "timeline": "Comments open until 22 February 2027; final opinion date unknown.",
+ "fitAxes": [
+  {
+   "axis": "Barrier",
+   "rating": "Unknown",
+   "why": "Not assessed in the source."
+  },
+  {
+   "axis": "Retinoid",
+   "rating": "Unknown",
+   "why": "Not assessed in the source."
+  },
+  {
+   "axis": "Breakout risk",
+   "rating": "Unknown",
+   "why": "Not assessed in the source."
+  },
+  {
+   "axis": "Season",
+   "rating": "Unknown",
+   "why": "Not assessed in the source."
+  }
+ ],
+ "links": [
+  {
+   "label": "ChemLinked report on the SCCS preliminary opinion (trade press)",
+   "url": "https://cosmetic.chemlinked.com/news/cosmetic-news/eu-sccs-flags-safety-concerns-over-glyoxylic-acid-in-hair-straightening-products"
+  },
+  {
+   "label": "EU SCCS opinions page (primary; newest opinion may not be listed)",
+   "url": "https://health.ec.europa.eu/scientific-committees/scientific-committee-consumer-safety-sccs/sccs-opinions_en"
+  }
+ ],
+ "suggests": "Nothing to try here. The spark is the gap: what active ingredient is in the straightening or smoothing service you would be offered, and does the stylist know? Ask before booking.",
+ "priceStrip": [
+  {
+   "m": "CA",
+   "v": "not found",
+   "k": "unknown"
+  },
+  {
+   "m": "KR",
+   "v": "not found",
+   "k": "unknown"
+  },
+  {
+   "m": "EU",
+   "v": "not found",
+   "k": "unknown"
+  }
+ ],
+ "cost": [
+  {
+   "label": "All markets",
+   "value": "not found",
+   "kind": "unknown"
+  }
+ ],
+ "humanTrial": true
+}

@@ -1,0 +1,107 @@
+{
+ "id": "2026-12-20-glp-1-agonists-hair-loss-faers-signal-trial-post-hoc",
+ "run": "2026-12-20",
+ "status": "Watch",
+ "estimateNote": "Prices, where given, are as printed on the page named. Anything marked EST is a guess. None appear here.",
+ "evidenceScale": 5,
+ "title": "Hair loss with semaglutide and tirzepatide: a 2026 adverse-event database study finds a reporting signal for semaglutide, and a post hoc trial analysis and a skin-reactions review add to it",
+ "lane": "Hair and scalp (follow-up to the tirzepatide entry)",
+ "verdict": "WATCH",
+ "depth": "triage",
+ "headline": "Update to the 3 November tirzepatide-in-scarring-alopecia entry: no trial of tirzepatide for CCCA turned up. The new items are about hair loss as a side effect: a US reporting-database analysis (semaglutide reports from 2022 and 2024 above expected) and a post hoc analysis of trial data (abstract not available to me). Association in a reporting system is not cause.",
+ "evidenceTier": "Pharmacovigilance disproportionality analysis (J Cosmet Dermatol, 2026, abstract read); post hoc trial analysis (JAAD, 19 Nov 2026, no abstract in the record: not read); systematic review of tirzepatide skin events (Dermatol, Dec 2026, abstract read).",
+ "evidenceScore": 2,
+ "fit": "Context for anyone on, or considering, a GLP-1 medicine and watching hair shedding. It says nothing about CCCA treatment.",
+ "displaces": "Not applicable.",
+ "readMinutes": 4,
+ "regions": [
+  "USA (reporting database), international (review)",
+  "Prescription medicines: decisions belong with the prescriber"
+ ],
+ "tags": [
+  "GLP-1",
+  "semaglutide",
+  "tirzepatide",
+  "alopecia",
+  "FAERS",
+  "pharmacovigilance",
+  "hypopigmentation",
+  "abstract only"
+ ],
+ "summaryPoints": [
+  "Observation (abstract read): FAERS analysis 2016 to 2025 of seven GLP-1 medicines and alopecia reports: semaglutide had the most reports (697) and signals in 2022 (reporting odds ratio 1.43, 95% CI 1.15 to 1.77) and 2024 (1.55, 1.35 to 1.77); 25% of semaglutide reports recorded improvement after stopping and 18% recurrence on restarting. The authors call for further monitoring.",
+  "Observation (abstract read): a systematic review of 41 studies on tirzepatide skin events found injection-site reactions most common and mild, with alopecia, hypersensitivity, acneiform and pigment changes reported after marketing; it includes one case of persistent localized hypopigmentation at injection sites (causality not established).",
+  "Not read: the 19 November 2026 post hoc analysis of randomized-trial data on hair loss with semaglutide and tirzepatide (the PubMed record has no abstract).",
+  "Inference: reporting databases cannot give rates or prove cause. Rapid weight change and nutrition shifts are alternative explanations for shedding that these sources do not separate."
+ ],
+ "toneData": "Not visible in the abstracts.",
+ "fitRating": "Unknown",
+ "fitLine": "No skincare or haircare product implied. Relevant only as context for hair shedding questions.",
+ "timeline": "Not applicable.",
+ "fitAxes": [
+  {
+   "axis": "Barrier",
+   "rating": "Unknown",
+   "why": "Not assessed in the source."
+  },
+  {
+   "axis": "Retinoid",
+   "rating": "Unknown",
+   "why": "Not assessed in the source."
+  },
+  {
+   "axis": "Breakout risk",
+   "rating": "Unknown",
+   "why": "Not assessed in the source."
+  },
+  {
+   "axis": "Season",
+   "rating": "Unknown",
+   "why": "Not assessed in the source."
+  }
+ ],
+ "links": [
+  {
+   "label": "Alopecia risk with GLP-1 receptor agonists, FAERS analysis (DOI)",
+   "url": "https://doi.org/10.1111/jocd.70967"
+  },
+  {
+   "label": "PubMed 43047049",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43047049/"
+  },
+  {
+   "label": "Hair loss with semaglutide and tirzepatide, post hoc analysis (DOI; abstract not seen)",
+   "url": "https://doi.org/10.1016/j.jaad.2026.11.052"
+  },
+  {
+   "label": "Tirzepatide skin adverse events, systematic review and case (DOI)",
+   "url": "https://doi.org/10.1007/s13340-026-00939-w"
+  }
+ ],
+ "suggests": "Nothing to try here. The spark is the gap: if shedding appears after any big medication or weight change, which of the causes can be separated? A dated hair-shedding log would help a clinician. Evidence stops at reporting signals.",
+ "priceStrip": [
+  {
+   "m": "CA",
+   "v": "not found",
+   "k": "unknown"
+  },
+  {
+   "m": "KR",
+   "v": "not found",
+   "k": "unknown"
+  },
+  {
+   "m": "EU",
+   "v": "not found",
+   "k": "unknown"
+  }
+ ],
+ "cost": [
+  {
+   "label": "All markets",
+   "value": "not found",
+   "kind": "unknown"
+  }
+ ],
+ "humanTrial": true
+}

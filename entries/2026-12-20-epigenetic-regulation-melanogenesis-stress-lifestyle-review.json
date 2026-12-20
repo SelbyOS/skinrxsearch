@@ -1,0 +1,110 @@
+{
+ "id": "2026-12-20-epigenetic-regulation-melanogenesis-stress-lifestyle-review",
+ "run": "2026-12-20",
+ "status": "Watch",
+ "estimateNote": "Prices, where given, are as printed on the page named. Anything marked EST is a guess. None appear here.",
+ "evidenceScale": 5,
+ "title": "How stress, diet, pollution and sun may switch pigment genes on and off: a 2026 review says chronic stress in mouse models lowers pigment production, with no human epigenetic data yet",
+ "lane": "HPA axis and nervous system",
+ "verdict": "WATCH",
+ "depth": "dossier",
+ "headline": "A narrative review of how environment and lifestyle change pigment production through epigenetic marks. The stress section rests on mouse work (chronic mild stress reduced pigment production and local stress-axis genes; blocking the glucocorticoid receptor partly restored it) and on an association between cortisol and a pigment-signalling gene. The authors themselves say direct epigenetic mechanisms in stress models have not been studied. Mechanism and hypotheses, not a finding about people.",
+ "evidenceTier": "Narrative review (Epigenetics & Chromatin, 2026), open-access full text retrieved; I read the abstract, introduction and the stress passages, not every section in detail. Mostly animal and cell data.",
+ "evidenceScore": 1,
+ "fit": "Interest for the stress and pigment link in one paragraph. It does not change a routine: no intervention is tested.",
+ "displaces": "Nothing.",
+ "readMinutes": 8,
+ "regions": [
+  "International literature review"
+ ],
+ "tags": [
+  "melanogenesis",
+  "epigenetics",
+  "chronic stress",
+  "HPA axis",
+  "glucocorticoid",
+  "POMC",
+  "pigmentation",
+  "narrative review",
+  "open access",
+  "mouse data"
+ ],
+ "summaryPoints": [
+  "Observation (full text retrieved, stress passages read): the review covers UV, air pollution, diet, smoking, alcohol and stress, linking each to DNA methylation, histone changes, non-coding RNAs and RNA methylation that regulate pigment genes (MITF, tyrosinase and related genes).",
+  "Observation: for stress, it cites an unpredictable chronic mild stress mouse model with reduced pigment production and reduced expression of skin stress-axis elements; higher glucocorticoid levels were associated with reduced pigmentation and glucocorticoid-receptor blockade partly restored pigment production.",
+  "Observation: it also cites an association between elevated cortisol and epigenetic modification of the POMC gene (a precursor of the pigment-stimulating hormone family). The authors state direct epigenetic mechanisms have not been investigated in the stress models.",
+  "Observation: I searched the text for skin type and ethnicity and found no discussion of either, so who is covered by the human data is unclear.",
+  "Inference: the direction (stress lowers pigment in mice) is the opposite of the clinical worry about stress worsening dark marks, which shows how little this translates. It is a map of hypotheses.",
+  "What would change the verdict: a human study that measures stress hormones, methylation at pigment genes and pigment together, ideally in deeper skin tones."
+ ],
+ "toneData": "Not discussed in the text searched; mechanism-level only.",
+ "fitRating": "Unknown",
+ "fitLine": "No routine step is implied. Useful as background for the stress and pigment question; evidence is animal and cell level.",
+ "timeline": "Not applicable (review).",
+ "fitAxes": [
+  {
+   "axis": "Barrier",
+   "rating": "Unknown",
+   "why": "Not assessed in the source."
+  },
+  {
+   "axis": "Retinoid",
+   "rating": "Unknown",
+   "why": "Not assessed in the source."
+  },
+  {
+   "axis": "Breakout risk",
+   "rating": "Unknown",
+   "why": "Not assessed in the source."
+  },
+  {
+   "axis": "Season",
+   "rating": "Unknown",
+   "why": "Not assessed in the source."
+  }
+ ],
+ "links": [
+  {
+   "label": "Epigenetic modulators of melanogenesis (DOI)",
+   "url": "https://doi.org/10.1186/s13072-026-00701-1"
+  },
+  {
+   "label": "PubMed 43200122",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43200122/"
+  },
+  {
+   "label": "Full text (PMC13875807)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13875807/"
+  },
+  {
+   "label": "Related, seen not entered: stress-axis Mendelian randomization in acne, European-ancestry data (PubMed 43182471)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43182471/"
+  }
+ ],
+ "suggests": "What if a stress diary and a pigment photo log ran side by side for a season? It would be a personal observation, not evidence. Evidence stops at mouse data.",
+ "priceStrip": [
+  {
+   "m": "CA",
+   "v": "not found",
+   "k": "unknown"
+  },
+  {
+   "m": "KR",
+   "v": "not found",
+   "k": "unknown"
+  },
+  {
+   "m": "EU",
+   "v": "not found",
+   "k": "unknown"
+  }
+ ],
+ "cost": [
+  {
+   "label": "All markets",
+   "value": "not found",
+   "kind": "unknown"
+  }
+ ],
+ "humanTrial": true
+}

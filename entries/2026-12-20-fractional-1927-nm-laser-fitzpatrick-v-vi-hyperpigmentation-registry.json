@@ -1,0 +1,100 @@
+{
+ "id": "2026-12-20-fractional-1927-nm-laser-fitzpatrick-v-vi-hyperpigmentation-registry",
+ "run": "2026-12-20",
+ "status": "Watch",
+ "estimateNote": "Prices, where given, are as printed on the page named. Anything marked EST is a guess. None appear here.",
+ "evidenceScale": 5,
+ "title": "A fractional 1927 nm laser series for facial dark marks in Fitzpatrick V and VI, with and without a 12-week topical lead-in: a registered, not-yet-recruiting randomized trial with skin biopsies",
+ "lane": "Tools, devices and clinic",
+ "verdict": "NOVEL",
+ "depth": "dossier",
+ "headline": "Registry record only, no results: a 100-person randomized trial at a US university plans four sessions of a non-ablative fractional 1927 nm laser in Fitzpatrick V to VI skin, testing whether a 12-week hydroquinone-plus-retinol lead-in changes the outcome, with melanocyte counts from biopsies. It is worth knowing about because it enrols only deep skin tones, which most laser trials do not.",
+ "evidenceTier": "Trial registration (ClinicalTrials.gov NCT07996378), full record read; no results exist. Source type: registry entry, not evidence of effect.",
+ "evidenceScore": 1,
+ "fit": "Relevant to deep skin tones with persistent dark marks who are weighing lasers. The open question the trial asks (does a pre-treatment topical lead-in protect against rebound pigment?) is one to put to a clinician before any laser series.",
+ "displaces": "Nothing: a registry record. If lasers are ever considered, the trial's design suggests the topical step comes first, not instead.",
+ "readMinutes": 6,
+ "regions": [
+  "United States (single centre, Dallas, Texas)",
+  "Not available to buy or book: a research protocol"
+ ],
+ "tags": [
+  "registry",
+  "1927 nm",
+  "non-ablative fractional laser",
+  "Fitzpatrick V-VI",
+  "hyperpigmentation",
+  "pre-treatment lead-in",
+  "biopsy",
+  "no results yet",
+  "deep skin tone"
+ ],
+ "summaryPoints": [
+  "Observation (full registry record read): NCT07996378, University of Texas Southwestern; status 'not yet recruiting', status verified October 2026; estimated start 1 March 2027, primary completion 30 June 2028, 100 participants (estimated). Registered phase label is Phase 1.",
+  "Observation: randomized, parallel, no masking. Group A uses a standard topical regimen (hydroquinone plus retinol, as described in the record) for 12 weeks and then has four laser sessions; Group B starts the topical regimen at the same time as the laser. Both continue the topical regimen afterwards. Two follow-up visits.",
+  "Observation: primary outcomes are change in hyperpigmentation by VISIA CR5 imaging and by DermaLab at baseline, 1 month and 3 months, and change in melanocytes on biopsy (baseline and 3 months). A biopsy cohort covers the first 10 participants at each visit.",
+  "Observation: eligibility requires Fitzpatrick V or VI, age 18 to 75. Exclusions include a history of keloid or hypertrophic scarring, skin conditions the investigator judges inappropriate (post-inflammatory hyperpigmentation is named in that list), allergy to hydroquinone, retinol or sunscreen ingredients, and a 4-week washout for people already using hydroquinone or tretinoin.",
+  "Observation: participants are healthy volunteers, English-speaking, and must avoid other aesthetic treatments during the study.",
+  "Inference: the lead-in arm is a direct test of a common clinic practice (prime the skin with topicals before a laser). The protocol does not state a hypothesis or expected effect size, and there are no results, so nothing here shows the laser works or is safe in deep skin.",
+  "Inference: because people with existing post-inflammatory marks or a scarring tendency may be excluded, the eventual results may not describe the people who most want the treatment.",
+  "What would change the verdict: posted results (not expected before 2028), a peer-reviewed report with adverse events by arm and rebound pigment rates, or a replication outside one centre."
+ ],
+ "toneData": "Enrols Fitzpatrick V and VI only (deep skin tones), which is the point of the trial.",
+ "fitRating": "Unknown",
+ "fitLine": "No results exist, so fit cannot be rated. The design is the useful part: a deep-skin-only laser trial that tests the pre-treatment step.",
+ "timeline": "Start estimated March 2027; primary completion June 2028; results not expected before 2028.",
+ "fitAxes": [
+  {
+   "axis": "Barrier",
+   "rating": "Unknown",
+   "why": "Not assessed."
+  },
+  {
+   "axis": "Retinoid",
+   "rating": "Partial",
+   "why": "The protocol itself pairs a retinoid with hydroquinone around the laser series; no outcome data."
+  },
+  {
+   "axis": "Breakout risk",
+   "rating": "Unknown",
+   "why": "Post-inflammatory marks are the main risk the trial is designed around; no results."
+  },
+  {
+   "axis": "Season",
+   "rating": "Unknown",
+   "why": "Season of treatment not stated."
+  }
+ ],
+ "links": [
+  {
+   "label": "ClinicalTrials.gov NCT07996378 (full record read)",
+   "url": "https://clinicaltrials.gov/study/NCT07996378"
+  }
+ ],
+ "suggests": "What if you asked a clinician whether a topical lead-in before any laser has evidence behind it in deep skin? This trial is asking exactly that, but it has no results until about 2028. A cheap thing to do: set a reminder to check the registry record.",
+ "priceStrip": [
+  {
+   "m": "CA",
+   "v": "not found",
+   "k": "unknown"
+  },
+  {
+   "m": "KR",
+   "v": "not found",
+   "k": "unknown"
+  },
+  {
+   "m": "EU",
+   "v": "not found",
+   "k": "unknown"
+  }
+ ],
+ "cost": [
+  {
+   "label": "All markets",
+   "value": "not found",
+   "kind": "unknown"
+  }
+ ],
+ "humanTrial": true
+}

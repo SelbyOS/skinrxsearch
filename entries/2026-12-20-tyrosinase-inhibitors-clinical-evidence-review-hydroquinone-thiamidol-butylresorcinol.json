@@ -1,0 +1,102 @@
+{
+ "id": "2026-12-20-tyrosinase-inhibitors-clinical-evidence-review-hydroquinone-thiamidol-butylresorcinol",
+ "run": "2026-12-20",
+ "status": "Watch",
+ "estimateNote": "Prices, where given, are as printed on the page named. Anything marked EST is a guess. None appear here.",
+ "evidenceScale": 5,
+ "title": "Seven skin-lightening tyrosinase blockers compared in one 2026 review (hydroquinone, arbutin, deoxyarbutin, kojic acid, resveratrol, 4-butylresorcinol, thiamidol): mostly favourable but small, short, often multi-ingredient studies",
+ "lane": "Ingredients",
+ "verdict": "WATCH",
+ "depth": "triage",
+ "headline": "A South African review of clinical studies on seven tyrosinase blockers reports generally favourable efficacy and acceptable short-term tolerability, but small samples, short durations, inconsistent adverse-event reporting and multi-ingredient products that make single-ingredient credit hard. No head-to-head ranking. Abstract only.",
+ "evidenceTier": "Narrative review (Clinical Drug Investigation, 2026); abstract read, full text not opened. Search sources named in the abstract: Google Scholar, PubMed, ScienceDirect, WorldCat Discovery.",
+ "evidenceScore": 2,
+ "fit": "Context for pigment-ingredient decisions and a check on the thiamidol Watch entries: no new thiamidol trial was found this run, only this review.",
+ "displaces": "Nothing: a review.",
+ "readMinutes": 3,
+ "regions": [
+  "International literature",
+  "Individual ingredients are cosmetic, OTC or prescription depending on country; check each"
+ ],
+ "tags": [
+  "tyrosinase inhibitors",
+  "hydroquinone",
+  "thiamidol",
+  "4-butylresorcinol",
+  "arbutin",
+  "kojic acid",
+  "review",
+  "abstract only"
+ ],
+ "summaryPoints": [
+  "Observation (abstract read): reviews hydroquinone, arbutin, deoxyarbutin, kojic acid, resveratrol, 4-butylresorcinol and thiamidol; many studies favourable; short-term tolerability acceptable with mostly mild local reactions; limits include small samples, short duration, inconsistent adverse-event monitoring and multi-ingredient products.",
+  "Not verified: which studies were included, any deep-skin data, and conclusions on long-term safety (full text not opened).",
+  "Watch re-check: no new thiamidol randomized trial turned up in a PubMed search by name for items entered after 6 December; this review is the only new hit."
+ ],
+ "toneData": "Not visible in the abstract.",
+ "fitRating": "Unknown",
+ "fitLine": "Cannot rate from an abstract. It supports the existing caution: ingredient comparisons across different trials are unreliable.",
+ "timeline": "Not applicable (review).",
+ "fitAxes": [
+  {
+   "axis": "Barrier",
+   "rating": "Unknown",
+   "why": "Not assessed in the source."
+  },
+  {
+   "axis": "Retinoid",
+   "rating": "Unknown",
+   "why": "Not assessed in the source."
+  },
+  {
+   "axis": "Breakout risk",
+   "rating": "Unknown",
+   "why": "Not assessed in the source."
+  },
+  {
+   "axis": "Season",
+   "rating": "Unknown",
+   "why": "Not assessed in the source."
+  }
+ ],
+ "links": [
+  {
+   "label": "Tyrosinase inhibitors for skin hyperpigmentation: clinical evidence review (DOI)",
+   "url": "https://doi.org/10.1007/s40261-026-01616-1"
+  },
+  {
+   "label": "PubMed 43147519",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43147519/"
+  },
+  {
+   "label": "Related, seen not entered: resorcinol in dermatology review (DOI)",
+   "url": "https://doi.org/10.1159/drm/ackag017"
+  }
+ ],
+ "suggests": "The easy one to try: make a one-page comparison of the pigment actives you already use with the evidence behind each, and note which claims come only from single-brand studies. Evidence in this review stops at short, small studies.",
+ "priceStrip": [
+  {
+   "m": "CA",
+   "v": "not found",
+   "k": "unknown"
+  },
+  {
+   "m": "KR",
+   "v": "not found",
+   "k": "unknown"
+  },
+  {
+   "m": "EU",
+   "v": "not found",
+   "k": "unknown"
+  }
+ ],
+ "cost": [
+  {
+   "label": "All markets",
+   "value": "not found",
+   "kind": "unknown"
+  }
+ ],
+ "humanTrial": true
+}

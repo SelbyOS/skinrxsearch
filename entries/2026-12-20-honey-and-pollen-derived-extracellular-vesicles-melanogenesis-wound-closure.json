@@ -1,0 +1,102 @@
+{
+ "id": "2026-12-20-honey-and-pollen-derived-extracellular-vesicles-melanogenesis-wound-closure",
+ "run": "2026-12-20",
+ "status": "Watch",
+ "estimateNote": "Prices, where given, are as printed on the page named. Anything marked EST is a guess. None appear here.",
+ "evidenceScale": 5,
+ "title": "Honey- and pollen-derived nanovesicles in lab cells: reduced pigment-gene activity in mouse melanoma cells and faster closure of a scratch in skin cells (wildcard)",
+ "lane": "Entropy wildcard",
+ "verdict": "NOVEL",
+ "depth": "triage",
+ "headline": "A Korean university lab isolated tiny vesicles (about 170 to 215 nm) from honey and pollen and tested them in cell lines only: they lowered MITF, tyrosinase and TRP2 in activated mouse melanoma cells and sped up a scratch-wound assay in a human keratinocyte line, with no toxicity up to 10 micrograms per millilitre. Cell-level only; nothing has been applied to skin.",
+ "evidenceTier": "In vitro cell-line study (Tissue & Cell, 2026); abstract read, full text not opened. Source type: mechanistic, early.",
+ "evidenceScore": 1,
+ "fit": "Novel application of an existing idea (plant and food-derived vesicles as cosmetic carriers). No product, no human data.",
+ "displaces": "Nothing.",
+ "readMinutes": 3,
+ "regions": [
+  "South Korea (authors); no product identified"
+ ],
+ "tags": [
+  "extracellular vesicles",
+  "honey",
+  "pollen",
+  "MITF",
+  "tyrosinase",
+  "wound healing",
+  "in vitro",
+  "wildcard",
+  "abstract only"
+ ],
+ "summaryPoints": [
+  "Observation (abstract read): honey- and pollen-derived extracellular vesicles, mean diameter 168.5 to 216.5 nm; taken up by mouse melanoma and human skin-associated cell lines; no cytotoxicity up to 10 micrograms per millilitre; dose-dependent reduction of MITF, tyrosinase and TRP2 in alpha-MSH-activated B16F10 cells; faster keratinocyte (HaCaT) migration in scratch assays.",
+  "Inference: a cell-line result on pigment pathways is a screen, not evidence for skin. Penetration through intact skin, stability and allergy risk from bee products are not addressed in the abstract.",
+  "Not verified: full methods, controls and funding (full text not opened)."
+ ],
+ "toneData": "Not applicable: cell lines.",
+ "fitRating": "Unknown",
+ "fitLine": "No product and no human data, so nothing to fit.",
+ "timeline": "Not applicable.",
+ "fitAxes": [
+  {
+   "axis": "Barrier",
+   "rating": "Unknown",
+   "why": "Not assessed in the source."
+  },
+  {
+   "axis": "Retinoid",
+   "rating": "Unknown",
+   "why": "Not assessed in the source."
+  },
+  {
+   "axis": "Breakout risk",
+   "rating": "Unknown",
+   "why": "Not assessed in the source."
+  },
+  {
+   "axis": "Season",
+   "rating": "Unknown",
+   "why": "Not assessed in the source."
+  }
+ ],
+ "links": [
+  {
+   "label": "Honey- and pollen-derived extracellular vesicles (DOI)",
+   "url": "https://doi.org/10.1016/j.tice.2026.104000"
+  },
+  {
+   "label": "PubMed 42832913",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42832913/"
+  },
+  {
+   "label": "Related, seen not entered: extracellular vesicles in hair regeneration, narrative review (PubMed 43163546)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43163546/"
+  }
+ ],
+ "suggests": "What if food-derived vesicles turn out to be a cheap carrier for known pigment actives? Pure speculation from cell data. Evidence stops at a petri dish.",
+ "humanTrial": false,
+ "priceStrip": [
+  {
+   "m": "CA",
+   "v": "not found",
+   "k": "unknown"
+  },
+  {
+   "m": "KR",
+   "v": "not found",
+   "k": "unknown"
+  },
+  {
+   "m": "EU",
+   "v": "not found",
+   "k": "unknown"
+  }
+ ],
+ "cost": [
+  {
+   "label": "All markets",
+   "value": "not found",
+   "kind": "unknown"
+  }
+ ]
+}

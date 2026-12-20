@@ -1,0 +1,106 @@
+{
+ "id": "2026-12-20-plasma-skin-regeneration-vs-1064-picosecond-fractional-laser-enlarged-pores",
+ "run": "2026-12-20",
+ "status": "Watch",
+ "estimateNote": "Prices, where given, are as printed on the page named. Anything marked EST is a guess. None appear here.",
+ "evidenceScale": 5,
+ "title": "Plasma skin regeneration versus a 1064 nm picosecond fractional laser for enlarged pores in 20 Asian adults: similar pore reduction, less pain and no pigment or bruising side effects with plasma",
+ "lane": "Tools, devices and clinic",
+ "verdict": "WATCH",
+ "depth": "dossier",
+ "headline": "A 20-person split-face randomized trial (Fitzpatrick III to IV, three monthly sessions) found both treatments reduced pore counts about equally; plasma caused less discomfort, shorter redness and swelling, and none of the pigment change, pinpoint bleeding or itch seen with the laser. Small, short, and only III to IV, so it says nothing yet about deeper tones.",
+ "evidenceTier": "Randomized, evaluator-blinded split-face trial (Skin Research and Technology, 2026), n = 20; open-access full text read. Unregistered in the text I read.",
+ "evidenceScore": 2,
+ "fit": "Relevant to texture and pore concerns and to anyone weighing a gentler energy device in Asia. The pigment-safety signal is the interesting part; it is untested in Fitzpatrick V and VI.",
+ "displaces": "Nothing proven; a clinic procedure alternative to a laser for pores.",
+ "readMinutes": 7,
+ "regions": [
+  "Asia (single clinic; the paper says plasma devices are approved in several countries for wrinkles, pigment, acne scars and photoaging)",
+  "Clinic procedure; check local availability"
+ ],
+ "tags": [
+  "plasma skin regeneration",
+  "PSR",
+  "1064 nm picosecond",
+  "enlarged pores",
+  "split-face",
+  "Fitzpatrick III-IV",
+  "post-treatment pigment",
+  "open access"
+ ],
+ "summaryPoints": [
+  "Observation (full text read): 20 participants (3 men, 17 women), age 30.1 +/- 4.2 years (range 21 to 48), Fitzpatrick III to IV; three sessions one month apart, plasma on one side and a 1064 nm picosecond fractional laser on the other; pore counts from VISIA images, plus clinician and patient scores at 1 and 2 months.",
+  "Observation: both sides had significant pore-count reductions. Quartile improvement scores were 2.02 +/- 0.96 (plasma) versus 2.19 +/- 1.32 (laser) and patient self-assessment 3.33 +/- 0.54 versus 3.48 +/- 0.74, with no significant differences between treatments.",
+  "Observation: discomfort during treatment was 1.76 +/- 0.23 (plasma) versus 2.76 +/- 0.25 (laser), and duration of redness and swelling 1.82 +/- 0.26 versus 2.58 +/- 0.38 (scales as reported in the paper). Plasma did not cause the hyperpigmentation, pinpoint bleeding or itch seen with the laser.",
+  "Observation: funding statement says no specific grant; authors declare no competing interests. Ethics approval from the clinic's own committee.",
+  "Observation (limits): n = 20, follow-up two months after treatment, Fitzpatrick III to IV only, one centre. 'Both worked' means roughly equal in this sample, not that either is better than doing nothing, because there was no untreated side.",
+  "Inference: the background claim that plasma suits all Fitzpatrick types is the authors' framing, not a result of this trial. The pigment finding is the thing to test in V and VI.",
+  "What would change the verdict: a larger trial with an untreated or sham control and Fitzpatrick V to VI enrolment, with pigment outcomes at 3 months or more."
+ ],
+ "toneData": "Fitzpatrick III to IV only; transfer to V and VI is by mechanism (lower energy, less epidermal injury) and untested.",
+ "fitRating": "Partial",
+ "fitLine": "Pore texture is a secondary concern in most routines; the pigment-safety signal is the useful part, but deeper tones were not enrolled.",
+ "timeline": "Three monthly sessions; results assessed at 1 and 2 months after the last session.",
+ "fitAxes": [
+  {
+   "axis": "Barrier",
+   "rating": "Unknown",
+   "why": "Barrier healing not measured beyond redness and swelling duration."
+  },
+  {
+   "axis": "Retinoid",
+   "rating": "Unknown",
+   "why": "Retinoid use during the study not described in what I read."
+  },
+  {
+   "axis": "Breakout risk",
+   "rating": "Unknown",
+   "why": "Not assessed."
+  },
+  {
+   "axis": "Season",
+   "rating": "Unknown",
+   "why": "Season not stated."
+  }
+ ],
+ "links": [
+  {
+   "label": "Plasma skin regeneration vs 1064 nm picosecond fractional laser (DOI)",
+   "url": "https://doi.org/10.1111/srt.70365"
+  },
+  {
+   "label": "PubMed 43171278",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43171278/"
+  },
+  {
+   "label": "Full text (PMC13861995)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13861995/"
+  }
+ ],
+ "suggests": "What if a Seoul clinic were asked which of its devices has the lowest rebound-pigment record in your skin tone, and to show the data? Evidence here stops at Fitzpatrick III to IV and 20 people.",
+ "priceStrip": [
+  {
+   "m": "CA",
+   "v": "not found",
+   "k": "unknown"
+  },
+  {
+   "m": "KR",
+   "v": "not found",
+   "k": "unknown"
+  },
+  {
+   "m": "EU",
+   "v": "not found",
+   "k": "unknown"
+  }
+ ],
+ "cost": [
+  {
+   "label": "All markets",
+   "value": "not found",
+   "kind": "unknown"
+  }
+ ],
+ "humanTrial": true
+}
